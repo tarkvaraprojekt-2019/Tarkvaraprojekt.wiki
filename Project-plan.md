@@ -28,4 +28,4 @@ Communication with the client is done through email, scheduled meetings, or Vibe
 There will be tests.
 * When new major functionality has been implemented in a state that is complete (that is, the application can be used by a regular user, it has passed our checks, and doesn't cause any previously implemented functionality to break), it will be made available to the customer.
 * We will gather feedback on our work by asking the customer for it through one of our communication channels - generally through a message online for smaller feedback on theoretical questions or during a meeting if we actually have enough completed functionality to show.
-* A task is considered done and will be marked as such when it has been completed and checked by another team member.
+* An issue is considered done and will be marked as such when it has been completed and checked by another team member. Any tests and bugs related to an issue will be handled with separate issues.
