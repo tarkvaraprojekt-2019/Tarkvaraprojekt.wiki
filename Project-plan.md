@@ -19,12 +19,13 @@ The roles are not entirely binding, but we expect each person to mainly deal wit
 ## Means of communication
 Internally, we are using Discord as the primary means of communication. Tasks will be distributed among the team as issue tracker issues.
 
-Communication with the client is done through [email] and [regularly] scheduled meetings
+Communication with the client is done through email, scheduled meetings, or Viber if we need to exchange small messages faster.
 
 ## Work process
-* [How and using what materials the customer is going to understand what you are going to build]
-* [How do you determine that the customer is accepting your solution proposal]
-* [How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)]
-* When do you consider something ready to be published to the customer for review
-* [How do you gather feedback from the customer and/or end users]
-* [What is the definition of DONE on a task]
+* The customer has presented us with what they need done. Since they are not experienced with the technologies we will be using, we are communicating what we understood is desired from us through regular verbal communication, as well as drawings/diagrams, and frequent updates on the actual software.
+* We will get feedback from the customer on the software builds, that they are performing the tasks, and as they desired them.
+* The team manager assigns administrative tasks, other tasks are created and assigned by and to the team members who are working on that particular part of the software, who will then implement them. Mainly, we except everyone to make sure their own code works, but since each code-related role has at least two members assigned to it, they will review the other's code, as well as that it is indeed producing the intended results. The rest of the team may also suggest any improvements, and will definitely note down bugs, even if they're not related to their role.  
+There will be tests.
+* When new major functionality has been implemented in a state that is complete (that is, the application can be used by a regular user, it has passed our checks, and doesn't cause any previously implemented functionality to break), it will be made available to the customer.
+* We will gather feedback on our work by asking the customer for it through one of our communication channels.
+* A task is considered done and will be marked as such when it has been completed and checked by another team member.
