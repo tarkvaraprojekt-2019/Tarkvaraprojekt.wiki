@@ -22,13 +22,12 @@ The system will consist of a database, a frontend (web application) to input and
 * The system shall provide the administrative user configurable access controls of other users based on districts.
 * The system shall provide user authentication through a username/password system. 
 * The system shall allow users to sign out of the application via an appropriate button.
-* The system should provide user authentication through ID-card verification. **NOT CONFIRMED**
 * The system shall allow the creation of new users by the administrative unit.
 * The system shall allow the deletion of existing users by the administrative unit.
 
 ### Victim search requirements
 * Users shall be able to search for domestic violence victims only in the districts they have read access to.
-* Users shall be able to search for domestic violence victims via their national identification number, name, phone number, and e-mail address. **NOT CONFIRMED**
+* Users shall be able to search for domestic violence victim IDs via their national identification number, name, phone number, and e-mail address.
 
 ### Data input requirements
 * The system shall allow to import existing data into database from .csv files.
@@ -43,4 +42,3 @@ The system will consist of a database, a frontend (web application) to input and
 ### Data output requirements
 * Victim and domestic violence data shall be able to be exported in .csv format.
 * Victim and domestic violence statistics shall be able to be exported in predefined report formats.
-* Victim and domestic violence report formats shall be customizable by the administrators. **NOT CONFIRMED**
