@@ -33,4 +33,5 @@ The system will consist of a database, a frontend to input and request data from
 
 * The input form should automatically save filled out inputs to make sure they are not lost before submitting. 
 * The input form shall ask for confirmation before submitting. 
+* The input form shall save submitted data to a cloud service.
 * The input form shall save meta-data such as who submitted the form and the time of submission. 
