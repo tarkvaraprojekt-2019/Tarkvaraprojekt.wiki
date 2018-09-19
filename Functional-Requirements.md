@@ -16,7 +16,7 @@ The system will consist of a database, a frontend to input and request data from
 
 ### User interface requirements
 
-* The user interface shall be usable from web browsers running on desktops/laptops and tablets. 
+* The user interface shall be usable from web browsers running on desktops/laptops and tablets. **non-functional?** 
 * The user interface shall be in estonian. 
 
 ### User requirements
