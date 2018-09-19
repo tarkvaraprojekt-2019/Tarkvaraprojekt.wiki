@@ -11,30 +11,30 @@ The system will consist of a database, a frontend (web application) to input and
 ## List of functional requirements
 
 ### User interface requirements
-* The user interface shall be usable from web browsers running on desktops/laptops and tablets.
-* The user interface shall be in Estonian. 
+* (1) The user interface shall be usable from web browsers running on desktops/laptops and tablets.
+* (2) The user interface shall be in Estonian. 
 
 ### User requirements
-* The access controls of the system shall differentiate between different user accounts.
-* The system shall provide the administrative user configurable access controls of other users based on districts.
-* The system shall provide user authentication through a username/password system. 
-* The system shall allow users to sign out of the application via an appropriate button.
-* The system shall allow the creation of new users by the administrative unit.
-* The system shall allow the deletion of existing users by the administrative unit.
+* (3) The access controls of the system shall differentiate between different user accounts.
+* (4) The system shall provide the administrative user configurable access controls of other users based on districts.
+* (5) The system shall provide user authentication through a username/password system. 
+* (6) The system shall allow users to sign out of the application via an appropriate button.
+* (7) The system shall allow the creation of new users by the administrative unit.
+* (8) The system shall allow the deletion of existing users by the administrative unit.
 
 ### Victim search requirements
-* Users shall be able to search for domestic violence victims only in the districts they have read access to.
-* Users shall be able to search for domestic violence victim IDs via their national identification number, name, phone number, and e-mail address.
+* (9) Users shall be able to search for domestic violence victims only in the districts they have read access to.
+* (10) Users shall be able to search for domestic violence victim IDs via their national identification number, name, phone number, and e-mail address.
 
 ### Data input requirements
-* The system shall allow to import existing data into database from .csv files.
-* Users with write rights for a region shall be able to add new entries of domestic violence victims for that region via an input form.
-* Users with write rights for a region shall be able to add new entries of domestic violence cases for existing victims for that region via an input form.
-* Users with write rights for a region shall be able to modify existing entries of domestic violence victims and cases for that region via an input form.
-* The input form should automatically save filled out inputs locally to make sure they are not lost before submitting. 
-* The input form shall ask for confirmation before submitting. 
-* The input form shall save submitted data to the database.
-* The input form shall save meta-data such as who submitted the form and the time of submission. 
+* (11) The system shall allow to import existing data into database from .csv files.
+* (12) Users with write rights for a region shall be able to add new entries of domestic violence victims for that region via an input form.
+* (13) Users with write rights for a region shall be able to add new entries of domestic violence cases for existing victims for that region via an input form.
+* (14) Users with write rights for a region shall be able to modify existing entries of domestic violence victims and cases for that region via an input form.
+* (15) The input form should automatically save filled out inputs locally to make sure they are not lost before submitting. 
+* (16) The input form shall ask for confirmation before submitting. 
+* (17) The input form shall save submitted data to the database.
+* (18) The input form shall save meta-data such as who submitted the form and the time of submission. 
 
 ### Data output requirements
 * Victim and domestic violence data shall be able to be exported in .csv format.
