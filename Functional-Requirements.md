@@ -37,5 +37,5 @@ The system will consist of a database, a frontend (web application) to input and
 * (18) The input form shall save meta-data such as who submitted the form and the time of submission. 
 
 ### Data output requirements
-* Victim and domestic violence data shall be able to be exported in .csv format.
-* Victim and domestic violence statistics shall be able to be exported in predefined report formats.
+* (19) Victim and domestic violence data shall be able to be exported in .csv format.
+* (20) Victim and domestic violence statistics shall be able to be exported in predefined report formats.
