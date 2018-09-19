@@ -3,7 +3,7 @@ For the requirements not directly related to available functions but rather spee
 ### List of non-functional requirements
 
 * (21) The server software shall be Apache 2.4.25 [#6][]
-* (31) Victim info shall be stored in a database [#15][]
+* (31) Victim info shall be stored in a database [#15][], [#22][], [#23][], [#24]()
 * (22) The database shall be MariaDB 10.2.6 [#7][]
 * (23) The server scripting language shall be PHP 7.2.8
 * (24) There shall be Continuous Integration to automatically deploy new changes and test them for correctness.
@@ -13,3 +13,38 @@ For the requirements not directly related to available functions but rather spee
 * (28) The system shall keep automatic backups for a week, and have a backup that is no older than 24 hours.
 * (29) The system shall run at least on Google Chrome version 69.0, Safari 12.0, and Firefox 62.0.
 * (30) The frontend will be written in ES7 with babel polyfilling to ES5. Main dependencies will be next.js, react.js and react-material-ui.
+
+
+<!--- "Automatic" issue linking --->
+[#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
+[#2]: https://github.com/TornOne/Tarkvaraprojekt/issues/2
+[#3]: https://github.com/TornOne/Tarkvaraprojekt/issues/3
+[#4]: https://github.com/TornOne/Tarkvaraprojekt/issues/4
+[#5]: https://github.com/TornOne/Tarkvaraprojekt/issues/5
+[#6]: https://github.com/TornOne/Tarkvaraprojekt/issues/6
+[#7]: https://github.com/TornOne/Tarkvaraprojekt/issues/7
+[#8]: https://github.com/TornOne/Tarkvaraprojekt/issues/8
+[#9]: https://github.com/TornOne/Tarkvaraprojekt/issues/9
+[#10]: https://github.com/TornOne/Tarkvaraprojekt/issues/10
+[#11]: https://github.com/TornOne/Tarkvaraprojekt/issues/11
+[#12]: https://github.com/TornOne/Tarkvaraprojekt/issues/12
+[#13]: https://github.com/TornOne/Tarkvaraprojekt/issues/13
+[#14]: https://github.com/TornOne/Tarkvaraprojekt/issues/14
+[#15]: https://github.com/TornOne/Tarkvaraprojekt/issues/15
+[#16]: https://github.com/TornOne/Tarkvaraprojekt/issues/16
+[#17]: https://github.com/TornOne/Tarkvaraprojekt/issues/17
+[#18]: https://github.com/TornOne/Tarkvaraprojekt/issues/18
+[#19]: https://github.com/TornOne/Tarkvaraprojekt/issues/19
+[#20]: https://github.com/TornOne/Tarkvaraprojekt/issues/20
+[#21]: https://github.com/TornOne/Tarkvaraprojekt/issues/21
+[#22]: https://github.com/TornOne/Tarkvaraprojekt/issues/22
+[#23]: https://github.com/TornOne/Tarkvaraprojekt/issues/23
+[#24]: https://github.com/TornOne/Tarkvaraprojekt/issues/24
+[#25]: https://github.com/TornOne/Tarkvaraprojekt/issues/25
+[#26]: https://github.com/TornOne/Tarkvaraprojekt/issues/26
+[#27]: https://github.com/TornOne/Tarkvaraprojekt/issues/27
+[#28]: https://github.com/TornOne/Tarkvaraprojekt/issues/28
+[#29]: https://github.com/TornOne/Tarkvaraprojekt/issues/29
+[#30]: https://github.com/TornOne/Tarkvaraprojekt/issues/30
+[#31]: https://github.com/TornOne/Tarkvaraprojekt/issues/31
+[#32]: https://github.com/TornOne/Tarkvaraprojekt/issues/32
