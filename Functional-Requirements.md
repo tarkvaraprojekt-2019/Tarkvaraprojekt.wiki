@@ -37,6 +37,8 @@ The system will consist of a database, a frontend (web application) to input and
 * (18) The input form shall save meta-data such as who submitted the form and the time of submission. 
 
 ### Data output requirements
-* (19) The user shall be able to view victim and domestic violence data from web browsers running on desktops/laptops and tablets.
+* (19) The user shall be able to view victim and domestic violence data from web browsers running on desktops/laptops and tablets. [#27](27)
 * (20) Victim and domestic violence data shall be able to be exported in .csv format.
 * (21) Victim and domestic violence statistics shall be able to be exported in predefined report formats.
+
+[27]: https://github.com/TornOne/Tarkvaraprojekt/issues/27
