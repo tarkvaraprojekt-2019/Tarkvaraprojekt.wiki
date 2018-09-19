@@ -33,7 +33,8 @@ The system will consist of a database, a frontend (web application) to input and
 ### Data input requirements
 * The system shall allow to import existing data into database from .csv files.
 * Users with write rights for a region shall be able to add new entries of domestic violence victims for that region via an input form.
-* Users with write rights for a region shall be able to modify existing entries of domestic violence victims for that region via an input form.
+* Users with write rights for a region shall be able to add new entries of domestic violence cases for existing victims for that region via an input form.
+* Users with write rights for a region shall be able to modify existing entries of domestic violence victims and cases for that region via an input form.
 * The input form should automatically save filled out inputs locally to make sure they are not lost before submitting. 
 * The input form shall ask for confirmation before submitting. 
 * The input form shall save submitted data to the database.
