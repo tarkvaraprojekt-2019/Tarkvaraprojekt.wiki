@@ -10,3 +10,4 @@ For the requirements not directly related to available functions but rather spee
 * The system shall support at least 30 users using the application at the same time.
 * The system shall keep automatic backups for a week, and have a backup that is no older than 24 hours.
 * The system shall run at least on Google Chrome version 69.0, Safari 12.0, and Firefox 62.0.
+* The frontend will be written in ES7 with babel polyfilling to ES5. Main dependencies will be gatsby.js, react.js and react-material-ui.
