@@ -30,6 +30,8 @@ The system will consist of a database, a frontend to input and request data from
 * The system should provide user authentication through ID-card verification. **NOT CONFIRMED**
 * The system shall allow the creation of new users by the administrative unit.
 * The system shall allow the deletion of existing users by the administrative unit.
+* The system shall allow to restrict the data modification rights of existing users by the administrative unit.
+
 
 ### Victim search requirements
 * Users shall be able to search for domestic violence victims only in the districts they have been assigned to.
