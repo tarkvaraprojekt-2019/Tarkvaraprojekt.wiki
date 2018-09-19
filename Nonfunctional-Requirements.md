@@ -8,5 +8,5 @@ For the requirements not directly related to available functions but rather spee
 * The system shall last at least 5 years while being easily updatable and transferable to a different host. (This can be measured by a reasonably knowledgeable person being able to set up the system in under an hour.)
 * The system shall be able to handle up to 50000 rows in the main database table per year, with a history of up to 5 years with reasonable performance. (95% of requests shall take no more than 5 seconds. Generating reports shall take no more than 5 minutes.) 
 * The system shall support at least 30 users using the application at the same time.
-* The system shall have a backup version of the database that is not older than __INSERT TIME__.
+* The system shall keep automatic backups for a week, and have a backup that is no older than 24 hours.
 * The system shall run at least on Google Chrome version 69.0, Safari 12.0, and Firefox 62.0.
