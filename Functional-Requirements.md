@@ -10,26 +10,21 @@ The system will consist of a database, a frontend (web application) to input and
 
 ## List of functional requirements
 
-### General requirements
-* The system should be usable offline. 
-
-
 ### User interface requirements
 
 * The user interface shall be usable from web browsers running on desktops/laptops and tablets. **non-functional?** 
 * The user interface shall be in estonian. 
 
+### General requirements
+* The system should be usable offline. 
 
 ### User requirements
-
-* The system shall provide admin configurable users' access controls based on districts. 
-* The access controls shall differentiate between regular consultants, district leaders, and an administrative unit. 
+* The access controls of the system shall differentiate between regular consultants, district leaders, and an administrative unit. 
+* The system shall provide the administrative user configurable access controls of other users based on districts. 
 * The system shall provide user authentication through a username/password system. 
 * The system should provide user authentication through ID-card verification. **NOT CONFIRMED**
 * The system shall allow the creation of new users by the administrative unit.
 * The system shall allow the deletion of existing users by the administrative unit.
-* Users with appropriate rights shall be able to add new entries of domestic violence victims.
-* Users with appropriate rights shall be able to modify existing entries of domestic violence victims.
 * The system shall allow to restrict the data modification rights of existing users by the administrative unit.
 * Users shall be able to create statistical reports based on victim data and domestic violence cases.
 
@@ -42,6 +37,8 @@ The system will consist of a database, a frontend (web application) to input and
 
 ### Data input requirements
 * The system shall allow to import existing data into database from .csv files.
+* Users with appropriate rights shall be able to add new entries of domestic violence victims via an input form.
+* Users with appropriate rights shall be able to modify existing entries of domestic violence victims via an input form.
 * The input form should automatically save filled out inputs to make sure they are not lost before submitting. 
 * The input form shall ask for confirmation before submitting. 
 * The input form shall save submitted data to a cloud service.
