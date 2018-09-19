@@ -3,6 +3,7 @@ For the requirements not directly related to available functions but rather spee
 ### List of non-functional requirements
 
 * (21) The server software shall be Apache 2.4.25 [#6][]
+* (31) Victim info shall be stored in a database [#15][]
 * (22) The database shall be MariaDB 10.2.6 [#7][]
 * (23) The server scripting language shall be PHP 7.2.8
 * (24) There shall be Continuous Integration to automatically deploy new changes and test them for correctness.
