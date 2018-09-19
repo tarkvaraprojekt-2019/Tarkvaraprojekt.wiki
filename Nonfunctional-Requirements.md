@@ -8,3 +8,4 @@ For the requirements not directly related to available functions but rather spee
 * The system should last minimally 5 years while being easily updateable and transferrable to a different host. (This can be measured by a reasonably knowledable person being able to set up the system in under an hour. )
 * The system shall be able to handle upwards of 50 000 rows in the main database table, with a projected rise of 
 __ADD THIS__ rows per year, with reasonable performance (For reqular usage, this can be measured by a request taking no more than 5 seconds, for report generation, it should complete within 30 minutes). 
+* The system shall support at least 30 users using the application at the same time.
