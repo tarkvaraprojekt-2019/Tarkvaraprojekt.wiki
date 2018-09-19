@@ -18,6 +18,12 @@ The system will consist of a database, a frontend to input and request data from
 
 * The user interface shall be usable from web browsers running on desktops/laptops and tablets. **non-functional?** 
 * The user interface shall be in estonian. 
+* Users shall be able to search for domestic violence victims via their national identification number.
+* Users shall be able to search for domestic violence victims via their name.
+* Users shall be able to search for domestic violence victims via their phone number.
+* Users shall be able to search for domestic violence victims via their e-mail address.
+
+
 
 ### User requirements
 
