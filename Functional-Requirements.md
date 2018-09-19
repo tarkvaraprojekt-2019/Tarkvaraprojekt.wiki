@@ -22,6 +22,7 @@ The system will consist of a database, a frontend (web application) to input and
 * The access controls of the system shall differentiate between regular consultants, district leaders, and an administrative unit. 
 * The system shall provide the administrative user configurable access controls of other users based on districts. 
 * The system shall provide user authentication through a username/password system. 
+* The system shall allow users to sign out the application via an appropriate button.
 * The system should provide user authentication through ID-card verification. **NOT CONFIRMED**
 * The system shall allow the creation of new users by the administrative unit.
 * The system shall allow the deletion of existing users by the administrative unit.
