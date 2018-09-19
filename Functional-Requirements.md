@@ -24,7 +24,7 @@ The system will consist of a database, a frontend to input and request data from
 * The system shall provide admin configurable users' access controls based on districts. 
 * The access controls shall differentiate between regular consultants, district leaders, and an administrative unit. 
 * The system shall provide user authentication through a username/password system. 
-* The system should provide user authentication through ID-card verification. 
+* The system should provide user authentication through ID-card verification. **NOT CONFIRMED**
 * The system shall allow the creation of new users by the administrative unit.
 
 ### Data input requirements
