@@ -29,6 +29,6 @@ The system will consist of a database, a frontend to input and request data from
 
 ### Data input requirements
 
-* The input form should save filled out inputs to make sure they are not lost before submitting. 
+* The input form should automatically save filled out inputs to make sure they are not lost before submitting. 
 * The input form shall ask for confirmation before submitting. 
-* The input form shall save meta-data like who submitted it. 
+* The input form shall save meta-data such as who submitted the form and the time of submission. 
