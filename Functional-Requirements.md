@@ -20,8 +20,6 @@ The system will consist of a database, a frontend to input and request data from
 * The user interface shall be in estonian. 
 
 
-
-
 ### User requirements
 
 * The system shall provide admin configurable users' access controls based on districts. 
@@ -30,8 +28,10 @@ The system will consist of a database, a frontend to input and request data from
 * The system should provide user authentication through ID-card verification. **NOT CONFIRMED**
 * The system shall allow the creation of new users by the administrative unit.
 * The system shall allow the deletion of existing users by the administrative unit.
+* Users with appropriate rights shall be able to add new entries of domestic violence victims.
+* Users with appropriate rights shall be able to modify existing entries of domestic violence victims.
 * The system shall allow to restrict the data modification rights of existing users by the administrative unit.
-
+* Users shall be able to create statistical reports based on victim data and domestic violence cases.
 
 ### Victim search requirements
 * Users shall be able to search for domestic violence victims only in the districts they have been assigned to.
@@ -41,8 +41,12 @@ The system will consist of a database, a frontend to input and request data from
 * Users shall be able to search for domestic violence victims via their e-mail address.
 
 ### Data input requirements
-
+* The system shall allow to import existing data into database from .csv files.
 * The input form should automatically save filled out inputs to make sure they are not lost before submitting. 
 * The input form shall ask for confirmation before submitting. 
 * The input form shall save submitted data to a cloud service.
 * The input form shall save meta-data such as who submitted the form and the time of submission. 
+
+### Data output requirements
+* Victim and domestic violence data shall be able to be exported in .csv format
+* Victim and domestic violence statistics shall be able to be exported in .pdf format
