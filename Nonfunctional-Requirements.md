@@ -3,7 +3,7 @@ For the requirements not directly related to available functions but rather spee
 ### List of non-functional requirements
 
 * (21) The server software shall be Apache 2.4.25 [#6][]
-* (22) The database shall be MariaDB 10.2.6
+* (22) The database shall be MariaDB 10.2.6 [#7][]
 * (23) The server scripting language shall be PHP 7.2.8
 * (24) There shall be Continuous Integration to automatically deploy new changes and test them for correctness.
 * (25) The system shall last at least 5 years while being easily updatable and transferable to a different host. (This can be measured by a reasonably knowledgeable person being able to set up the system in under an hour.)
