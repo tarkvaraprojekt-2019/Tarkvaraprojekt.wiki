@@ -14,9 +14,6 @@ The system will consist of a database, a frontend (web application) to input and
 * The user interface shall be usable from web browsers running on desktops/laptops and tablets.
 * The user interface shall be in Estonian. 
 
-### General requirements
-
-
 ### User requirements
 * The access controls of the system shall differentiate between different user accounts.
 * The system shall provide the administrative user configurable access controls of other users based on districts.
