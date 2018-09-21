@@ -34,8 +34,8 @@ The system will consist of a database, a frontend (web application) to input and
 
 ### Data output requirements
 * (19) The user shall be able to view victim and domestic violence data on a per victim basis [#27][]
+* (20) The user shall be able to export victim and domestic violence data in .csv format via an appropriate button.
 * (19) The user shall be able to filter victim and domestic violence data via a separate option screen.
-* (20) The user shall be able to export victim and domestic violence data in .csv format.
 
 
 <!--- "Automatic" issue linking --->
