@@ -26,6 +26,8 @@ The system will consist of a database, a frontend (web application) to input and
 * (13) Users with write rights for a region shall be able to add new entries of domestic violence cases for existing victims for that region via an input form. [#30][]
 * (14) Users with write rights for a region shall be able to modify existing entries of domestic violence victims for that region via an input form.
 * (14) Users with write rights for a region shall be able to modify existing entries of domestic violence cases for that region via an input form.
+* (16) The user shall be able to review data that was entered in a separate confirmation screen before submitting the form 
+
 
 
 ### Data output requirements
