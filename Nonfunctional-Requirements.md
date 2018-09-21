@@ -18,6 +18,7 @@ For the requirements not directly related to available functions but rather spee
 * (1) The user interface shall be usable from web browsers running on desktops/laptops and tablets. [#10][]
 * (2) The user interface shall be in Estonian.
 * (32) The user shall be able to use browser features for navigating. [#31][]
+* (3) The access controls of the system shall differentiate between different user accounts.
 
 <!--- "Automatic" issue linking --->
 [#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
