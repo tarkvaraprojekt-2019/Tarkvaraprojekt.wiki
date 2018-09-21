@@ -18,7 +18,6 @@ The system will consist of a database, a frontend (web application) to input and
 * (8) The system shall allow the deletion of existing users by the administrative unit.
 
 ### Victim search requirements
-* (9) Users shall be able to search for domestic violence victims only in the districts they have read access to. [#26][]
 * (10) Users shall be able to search for domestic violence victim IDs via their national identification number, name, phone number, and e-mail address.
 
 ### Data input requirements
