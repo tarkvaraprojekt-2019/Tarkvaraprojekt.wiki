@@ -3,23 +3,25 @@ For the requirements not directly related to available functions but rather spee
 ### List of non-functional requirements
 
 * (21) The server software shall be Apache 2.4.25 [#6][]
-* (31) Victim info shall be stored in a database [#15][], [#22][], [#23][], [#24]()
+* (31) Victim info shall be stored in **INSERT SPECIFIC DATABASE** [#15][], [#22][], [#23][], [#24]()
 * (22) The database shall be MariaDB 10.2.6 [#7][]
 * (23) The server scripting language shall be PHP 7.2.8
-* (24) There shall be Continuous Integration to automatically deploy new changes and test them for correctness.
-* (25) The system shall last at least 5 years while being easily updatable and transferable to a different host. (This can be measured by a reasonably knowledgeable person being able to set up the system in under an hour.)
+* (24) ** INSERT CONTINUOUS INTEGRATION SYSTEM** to automatically deploy new changes and test them for correctness.
+* (25) The system shall last at least 5 years while being easily updatable and transferable in 24 hours to a different host. (This can be measured by a reasonably knowledgeable person being able to set up the system in at most 24 hours.)
 * (26) The system shall be able to handle up to 50000 rows in the main database table per year, with a history of up to 5 years with reasonable performance. (95% of requests shall take no more than 5 seconds. Generating reports shall take no more than 5 minutes.) 
-* (27) The system shall support at least 30 users using the application at the same time.
-* (28) The system shall keep automatic backups for a week, and have a backup that is no older than 24 hours.
+* (27) The system shall support at least 30 users using the application at the same time by being able to use all functionality of the application and non-functional requirement 26 is still fulfilled.
+* (28) The system shall keep automatic backups for a week in a **INSERT BACKUP LOCATION** , and have a backup that is no older than 24 hours.
 * (29) The system shall run at least on Google Chrome version 69.0, Safari 12.0, and Firefox 62.0.
 * (30) The frontend will be written in ES7 with babel polyfilling to ES5. Main dependencies will be next.js, react.js and react-material-ui.
 
-### User interface requirements
-* (1) The user interface shall be usable from web browsers running on desktops/laptops and tablets. [#10][]
-* (2) The user interface shall be in Estonian.
-* (32) The user shall be able to use browser features for navigating. [#31][]
-* (3) The access controls of the system shall differentiate between different user accounts.
-* (9) Users shall be able to search for domestic violence victims only in the districts they have read access to. [#26][]
+* (2) The application can be used by an Estonian speaking person.
+* (32) The user shall be able to locate and use a navigation button for navigating from page to page in under 10 seconds with 90% accuracy (clicking a button will lead the user where he/she intended to go). [#31][]
+* (3) The user shall be able to recognize his/her access controls of the system in under 5 seconds with 80% accuracy.
+* (9) The user shall receive a result for domestic violence victim search query in under 10 seconds with 95% accuracy. [#26][]
+* (15) The input form shall automatically save filled out form inputs locally in under 10 seconds with data loss occurrence (failing to save) of 5%.
+
+* (17) The input form shall save submitted data to the database. [#29][], [#32][]
+* (18) The input form shall save meta-data such as who submitted the form and the time of submission. 
 
 
 <!--- "Automatic" issue linking --->
