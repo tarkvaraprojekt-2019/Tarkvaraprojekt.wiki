@@ -14,6 +14,10 @@ For the requirements not directly related to available functions but rather spee
 * (29) The system shall run at least on Google Chrome version 69.0, Safari 12.0, and Firefox 62.0.
 * (30) The frontend will be written in ES7 with babel polyfilling to ES5. Main dependencies will be next.js, react.js and react-material-ui.
 
+### User interface requirements
+* (1) The user interface shall be usable from web browsers running on desktops/laptops and tablets. [#10][]
+* (2) The user interface shall be in Estonian.
+* (32) The user shall be able to use browser features for navigating. [#31][]
 
 <!--- "Automatic" issue linking --->
 [#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
