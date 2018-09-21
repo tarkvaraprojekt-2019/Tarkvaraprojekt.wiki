@@ -10,13 +10,7 @@ The system will consist of a database, a frontend (web application) to input and
 
 ## List of functional requirements
 
-### User interface requirements
-* (1) The user interface shall be usable from web browsers running on desktops/laptops and tablets. [#10][]
-* (2) The user interface shall be in Estonian.
-* (32) The user shall be able to use browser features for navigating. [#31][]
-
 ### User requirements
-* (3) The access controls of the system shall differentiate between different user accounts.
 * (4) The system shall provide the administrative user configurable access controls of other users based on districts.
 * (5) The system shall provide user authentication through a username/password system. [#8][], [#9][], [#21][]
 * (6) The system shall allow users to sign out of the application via an appropriate button.
