@@ -19,6 +19,8 @@ For the requirements not directly related to available functions but rather spee
 * (2) The user interface shall be in Estonian.
 * (32) The user shall be able to use browser features for navigating. [#31][]
 * (3) The access controls of the system shall differentiate between different user accounts.
+* (9) Users shall be able to search for domestic violence victims only in the districts they have read access to. [#26][]
+
 
 <!--- "Automatic" issue linking --->
 [#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
