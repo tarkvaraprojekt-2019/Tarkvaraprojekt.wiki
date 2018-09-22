@@ -12,7 +12,7 @@ For the requirements not directly related to available functions but rather spee
 * (25) The system shall run at least on Google Chrome version 69.0, Safari 12.0, and Firefox 62.0.
 * (26) The frontend will be written in ES7 with babel polyfilling to ES5. Main dependencies will be next.js, react.js and react-material-ui.
 * (27) The user shall be able to locate and use a navigation button for navigating from page to page in under 10 seconds with 90% accuracy (clicking a button will lead the user where he/she intended to go). [#31][]
-* (28) The user shall be able to recognize his/her access controls of the system in under 5 seconds with 80% accuracy.
+* (28) The user shall be able to recognize his/her access controls of the system in under 5 seconds with 80% accuracy (accuracy meaning being able to recognize the designated access controls).
 * (29) The input form shall automatically save filled out form inputs locally in under 10 seconds with data loss occurrence (failing to save) of 5%.
 
 <!--- "Automatic" issue linking --->
