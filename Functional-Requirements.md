@@ -17,9 +17,6 @@ The system will consist of a database, a frontend (web application) to input and
 * (4) The administrative unit shall be able to create new accounts that can be used to access the system.
 * (5) The administrative unit shall be able to delete existing accounts.
 
-### Victim search requirements
-* (6) Users shall be able to search for domestic violence victim IDs via their national identification number, name, phone number, and e-mail address.
-
 ### Data input requirements
 
 * (7) Users with write rights for a region shall be able to add new entries of domestic violence victims for that region via an input form. [#28][]
@@ -29,8 +26,8 @@ The system will consist of a database, a frontend (web application) to input and
 * (11) The user shall be able to review data that was entered in a separate confirmation screen before submitting the form.
 * (12) The user shall be able to import existing victim and incident data into database from .csv files via a designated import button. [#25][]
 
-
 ### Data output requirements
+* (13) Users shall be able to search for domestic violence victim IDs via their national identification number, name, phone number, and e-mail address.
 * (14) The user shall be able to view victim and domestic violence data on a per victim basis [#27][]
 * (15) The user shall be able to export victim and domestic violence data in .csv format via an appropriate button.
 * (16) The user shall be able to filter victim and domestic violence data attributes via a separate option screen.
