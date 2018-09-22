@@ -27,14 +27,14 @@ The system will consist of a database, a frontend (web application) to input and
 * (12) Users with write rights for a region shall be able to modify existing entries of domestic violence cases for that region via an input form.
 
 ### Report creation
-* (13) Administrators shall be able to download an aggregated report of the victim and incident data.
-* (14) Administrators shall be able to customize the aggregated report by selecting the desired timeframe and data columns.
+* (13) Administrators shall be able to download an aggregated report of the victim and incident data via designated button.
+* (14) Administrators shall be able to customize the content of the aggregated report before downloading by selecting the desired timeframe and data columns.
 
 ### Backup management
 * (15) Administrators shall be able to import existing victim and incident data into the database from .csv files via a designated import button. [#25]
 * (16) Administrators shall be able to export victim and incident data for the chosen timeframe in a .csv format via a designated export button.
-* (17) Administrators shall be able to download database backups from the server.
-* (18) Administrators shall be able to restore the database from an existing backup.
+* (17) Administrators shall be able to download database backups from the server via a designated button.
+* (18) Administrators shall be able to restore the database from an existing backup via a designated button.
 
 
 <!--- "Automatic" issue linking --->
