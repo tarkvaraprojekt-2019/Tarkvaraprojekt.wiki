@@ -11,32 +11,32 @@ The system will consist of a database, a frontend (web application) to input and
 ## List of functional requirements
 
 ### User requirements
-* (5) Users can access the application through a username/password system. [#8][], [#9][], [#21][]
-* (6) Users shall be able to sign out of the application via an appropriate button.
-* (4) The administrative user shall be able to change access controls of other users based on Estonian districts.
-* (7) The administrative unit shall be able to create new accounts that can be used to access the system.
-* (8) The administrative unit shall be able to delete existing accounts.
+* (1) Users can access the application through a username/password system. [#8][], [#9][], [#21][]
+* (2) Users shall be able to sign out of the application via an appropriate button.
+* (3) The administrative user shall be able to change access controls of other users based on Estonian districts.
+* (4) The administrative unit shall be able to create new accounts that can be used to access the system.
+* (5) The administrative unit shall be able to delete existing accounts.
 
 ### Victim search requirements
-* (10) Users shall be able to search for domestic violence victim IDs via their national identification number, name, phone number, and e-mail address.
+* (6) Users shall be able to search for domestic violence victim IDs via their national identification number, name, phone number, and e-mail address.
 
 ### Data input requirements
 
-* (12) Users with write rights for a region shall be able to add new entries of domestic violence victims for that region via an input form. [#28][]
-* (13) Users with write rights for a region shall be able to add new entries of domestic violence cases for existing victims for that region via an input form. [#30][]
-* (14) Users with write rights for a region shall be able to modify existing entries of domestic violence victims for that region via an input form.
-* (14) Users with write rights for a region shall be able to modify existing entries of domestic violence cases for that region via an input form.
-* (16) The user shall be able to review data that was entered in a separate confirmation screen before submitting the form.
-* (11) The user shall be able to import existing victim data into database from .csv files. [#25][]
-* (11) The user shall be able to choose which victim attributes to export via a separate option screen.
+* (7) Users with write rights for a region shall be able to add new entries of domestic violence victims for that region via an input form. [#28][]
+* (8) Users with write rights for a region shall be able to add new entries of domestic violence cases for existing victims for that region via an input form. [#30][]
+* (9) Users with write rights for a region shall be able to modify existing entries of domestic violence victims for that region via an input form.
+* (10) Users with write rights for a region shall be able to modify existing entries of domestic violence cases for that region via an input form.
+* (11) The user shall be able to review data that was entered in a separate confirmation screen before submitting the form.
+* (12) The user shall be able to import existing victim data into database from .csv files. [#25][]
+* (13) The user shall be able to choose which victim attributes to export via a separate option screen.
 
 
 
 ### Data output requirements
-* (19) The user shall be able to view victim and domestic violence data on a per victim basis [#27][]
-* (20) The user shall be able to export victim and domestic violence data in .csv format via an appropriate button.
-* (19) The user shall be able to filter victim and domestic violence data attributes via a separate option screen.
-* (??) The administrative user shall be able to access user logs in a separate screen containing information about recently modified victim and domestic violence data.
+* (14) The user shall be able to view victim and domestic violence data on a per victim basis [#27][]
+* (15) The user shall be able to export victim and domestic violence data in .csv format via an appropriate button.
+* (16) The user shall be able to filter victim and domestic violence data attributes via a separate option screen.
+* (17) The administrative user shall be able to access user logs in a separate screen containing information about recently modified victim and domestic violence data.
 
 
 <!--- "Automatic" issue linking --->
