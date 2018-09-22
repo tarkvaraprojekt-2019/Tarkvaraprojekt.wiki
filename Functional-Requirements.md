@@ -10,27 +10,31 @@ The system will consist of a database, a frontend (web application) to input and
 
 ## List of functional requirements
 
-### User requirements
-* (1) Users can access the application through a username/password system. [#8][], [#9][], [#21][]
+### User management
+* (1) Users shall be able to access the application through a username/password system. [#8], [#9], [#21]
 * (2) Users shall be able to sign out of the application via an appropriate button.
-* (3) The administrative user shall be able to change access controls of other users based on Estonian districts.
-* (4) The administrative unit shall be able to create new accounts that can be used to access the system.
-* (5) The administrative unit shall be able to delete existing accounts.
+* (3) An administrator shall be able to change access controls of other users based on Estonian districts.
+* (4) An administrator shall be able to create new accounts that can be used to access the system.
+* (5) An administrator shall be able to delete existing accounts.
+* (6) Administrators shall be able to access user activity logs in a separate screen containing information about recently modified victims and incidents.
 
-### Data input requirements
+### Victim and incident management
+* (7) Users shall be able to search for victim IDs via their national identification number, name, phone number, and e-mail address.
+* (8) Users with read eights for a region shall be able to search for victims and their cases for that region by their victim IDs. [#27]
+* (9) Users with write rights for a region shall be able to add new entries of domestic violence victims for that region via an input form. [#28]
+* (10) Users with write rights for a region shall be able to add new entries of domestic violence cases for existing victims for that region via an input form. [#30]
+* (11) Users with write rights for a region shall be able to modify existing entries of domestic violence victims for that region via an input form.
+* (12) Users with write rights for a region shall be able to modify existing entries of domestic violence cases for that region via an input form.
 
-* (7) Users with write rights for a region shall be able to add new entries of domestic violence victims for that region via an input form. [#28][]
-* (8) Users with write rights for a region shall be able to add new entries of domestic violence cases for existing victims for that region via an input form. [#30][]
-* (9) Users with write rights for a region shall be able to modify existing entries of domestic violence victims for that region via an input form.
-* (10) Users with write rights for a region shall be able to modify existing entries of domestic violence cases for that region via an input form.
-* (12) The user shall be able to import existing victim and incident data into database from .csv files via a designated import button. [#25][]
+### Report creation
+* (13) Administrators shall be able to download an aggregated report of the victim and incident data.
+* (14) Administrators shall be able to customize the aggregated report by selecting the desired timeframe and data columns.
 
-### Data output requirements
-* (13) Users shall be able to search for domestic violence victim IDs via their national identification number, name, phone number, and e-mail address.
-* (14) The user shall be able to view victim and domestic violence data on a per victim basis [#27][]
-* (15) The user shall be able to export victim and domestic violence data in .csv format via an appropriate button.
-* (16) The user shall be able to sort victim and domestic violence data by attributes via a separate option screen.
-* (17) The administrative user shall be able to access user logs in a separate screen containing information about recently modified victim and domestic violence data.
+### Backup management
+* (15) Administrators shall be able to import existing victim and incident data into the database from .csv files via a designated import button. [#25]
+* (16) Administrators shall be able to export victim and incident data for the chosen timeframe in a .csv format via a designated export button.
+* (17) Administrators shall be able to download database backups from the server.
+* (18) Administrators shall be able to restore the database from an existing backup.
 
 
 <!--- "Automatic" issue linking --->
