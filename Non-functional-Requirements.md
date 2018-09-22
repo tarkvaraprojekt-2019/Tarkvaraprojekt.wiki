@@ -2,18 +2,18 @@ For the requirements not directly related to available functions but rather spee
 
 ### List of non-functional requirements
 
-* (21) The server software shall be Apache 2.4.25 [#6][]
-* (22) The database shall be MariaDB 10.2.6 [#7][]
-* (23) The server scripting language shall be PHP 7.2.8
-* (25) The system shall last at least 5 years while being easily updatable and transferable in 24 hours to a different host. (This can be measured by a reasonably knowledgeable person being able to set up the system in at most 24 hours.)
-* (26) The system shall be able to handle up to 50000 rows in the main database table per year, with a history of up to 5 years with reasonable performance. (95% of requests shall take no more than 5 seconds. Generating reports shall take no more than 5 minutes.) 
-* (27) The system shall support at least 30 users using the application at the same time by being able to use all functionality of the application and non-functional requirement 26 is still fulfilled.
-* (28) The system shall keep automatic backups for a week in a **INSERT BACKUP LOCATION** , and have a backup that is no older than 24 hours.
-* (29) The system shall run at least on Google Chrome version 69.0, Safari 12.0, and Firefox 62.0.
-* (30) The frontend will be written in ES7 with babel polyfilling to ES5. Main dependencies will be next.js, react.js and react-material-ui.
-* (32) The user shall be able to locate and use a navigation button for navigating from page to page in under 10 seconds with 90% accuracy (clicking a button will lead the user where he/she intended to go). [#31][]
-* (3) The user shall be able to recognize his/her access controls of the system in under 5 seconds with 80% accuracy.
-* (15) The input form shall automatically save filled out form inputs locally in under 10 seconds with data loss occurrence (failing to save) of 5%.
+* (18) The server software shall be Apache 2.4.25 [#6][]
+* (19) The database shall be MariaDB 10.2.6 [#7][]
+* (20) The server scripting language shall be PHP 7.2.8
+* (21) The system shall last at least 5 years while being easily updatable and transferable in 24 hours to a different host. (This can be measured by a reasonably knowledgeable person being able to set up the system in at most 24 hours.)
+* (22) The system shall be able to handle up to 50000 rows in the main database table per year, with a history of up to 5 years with reasonable performance. (95% of requests shall take no more than 5 seconds. Generating reports shall take no more than 5 minutes.) 
+* (23) The system shall support at least 30 users using the application at the same time by being able to use all functionality of the application and non-functional requirement 22 is still fulfilled.
+* (24) The system shall keep automatic backups for a week in a **INSERT BACKUP LOCATION** , and have a backup that is no older than 24 hours.
+* (25) The system shall run at least on Google Chrome version 69.0, Safari 12.0, and Firefox 62.0.
+* (26) The frontend will be written in ES7 with babel polyfilling to ES5. Main dependencies will be next.js, react.js and react-material-ui.
+* (27) The user shall be able to locate and use a navigation button for navigating from page to page in under 10 seconds with 90% accuracy (clicking a button will lead the user where he/she intended to go). [#31][]
+* (28) The user shall be able to recognize his/her access controls of the system in under 5 seconds with 80% accuracy.
+* (29) The input form shall automatically save filled out form inputs locally in under 10 seconds with data loss occurrence (failing to save) of 5%.
 
 <!--- "Automatic" issue linking --->
 [#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
