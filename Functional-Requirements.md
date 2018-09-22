@@ -29,7 +29,7 @@ The system will consist of a database, a frontend (web application) to input and
 * (13) Users shall be able to search for domestic violence victim IDs via their national identification number, name, phone number, and e-mail address.
 * (14) The user shall be able to view victim and domestic violence data on a per victim basis [#27][]
 * (15) The user shall be able to export victim and domestic violence data in .csv format via an appropriate button.
-* (16) The user shall be able to filter victim and domestic violence data attributes via a separate option screen.
+* (16) The user shall be able to sort victim and domestic violence data by attributes via a separate option screen.
 * (17) The administrative user shall be able to access user logs in a separate screen containing information about recently modified victim and domestic violence data.
 
 
