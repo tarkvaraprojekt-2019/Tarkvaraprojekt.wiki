@@ -11,8 +11,6 @@ For the requirements not directly related to available functions but rather spee
 * (28) The system shall keep automatic backups for a week in a **INSERT BACKUP LOCATION** , and have a backup that is no older than 24 hours.
 * (29) The system shall run at least on Google Chrome version 69.0, Safari 12.0, and Firefox 62.0.
 * (30) The frontend will be written in ES7 with babel polyfilling to ES5. Main dependencies will be next.js, react.js and react-material-ui.
-
-* (2) The application can be used by an Estonian speaking person with 90% understanding of instructions and information displayed in the application.
 * (32) The user shall be able to locate and use a navigation button for navigating from page to page in under 10 seconds with 90% accuracy (clicking a button will lead the user where he/she intended to go). [#31][]
 * (3) The user shall be able to recognize his/her access controls of the system in under 5 seconds with 80% accuracy.
 * (15) The input form shall automatically save filled out form inputs locally in under 10 seconds with data loss occurrence (failing to save) of 5%.
