@@ -29,3 +29,6 @@ There will also be tests to check if the solution works as intended.
 * When new major functionality has been implemented in a state that is complete (that is, the application can be used by a regular user, it has passed our checks, and doesn't cause any previously implemented functionality to break), it will be made available to the customer.
 * We will gather feedback on our work by asking the customer for it through one of our communication channels - generally through an instant messaging service for smaller feedback on theoretical questions or during a meeting if we actually have enough completed functionality to show.
 * An issue is considered done and will be marked as such when it has been completed and checked by another team member. Any tests and bugs related to an issue will be handled with separate issues.
+
+## Scope
+Tasks can be found in the [Issue tracker](https://github.com/TornOne/Tarkvaraprojekt/issues).
