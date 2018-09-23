@@ -14,7 +14,7 @@ The system will consist of a database, a frontend (web application) to input and
 * (1) Users shall be able to access the application through a username/password system. [#8], [#9], [#21]
 * (2) Users shall be able to sign out of the application via an appropriate button.
 * (3) An administrator shall be able to change access controls of other users based on Estonian districts.
-* (4) An administrator shall be able to create new accounts that can be used to access the system.
+* (4) An administrator shall be able to create new accounts that can be used to access the system. [#11]
 * (5) An administrator shall be able to delete existing accounts.
 * (6) Administrators shall be able to access user activity logs in a separate screen containing information about recently modified victims and incidents.
 
