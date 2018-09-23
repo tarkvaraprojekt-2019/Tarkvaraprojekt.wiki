@@ -32,7 +32,7 @@ Postconditions | None worth mentioning
 <- 1. System detects error and signals to the actor [#26], [#27]  
 <- 2. System displays no victim information or cases  
 
-<--- "Automatic" issue linking --->
+<!--- "Automatic" issue linking --->
 [#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
 [#2]: https://github.com/TornOne/Tarkvaraprojekt/issues/2
 [#3]: https://github.com/TornOne/Tarkvaraprojekt/issues/3
