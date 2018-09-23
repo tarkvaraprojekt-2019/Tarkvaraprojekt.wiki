@@ -19,7 +19,7 @@ The system will consist of a database, a frontend (web application) to input and
 * (6) Administrators shall be able to access user activity logs in a separate screen containing information about recently modified victims and incidents.
 
 ### Victim and incident management
-* (7) Users shall be able to search for victim IDs via their national identification number, name, phone number, and e-mail address.
+<!--- * (7) Users shall be able to search for victim IDs via their national identification number, name, phone number, and e-mail address. --->
 * (8) Users with read rights for a region shall be able to search for victims and their cases for that region by their victim IDs. [#27]
 * (9) Users with write rights for a region shall be able to add new entries of domestic violence victims for that region via an input form. [#28]
 * (10) Users with write rights for a region shall be able to add new entries of domestic violence cases for existing victims for that region via an input form. [#30]
