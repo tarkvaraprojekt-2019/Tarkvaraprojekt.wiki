@@ -13,18 +13,18 @@ The system will consist of a database, a frontend (web application) to input and
 ### User management
 * (1) Users shall be able to access the application through a username/password system. [#8], [#9], [#21]
 * (2) Users shall be able to sign out of the application via an appropriate button.
-* (3) An administrator shall be able to change access controls of other users based on Estonian districts.
-* (4) An administrator shall be able to create new accounts that can be used to access the system. [#11]
+* (3) An administrator shall be able to change access controls of other users based on Estonian districts. [#34], [#35]
+* (4) An administrator shall be able to create new accounts that can be used to access the system. [#11], [#33]
 * (5) An administrator shall be able to delete existing accounts.
 * (6) Administrators shall be able to access user activity logs in a separate screen containing information about recently modified victims and incidents.
 
 ### Victim and incident management
 <!--- * (7) Users shall be able to search for victim IDs via their national identification number, name, phone number, and e-mail address. --->
-* (8) Users with read rights for a region shall be able to search for victims and their cases for that region by their victim IDs. [#27]
-* (9) Users with write rights for a region shall be able to add new entries of domestic violence victims for that region via an input form. [#28]
-* (10) Users with write rights for a region shall be able to add new entries of domestic violence cases for existing victims for that region via an input form. [#30]
-* (11) Users with write rights for a region shall be able to modify existing entries of domestic violence victims for that region via an input form.
-* (12) Users with write rights for a region shall be able to modify existing entries of domestic violence cases for that region via an input form.
+* (8) Users with read rights for a region shall be able to search for victims and their cases for that region by their victim IDs. [#26], [#27]
+* (9) Users with write rights for a region shall be able to add new entries of domestic violence victims for that region via an input form. [#28], [#29]
+* (10) Users with write rights for a region shall be able to add new entries of domestic violence cases for existing victims for that region via an input form. [#30], [#32]
+* (11) Users with write rights for a region shall be able to modify existing entries of domestic violence victims for that region via an input form. [#28], [#29]
+* (12) Users with write rights for a region shall be able to modify existing entries of domestic violence cases for that region via an input form. [#30], [#32]
 
 ### Report creation
 * (13) Administrators shall be able to download an aggregated report of the victim and incident data via designated button.
