@@ -36,6 +36,7 @@ The system will consist of a database, a frontend (web application) to input and
 * (17) Administrators shall be able to download database backups from the server via a designated button.
 * (18) Administrators shall be able to restore the database from an existing backup via a designated button.
 
+#### [2 Detailed Functional Requirements](https://github.com/TornOne/Tarkvaraprojekt/wiki/Detailed-Functional-Requirements)
 
 <!--- "Automatic" issue linking --->
 [#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
