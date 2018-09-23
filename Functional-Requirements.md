@@ -70,3 +70,7 @@ The system will consist of a database, a frontend (web application) to input and
 [#30]: https://github.com/TornOne/Tarkvaraprojekt/issues/30
 [#31]: https://github.com/TornOne/Tarkvaraprojekt/issues/31
 [#32]: https://github.com/TornOne/Tarkvaraprojekt/issues/32
+[#33]: https://github.com/TornOne/Tarkvaraprojekt/issues/33
+[#34]: https://github.com/TornOne/Tarkvaraprojekt/issues/34
+[#35]: https://github.com/TornOne/Tarkvaraprojekt/issues/35
+[#36]: https://github.com/TornOne/Tarkvaraprojekt/issues/36
