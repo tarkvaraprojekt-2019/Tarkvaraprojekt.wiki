@@ -18,14 +18,14 @@ Postconditions | User is logged out
 --- | ---
 Related Requirements | FR-8
 Initiating Actor | User
-Actor's Goal | To find cases relating to a certain victim ID
+Actor's Goal | To find detail on victim and cases relating to a certain victim ID
 Participating Actors | None worth mentioning
 Preconditions | User is logged in
 Postconditions | None worth mentioning
 
 #### Flow of Events for Main Success Scenario:
 -> 1. User enters a victim ID and clicks "Search"  
-<- 2. System retrieves and displays the set of cases relating to that victim ID  
+<- 2. System retrieves and displays victim information and the set of cases relating to that victim ID  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. Victim ID is not associated with any cases or the User has insufficient rights to access them  
