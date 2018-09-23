@@ -9,7 +9,7 @@ Preconditions | User is logged in
 Postconditions | User is logged out
 
 #### Flow of Events for Main Success Scenario:
--> 1. User clicks on the button "Logout"  
+-> 1. User clicks on the button "Logout" [#10]  
 <- 2. System clears any cookies and other session-related info from User's web browser  
 <- 3. System redirects User to the landing page  
 
