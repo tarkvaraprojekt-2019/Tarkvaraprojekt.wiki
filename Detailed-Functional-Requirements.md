@@ -25,9 +25,47 @@ Postconditions | None worth mentioning
 
 #### Flow of Events for Main Success Scenario:
 -> 1. User enters a victim ID and clicks "Search"  
-<- 2. System retrieves and displays victim information and the set of cases relating to that victim ID  
+<- 2. System retrieves and displays victim information and the set of cases relating to that victim ID [#26], [#27]  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. Victim ID is not associated with any cases or the User has insufficient rights to access them  
-<- 1. System detects error and signals to the actor  
+<- 1. System detects error and signals to the actor [#26], [#27]  
 <- 2. System displays no victim information or cases  
+
+<--- "Automatic" issue linking --->
+[#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
+[#2]: https://github.com/TornOne/Tarkvaraprojekt/issues/2
+[#3]: https://github.com/TornOne/Tarkvaraprojekt/issues/3
+[#4]: https://github.com/TornOne/Tarkvaraprojekt/issues/4
+[#5]: https://github.com/TornOne/Tarkvaraprojekt/issues/5
+[#6]: https://github.com/TornOne/Tarkvaraprojekt/issues/6
+[#7]: https://github.com/TornOne/Tarkvaraprojekt/issues/7
+[#8]: https://github.com/TornOne/Tarkvaraprojekt/issues/8
+[#9]: https://github.com/TornOne/Tarkvaraprojekt/issues/9
+[#10]: https://github.com/TornOne/Tarkvaraprojekt/issues/10
+[#11]: https://github.com/TornOne/Tarkvaraprojekt/issues/11
+[#12]: https://github.com/TornOne/Tarkvaraprojekt/issues/12
+[#13]: https://github.com/TornOne/Tarkvaraprojekt/issues/13
+[#14]: https://github.com/TornOne/Tarkvaraprojekt/issues/14
+[#15]: https://github.com/TornOne/Tarkvaraprojekt/issues/15
+[#16]: https://github.com/TornOne/Tarkvaraprojekt/issues/16
+[#17]: https://github.com/TornOne/Tarkvaraprojekt/issues/17
+[#18]: https://github.com/TornOne/Tarkvaraprojekt/issues/18
+[#19]: https://github.com/TornOne/Tarkvaraprojekt/issues/19
+[#20]: https://github.com/TornOne/Tarkvaraprojekt/issues/20
+[#21]: https://github.com/TornOne/Tarkvaraprojekt/issues/21
+[#22]: https://github.com/TornOne/Tarkvaraprojekt/issues/22
+[#23]: https://github.com/TornOne/Tarkvaraprojekt/issues/23
+[#24]: https://github.com/TornOne/Tarkvaraprojekt/issues/24
+[#25]: https://github.com/TornOne/Tarkvaraprojekt/issues/25
+[#26]: https://github.com/TornOne/Tarkvaraprojekt/issues/26
+[#27]: https://github.com/TornOne/Tarkvaraprojekt/issues/27
+[#28]: https://github.com/TornOne/Tarkvaraprojekt/issues/28
+[#29]: https://github.com/TornOne/Tarkvaraprojekt/issues/29
+[#30]: https://github.com/TornOne/Tarkvaraprojekt/issues/30
+[#31]: https://github.com/TornOne/Tarkvaraprojekt/issues/31
+[#32]: https://github.com/TornOne/Tarkvaraprojekt/issues/32
+[#33]: https://github.com/TornOne/Tarkvaraprojekt/issues/33
+[#34]: https://github.com/TornOne/Tarkvaraprojekt/issues/34
+[#35]: https://github.com/TornOne/Tarkvaraprojekt/issues/35
+[#36]: https://github.com/TornOne/Tarkvaraprojekt/issues/36
