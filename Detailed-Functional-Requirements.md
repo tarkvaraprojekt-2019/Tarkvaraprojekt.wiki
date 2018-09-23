@@ -30,4 +30,4 @@ Postconditions | None worth mentioning
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. Victim ID is not associated with any cases or the User has insufficient rights to access them  
 <- 1. System detects error and signals to the actor  
-<- 2. System displays no cases  
+<- 2. System displays no victim information or cases  
