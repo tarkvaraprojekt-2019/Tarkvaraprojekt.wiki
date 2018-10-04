@@ -20,3 +20,11 @@ We established that the main users of the web application will be counsellors an
 The established communication channels are email, meetings or Viber.
 
 The database must handle approximately 50 000 rows, with more increasing each year. 
+
+## Meeting two (26/09)
+
+* We talked through our functional requirements with the client. The client thought the requirements were sufficient and that it described what they were expecting of the application.
+* We showed the client our initial prototype. The client was overall impressed, but suggested that we should use the color scheme of the women's support centre.
+* Initially the application was supposed to restrict certain users from viewing victims that were not in the user's district. Upon closer examination we decided with the client that this was ultimately not neccessary and that we can start development without this requirement.
+* The client gave more detailed explanation about generating statistics and reports: reports should be able to be created on an attribute basis (the user is able to choose what attributes to put in the report). The reports should not be generated automatically periodically (monthly), because the time period when the data is inserted into the database varies each month.
+* The client agreed to give us some test data and if possible, the Excel file where all current incident data is stored.
