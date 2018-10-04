@@ -6,6 +6,6 @@ This system is being developed to replace large Excel sheets with a database and
 
 See the [Project Plan](https://github.com/TornOne/Tarkvaraprojekt/wiki/Project-Plan) for the managerial info on the project.  
 [Nonfunctional Requirements](https://github.com/TornOne/Tarkvaraprojekt/wiki/Nonfunctional-Requirements) lists the more technical details,  
-[Prject Vison and Functional Requirements](https://github.com/TornOne/Tarkvaraprojekt/wiki/Project-Vision-and-Functional-Requirements) offers a more general overview of the planned functionality, while the  
+[Functional Requirements](https://github.com/TornOne/Tarkvaraprojekt/wiki/Functional-Requirements) offers a more general overview of the planned functionality, while the  
 [Issue Tracker](https://github.com/TornOne/Tarkvaraprojekt/issues) lists all the related tasks and bugs, as well as any other tasks that need to be completed.  
 [Meeting Minutes](https://github.com/TornOne/Tarkvaraprojekt/wiki/Meeting-Minutes) can be all found here.
