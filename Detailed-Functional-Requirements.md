@@ -94,6 +94,28 @@ Postconditions | Administrator is logged in, the deleted user has been removed t
 4a. Administrator has cancelled its deletion by clicking on the button "Cancel"  
 <- 1. System closes its pop up window and the table of account is unchanged  
 
+### Use case UC-6: Adding new domestic violence victims
+| | |
+--- | ---
+Related Requirements | [FR-8](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
+Initiating Actor | User
+Actor's Goal | To add a new domestic violence victim entry
+Participating Actors | Table of accounts, User
+Preconditions | User is logged in, User is on overview page
+Postconditions | User is logged in, the added victim can be found via UC-2
+
+#### Flow of Events for Main Success Scenario:
+-> 1. Include::Search (UC-2) - User has determined that the victim is not listed in the database 
+-> 2. User clicks the button named "UUS ISIK" 
+-> 3. User fills out the required form inputs (first name, last name?) and optional inputs if they exist
+-> 4. User selects the region from where the entry is being made via drop-down list
+-> 5. Administrator confirms its selection by pressing the button "SALVESTA"    
+ 
+
+#### Flow of Events for Extensions (Alternate Scenarios):
+5a. Administrator has cancelled its deletion by clicking on the button "TÜHISTA"  
+<- 1. System redirects the user to the overview page and the new victim is not added to database 
+
 <!--- "Automatic" issue linking --->
 [#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
 [#2]: https://github.com/TornOne/Tarkvaraprojekt/issues/2
