@@ -48,10 +48,29 @@ Postconditions | User is logged in, User is on the overview page
 <- 3. System verifies entered infromation  
 <- 4. Upon successful authentication the system directs the user to the overview page  
 
+### Use case UC-3: Administrator adding new account
+| | |
+--- | ---
+Related Requirements | FR-4
+Initiating Actor | Administrator
+Actor's Goal | To create a new account
+Participating Actors | Table of accounts
+Preconditions | Administrator is logged in; Administrator is on page "Kasutajad"
+Postconditions | User is logged in, an entry has been added to table of accounts
+
+#### Flow of Events for Main Success Scenario:
+-> 1. Administrator clicks on the button "Lisa kasutaja" 
+-> 2. Administrator enters the new user's name, username and password  
+-> 3. Administrator selects the new user's district from a drop-down list  
+<- 4. Administrator clicks on the button "Kinnita"    
+<- 5. Administrator is notified by the system that a new account has been made  
+<- 6. The table of accounts is updated with the new account entry  
+
 #### Flow of Events for Extensions (Alternate Scenarios):
-3a. User has entered invalid username/password combination  
-<- 1. System detects error and signals to the actor   
-<- 2. System does not grant user access to the application  
+2a. Administrator has left either new user's name, username, or password field empty  
+<- 1. System detects error and signals to the actor via highlighting empty fields  
+3a. Administrator has not selected a district for the new user  
+<- 1. System detects error and signals to the actor via highlighting the empty field  
 
 <!--- "Automatic" issue linking --->
 [#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
