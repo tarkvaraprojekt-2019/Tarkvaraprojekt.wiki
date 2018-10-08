@@ -32,6 +32,27 @@ Postconditions | None worth mentioning
 <- 1. System detects error and signals to the actor [#26], [#27]  
 <- 2. System displays no victim information or cases  
 
+### Use case UC-3: Login
+| | |
+--- | ---
+Related Requirements | FR-1
+Initiating Actor | User
+Actor's Goal | To sign into the application
+Participating Actors | User's web browser
+Preconditions | User is logged out; User is on the landing page of the application
+Postconditions | User is logged in, User is on the overview page
+
+#### Flow of Events for Main Success Scenario:
+-> 1. User enters its username and password
+-> 2. User click on the button "SISENE"
+<- 3. System verifies entered infromation
+<- 4. Upon successful authentication the system directs the user to the overview page
+
+#### Flow of Events for Extensions (Alternate Scenarios):
+3a. User has entered invalid username/password combination
+<- 1. System detects error and signals to the actor 
+<- 2. System does not grant user access to the application
+
 <!--- "Automatic" issue linking --->
 [#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
 [#2]: https://github.com/TornOne/Tarkvaraprojekt/issues/2
