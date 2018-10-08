@@ -105,10 +105,10 @@ Preconditions | User is logged in, User is on overview page
 Postconditions | User is logged in, the added victim can be found via UC-2
 
 #### Flow of Events for Main Success Scenario:
--> 1. Include::Search (UC-2) - User has determined that the victim is not listed in the database 
--> 2. User clicks the button named "UUS ISIK" 
--> 3. User fills out the required form inputs (first name, last name?) and optional inputs if they exist
--> 4. User selects the region from where the entry is being made via drop-down list
+-> 1. Include::Search (UC-2) - User has determined that the victim is not listed in the database  
+-> 2. User clicks the button named "UUS ISIK"   
+-> 3. User fills out the required form inputs (first name, last name?) and optional inputs if they exist  
+-> 4. User selects the region from where the entry is being made via drop-down list  
 -> 5. Administrator confirms its selection by pressing the button "SALVESTA"    
  
 
