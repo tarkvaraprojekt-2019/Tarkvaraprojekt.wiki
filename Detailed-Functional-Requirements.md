@@ -16,7 +16,7 @@ Postconditions | User is logged out
 ### Use case UC-2: Search
 | | |
 --- | ---
-Related Requirements | FR-8
+Related Requirements | [FR-8](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
 Initiating Actor | User
 Actor's Goal | To find detail on victim and cases relating to a certain victim ID
 Participating Actors | None worth mentioning
@@ -35,7 +35,7 @@ Postconditions | None worth mentioning
 ### Use case UC-3: Login
 | | |
 --- | ---
-Related Requirements | FR-1
+Related Requirements | [FR-1](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
 Initiating Actor | User
 Actor's Goal | To sign into the application
 Participating Actors | None worth mentioning
@@ -51,7 +51,7 @@ Postconditions | User is logged in, User is on the overview page
 ### Use case UC-4: Administrator adding new account
 | | |
 --- | ---
-Related Requirements | FR-4
+Related Requirements | [FR-4](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
 Initiating Actor | Administrator
 Actor's Goal | To create a new account
 Participating Actors | Table of accounts
