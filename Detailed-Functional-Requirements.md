@@ -38,7 +38,7 @@ Postconditions | None worth mentioning
 Related Requirements | FR-1
 Initiating Actor | User
 Actor's Goal | To sign into the application
-Participating Actors | User's web browser
+Participating Actors | None worth mentioning
 Preconditions | User is logged out; User is on the landing page of the application
 Postconditions | User is logged in, User is on the overview page
 
