@@ -43,15 +43,15 @@ Preconditions | User is logged out; User is on the landing page of the applicati
 Postconditions | User is logged in, User is on the overview page
 
 #### Flow of Events for Main Success Scenario:
--> 1. User enters its username and password
--> 2. User click on the button "SISENE"
-<- 3. System verifies entered infromation
-<- 4. Upon successful authentication the system directs the user to the overview page
+-> 1. User enters its username and password  
+-> 2. User click on the button "SISENE"  
+<- 3. System verifies entered infromation  
+<- 4. Upon successful authentication the system directs the user to the overview page  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
-3a. User has entered invalid username/password combination
-<- 1. System detects error and signals to the actor 
-<- 2. System does not grant user access to the application
+3a. User has entered invalid username/password combination  
+<- 1. System detects error and signals to the actor   
+<- 2. System does not grant user access to the application  
 
 <!--- "Automatic" issue linking --->
 [#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
