@@ -5,9 +5,9 @@ The roles are not entirely binding, but we expect each person to mainly deal wit
 ### Non-administrative roles
 * Server setup and configuration - Oskar
 * Database administration and queries - Oskar, Ott
-* Backend coding - Oskar, Ott, Alo
+* Backend coding - Oskar, Ott
 * Javascript coding - Kristjan, Alo
-* HTML, CSS (layout and design) - Kristjan, Ott, Alo
+* HTML, CSS (layout and design) - Kristjan, Alo
 
 ### Administrative roles
 * Meeting scheduling with the client - Alo
