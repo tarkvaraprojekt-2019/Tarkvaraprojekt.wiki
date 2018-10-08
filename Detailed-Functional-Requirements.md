@@ -48,7 +48,7 @@ Postconditions | User is logged in, User is on the overview page
 <- 3. System verifies entered infromation  
 <- 4. Upon successful authentication the system directs the user to the overview page  
 
-### Use case UC-3: Administrator adding new account
+### Use case UC-4: Administrator adding new account
 | | |
 --- | ---
 Related Requirements | FR-4
