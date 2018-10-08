@@ -1,7 +1,7 @@
 ### Use Case UC-1: Logout
 | | |
 --- | ---
-Related Requirements | FR-2
+Related Requirements | [FR-2](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
 Initiating Actor | User
 Actor's Goal | To sign out of the application
 Participating Actors | User's web browser
