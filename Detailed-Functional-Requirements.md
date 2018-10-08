@@ -56,13 +56,13 @@ Initiating Actor | Administrator
 Actor's Goal | To create a new account
 Participating Actors | Table of accounts
 Preconditions | Administrator is logged in; Administrator is on page "Kasutajad"
-Postconditions | User is logged in, an entry has been added to table of accounts
+Postconditions | Administrator is logged in, an entry has been added to table of accounts
 
 #### Flow of Events for Main Success Scenario:
 -> 1. Administrator clicks on the button "Lisa kasutaja" 
 -> 2. Administrator enters the new user's name, username and password  
 -> 3. Administrator selects the new user's district from a drop-down list  
-<- 4. Administrator clicks on the button "Kinnita"    
+-> 4. Administrator clicks on the button "Kinnita"    
 <- 5. Administrator is notified by the system that a new account has been made  
 <- 6. The table of accounts is updated with the new account entry  
 
@@ -71,6 +71,28 @@ Postconditions | User is logged in, an entry has been added to table of accounts
 <- 1. System detects error and signals to the actor via highlighting empty fields  
 3a. Administrator has not selected a district for the new user  
 <- 1. System detects error and signals to the actor via highlighting the empty field  
+
+### Use case UC-5: Administrator deleting existing account
+| | |
+--- | ---
+Related Requirements | [FR-5](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
+Initiating Actor | Administrator
+Actor's Goal | To delete an new account
+Participating Actors | Table of accounts, User
+Preconditions | Administrator is logged in; Administrator is on page "Kasutajad", User to be deleted is listed on the table of accounts
+Postconditions | Administrator is logged in, the deleted user has been removed to table of accounts, the deleted user cannot access the application
+
+#### Flow of Events for Main Success Scenario:
+-> 1. Administrator locates the user to be deleted on the table of accounts   
+-> 2. Administrator clicks the button named delete located next to the user's entry   
+<- 3. The system asks for confirmation via pop up window  
+-> 4. Administrator confirms its selection      
+<- 5. The system restricts the deleted user's access to the application  
+<- 6. The table of accounts is updated with the removal of the deleted account   
+
+#### Flow of Events for Extensions (Alternate Scenarios):
+4a. Administrator has cancelled its deletion by clicking on the button "Cancel"  
+<- 1. System closes its pop up window and the table of account is unchanged  
 
 <!--- "Automatic" issue linking --->
 [#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
