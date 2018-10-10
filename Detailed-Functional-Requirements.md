@@ -183,8 +183,8 @@ Postconditions | User is logged in, The modified case entry is visible in the ca
 
 #### Flow of Events for Main Success Scenario:
 -> 1. User clicks the button named "MUUDA JUHTUMIT" next to the case they wish to change   
--> 2. User is redirected to a page named "MUUDA JUHTUMIT"  
--> 3. User fills out the appropriate fields with the new information received from the victim 
+-> 2. User is redirected to a page named "MUUDA JUHTUMIT"    
+-> 3. User fills out the appropriate fields with the new information received from the victim  
 -> 4. User confirms the validity of the infromation by pressing the button "SALVESTA"   
 -> 5. System saves the case to the database   
 <- 6. User is notified by the system that the case has been changed  
