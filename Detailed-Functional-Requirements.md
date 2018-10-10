@@ -221,13 +221,40 @@ Postconditions | User is logged in
  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
-4a. User has left some required fields empty that were previously filled 
+4a. User has left some required fields empty that were previously filled  
 <- 1. The empty field is highlighted upon losing focus  
 <- 2. System does not save the modified information to the database. User stays on the same view.  
 4b. User clicks "TÜHISTA" button instead of "SALVESTA"  
 <- 1. System does not save the modified information to the database. The victim data is replaced with previous information.  
 
+### Use case UC-11: Modify existing entry of domestic violence victims
+| | |
+--- | ---
+Related Requirements | [FR-13](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements) [FR-14](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements) 
+Initiating Actor | Administrator
+Actor's Goal | To download an aggregated report of the victim and incident data
+Participating Actors | None worth mentioning
+Preconditions | Administrator is logged in, Administrator is on page "ARUANDLUS"
+Postconditions | Administrator is logged in
 
+#### Flow of Events for Main Success Scenario:
+-> 1. Administrator selects the beginning of the timeframe from where data is collected by clicking on the calendar button named "ANDMED ALATES KUUPÄEVAST:"    
+-> 2. Administrator selects the ending of the timeframe from where data is collected by clicking on the calendar button named "ANDMED KUNI KUUPÄEVAST"    
+-> 3. Administrator selects the attributes related to the victim that they wish to export from the column named "ISIKU ATRIBUUDID"  
+-> 4. Administrator selects the attributes related to the cases that they wish to export from the column named "JUHTUMI ATRIBUUDID"  
+-> 5. Administrator clicks on the button "LAADI ANDMED ALLA" to download the data  
+<- 6. System notifies the administrator when the data has finished downloading  
+
+#### Flow of Events for Extensions (Alternate Scenarios):
+1a. Administrator selects the beginning of the timeframe but not the ending  
+<- 1. System interprets this as selecting data from the selected date to the current date  
+2a. Administrator selects the ending of the timeframe but not the beginning  
+<- 1. System interprets this as selecting data from the first entry to the selected date  
+3-4a. Administrator does not select any attributes  
+<- 1. System notifies the administrator that at least one attribute has to be selected. The report is not downloaded and the administrator stays on the same page.  
+5a. Administrator clicks the button "TAGASI" instead  
+<- 1. System redirects the administrator to the page where they clicked from to the page "ARUANDLUS".  
+  
 
 
 <!--- "Automatic" issue linking --->
