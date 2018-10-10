@@ -127,20 +127,51 @@ Preconditions | User is logged in, User is on page "SÄTTED"
 Postconditions | User is logged in
 
 #### Flow of Events for Main Success Scenario:
--> 1. User clicks the button named "MUUDA PAROOLI"     
+-> 1. User clicks the button named "MUUDA PAROOLI" and is redirected to page named "MUUDA PAROOLI"   
 -> 2. User enters their new password in the fields "UUS PAROOL ESIMEST KORDA" and "UUS PAROOL TEIST KORDA"  
 -> 3. User confirms its selection by pressing the button "SALVESTA"  
 -> 4. System edits the database entry of the user's password
--> 5. User is notified by the system that their password has changed  
+<- 5. User is notified by the system that their password has changed  
  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. User has entered mismatching passwords in the two fields  
 <- 1. System notifies the user of mismatching passwords and highlights the two fields. Password is unchanged.  
 2b. User has entered a password that is not 8 characters long (**EXTRA CONDITIONS**)  
-<- 1. System notifies the user of incorrect password type and highlights the two fields. Password is unchanged.  
+<- 1. System notifies the user of incorrect password type and highlights the two fields. Password is unchanged. 
+3a. User clicks "TÜHISTA" button instead of "SALVESTA"
+<- 1. User is redirected back to page "SÄTTED". Password is unchanged.  
 4a. System fails to edit the user's password  
 <- 1. System notifies the user of an unknown error. Password is unchanged.  
+
+### Use case UC-8: Add new entry of domestic violence case for existing victims
+| | |
+--- | ---
+Related Requirements | [FR-10](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
+Initiating Actor | User
+Actor's Goal | To add a new case for an existing victim
+Participating Actors | Victim
+Preconditions | User is logged in, An entry of the victim exists in the database, User is on Victim's page, User has received information about the victim's case
+Postconditions | User is logged in, Victim page has an entry in the cases table
+
+#### Flow of Events for Main Success Scenario:
+-> 1. User clicks the button named "LISA JUHTUM"   
+-> 2. User is redirected to a page named "LISA UUS JUHTUM"  
+-> 3. User fills out the required fields with the information received from victim    
+-> 4. User confirms the validity of the infromation by pressing the button "SALVESTA"   
+-> 5. System saves the case to the database   
+<- 6. User is notified by the system that the case has been added  
+<- 7. User is redirected to the victim's page  
+ 
+
+#### Flow of Events for Extensions (Alternate Scenarios):
+4a. User has left some required fields empty   
+<- 1. The empty field is highlighted upon losing focus  
+<- 2. System does not save the case to the databse. User stays on the same page.  
+4b. User clicks "TÜHISTA" button instead of "SALVESTA"  
+<- 1. System does not save the case to the database. User is redirected back to the victim's page.  
+
+
 
 <!--- "Automatic" issue linking --->
 [#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
