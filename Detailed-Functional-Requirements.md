@@ -227,7 +227,7 @@ Postconditions | User is logged in
 4b. User clicks "TÜHISTA" button instead of "SALVESTA"  
 <- 1. System does not save the modified information to the database. The victim data is replaced with previous information.  
 
-### Use case UC-11: Modify existing entry of domestic violence victims
+### Use case UC-11: Download aggregated report
 | | |
 --- | ---
 Related Requirements | [FR-13](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements) [FR-14](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements) 
@@ -255,6 +255,29 @@ Postconditions | Administrator is logged in
 5a. Administrator clicks the button "TAGASI" instead  
 <- 1. System redirects the administrator to the page where they clicked from to the page "ARUANDLUS".  
   
+### Use case UC-12: Import existing victim and incident data
+| | |
+--- | ---
+Related Requirements | [FR-13](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements) [FR-14](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements) 
+Initiating Actor | Administrator
+Actor's Goal | To import a .csv file containing existing victim and incident data to the system
+Participating Actors | None worth mentioning
+Preconditions | Administrator is logged in, Administrator is on page "VARUNDUS", Administrator has a .csv file containing existing victim and incident data
+Postconditions | Administrator is logged in, database contains data from imported .csv file
+
+#### Flow of Events for Main Success Scenario:  
+-> 1. Administrator clicks on the button "IMPORDI ANDMED ANDMEBAASI"     
+-> 2. Administrator selects a .csv file to be imported  
+<- 3. The system asks for confirmation to import this file  
+-> 4. Administrator confirms their selection  
+-> 5. The system adds .csv file data into the database  
+<- 6. System notifies the administrator when the database has finished updating the data  
+
+#### Flow of Events for Extensions (Alternate Scenarios):
+2a. Administrator a file that is not .csv or contains inappropriate data  
+<- 1. System notifies the administrator that the data could not be imported. Database is unchanged and administrator stays on page "VARUNDUS"   
+3a. Administrator cancels their selection   
+<- 1. Database is unchanged and user stays on page VARUNDUS 
 
 
 <!--- "Automatic" issue linking --->
