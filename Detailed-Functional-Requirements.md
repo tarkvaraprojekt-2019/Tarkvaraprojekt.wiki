@@ -167,9 +167,37 @@ Postconditions | User is logged in, Victim page has an entry in the cases table
 #### Flow of Events for Extensions (Alternate Scenarios):
 4a. User has left some required fields empty   
 <- 1. The empty field is highlighted upon losing focus  
-<- 2. System does not save the case to the databse. User stays on the same page.  
+<- 2. System does not save the case to the database. User stays on the same page.  
 4b. User clicks "TÜHISTA" button instead of "SALVESTA"  
 <- 1. System does not save the case to the database. User is redirected back to the victim's page.  
+
+### Use case UC-9: Modify existing entry of domestic violence case for existing victims
+| | |
+--- | ---
+Related Requirements | [FR-11](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
+Initiating Actor | User
+Actor's Goal | To modify an existing case for an existing victim
+Participating Actors | Victim
+Preconditions | User is logged in, An entry of the victim exists in the database, User is on Victim's page, User has received new information about the victim's case, Victim page has an entry in the cases table
+Postconditions | User is logged in, The modified case entry is visible in the cases table
+
+#### Flow of Events for Main Success Scenario:
+-> 1. User clicks the button named "MUUDA JUHTUMIT" next to the case they wish to change   
+-> 2. User is redirected to a page named "MUUDA JUHTUMIT"  
+-> 3. User fills out the appropriate fields with the new information received from the victim 
+-> 4. User confirms the validity of the infromation by pressing the button "SALVESTA"   
+-> 5. System saves the case to the database   
+<- 6. User is notified by the system that the case has been changed  
+<- 7. User is redirected to the victim's page  
+ 
+
+#### Flow of Events for Extensions (Alternate Scenarios):
+4a. User has left some required fields empty that were previously filled
+<- 1. The empty field is highlighted upon losing focus  
+<- 2. System does not save the modified case to the database. User stays on the same page.  
+4b. User clicks "TÜHISTA" button instead of "SALVESTA"  
+<- 1. System does not save the modified case to the database. User is redirected back to the victim's page.  
+
 
 
 
