@@ -174,7 +174,7 @@ Postconditions | User is logged in, Victim page has an entry in the cases table
 ### Use case UC-9: Modify existing entry of domestic violence case for existing victims
 | | |
 --- | ---
-Related Requirements | [FR-11](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
+Related Requirements | [FR-12](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
 Initiating Actor | User
 Actor's Goal | To modify an existing case for an existing victim
 Participating Actors | Victim
@@ -183,7 +183,7 @@ Postconditions | User is logged in, The modified case entry is visible in the ca
 
 #### Flow of Events for Main Success Scenario:
 -> 1. User clicks the button named "MUUDA JUHTUMIT" next to the case they wish to change   
--> 2. User is redirected to a page named "MUUDA JUHTUMIT"    
+-> 2. User is redirected to a page named "MUUDA JUHTUMIT" where fields are autofilled with pre-existing info      
 -> 3. User fills out the appropriate fields with the new information received from the victim  
 -> 4. User confirms the validity of the infromation by pressing the button "SALVESTA"   
 -> 5. System saves the case to the database   
@@ -197,6 +197,35 @@ Postconditions | User is logged in, The modified case entry is visible in the ca
 <- 2. System does not save the modified case to the database. User stays on the same page.  
 4b. User clicks "TÜHISTA" button instead of "SALVESTA"  
 <- 1. System does not save the modified case to the database. User is redirected back to the victim's page.  
+
+### Use case UC-10: Modify existing entry of domestic violence victims
+| | |
+--- | ---
+Related Requirements | [FR-11](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
+Initiating Actor | User
+Actor's Goal | To modify an existing victim's information
+Participating Actors | Victim
+Preconditions | User is logged in, An entry of the victim exists in the database, User is on Victim's page, User has received new information about the victim
+Postconditions | User is logged in
+
+#### Flow of Events for Main Success Scenario:
+-> 1. User clicks the button named "MUUDA ISIKUANDMEID"  
+<- 2. Fields about the victim that were previously not modifiable become modifiable   
+<- 3. The button "MUUDA JUHTUMIT" is replaced with buttons "SALVESTA" and "TÜHISTA"  
+-> 4. User fills out the appropriate fields with the new information about the victim  
+-> 5. User confirms the validity of the infromation by pressing the button "SALVESTA"   
+-> 6. System saves the new information to the database   
+<- 7. Buttons "SALVESTA" and "TÜHISTA" are replaced with "MUUDA ISIKUANDMEID" 
+<- 8. Modifiable fields become again unmodifiable  
+<- 9. User is notified by the system that information about the victim has been changed  
+ 
+
+#### Flow of Events for Extensions (Alternate Scenarios):
+4a. User has left some required fields empty that were previously filled 
+<- 1. The empty field is highlighted upon losing focus  
+<- 2. System does not save the modified information to the database. User stays on the same view.  
+4b. User clicks "TÜHISTA" button instead of "SALVESTA"  
+<- 1. System does not save the modified information to the database. The victim data is replaced with previous information.  
 
 
 
