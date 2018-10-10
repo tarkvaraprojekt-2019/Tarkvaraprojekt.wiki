@@ -271,13 +271,13 @@ Postconditions | Administrator is logged in, database contains data from importe
 <- 3. The system asks for confirmation to import this file  
 -> 4. Administrator confirms their selection  
 -> 5. The system adds .csv file data into the database  
-<- 6. System notifies the administrator when the database has finished updating the data  
+<- 6. System notifies the administrator when the database has finished updating the data   
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. Administrator a file that is not .csv or contains inappropriate data  
 <- 1. System notifies the administrator that the data could not be imported. Database is unchanged and administrator stays on page "VARUNDUS"   
 3a. Administrator cancels their selection   
-<- 1. Database is unchanged and user stays on page VARUNDUS 
+<- 1. Database is unchanged and user stays on page "VARUNDUS" 
 
 ### Use case UC-13: Download database backup
 | | |
@@ -298,6 +298,31 @@ Postconditions | Administrator is logged in, Administrator has a backup version 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. System fails to create backup file  
 <- 1. System notifies the administrator that the backup could not be exported. Database is unchanged and administrator stays on page "VARUNDUS"    
+
+### Use case UC-14: Restore database
+| | |
+--- | ---
+Related Requirements | [FR-18](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements) 
+Initiating Actor | Administrator
+Actor's Goal | To import a database backup file to restore the database to a certain version
+Participating Actors | None worth mentioning
+Preconditions | Administrator is logged in, Administrator is on page "VARUNDUS", Administrator has a backup database file
+Postconditions | Administrator is logged in, database is restored to the backup version
+
+#### Flow of Events for Main Success Scenario:  
+-> 1. Administrator clicks on the button "TAASTA ANDMEBAAS VARUNDUSFAILIGA"    
+-> 2. Administrator selects the backup file to be used  
+<- 3. The system asks for confirmation to import this file 
+-> 4. Administrator confirms their selection  
+-> 5. The system modifies the database to correspond to the backup file  
+<- 6. System notifies the administrator when the database has finished being restored to the backup version
+
+#### Flow of Events for Extensions (Alternate Scenarios):
+2a. Administrator a file that is not a database backup file  
+<- 1. System notifies the administrator that the database could not be restored to an earlier version. Database is unchanged and administrator stays on page "VARUNDUS"   
+3a. Administrator cancels their selection   
+<- 1. Database is unchanged and user stays on page "VARUNDUS" 
+
 
 
 <!--- "Automatic" issue linking --->
