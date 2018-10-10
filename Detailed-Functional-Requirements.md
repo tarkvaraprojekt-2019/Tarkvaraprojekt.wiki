@@ -122,7 +122,7 @@ Postconditions | User is logged in, the added victim can be found via UC-2
 Related Requirements | [FR-3](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
 Initiating Actor | User
 Actor's Goal | To change their existing password
-Participating Actors | 
+Participating Actors | None worth mentioning
 Preconditions | User is logged in, User is on page "SÄTTED"
 Postconditions | User is logged in
 
