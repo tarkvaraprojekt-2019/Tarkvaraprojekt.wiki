@@ -135,9 +135,9 @@ Postconditions | User is logged in
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. User has entered mismatching passwords in the two fields
-<- 1. System notifies the user of mismatching passwords and highlights the two fields. Password is unchanged.
+<- 1. System notifies the user of mismatching passwords and highlights the two fields. Password is unchanged.  
 2b. User has entered a password that is not 8 characters long (**EXTRA CONDITIONS**)
-<- 1. System notifies the user of incorrect password type and highlights the two fields. Password is unchanged.
+<- 1. System notifies the user of incorrect password type and highlights the two fields. Password is unchanged.  
 
 <!--- "Automatic" issue linking --->
 [#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
