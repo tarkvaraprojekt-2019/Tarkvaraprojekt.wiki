@@ -9,7 +9,7 @@ Preconditions | User is logged in
 Postconditions | User is logged out
 
 #### Flow of Events for Main Success Scenario:
--> 1. User clicks on the button "Logout" [#10]  
+-> 1. User clicks on the button "Logi välja"  
 <- 2. System clears any cookies and other session-related info from User's web browser  
 <- 3. System redirects User to the landing page  
 
@@ -18,19 +18,21 @@ Postconditions | User is logged out
 --- | ---
 Related Requirements | [FR-7](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
 Initiating Actor | User
-Actor's Goal | To find detail on victim and cases relating to a certain victim ID
+Actor's Goal | To find details on a victim and cases relating to them
 Participating Actors | None worth mentioning
 Preconditions | User is logged in
 Postconditions | None worth mentioning
 
 #### Flow of Events for Main Success Scenario:
--> 1. User enters a victim ID and clicks "Search"  
-<- 2. System retrieves and displays victim information and the set of cases relating to that victim ID [#26], [#27]  
+-> 1. User fills any of the following fields "Eesnimi", "Perekonnanimi", "Isikukood", "Telefoninumber", "Meiliaadress", "Kliendi nr", and clicks "Otsi"  
+<- 2. System retrieves and displays a list of all found victims  
+-> 3. User clicks on a victim
+<- 4. System redirects User to the victim's page
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. Victim ID is not associated with any cases or the User has insufficient rights to access them  
-<- 1. System detects error and signals to the actor [#26], [#27]  
-<- 2. System displays no victim information or cases  
+<- 1. System detects error and signals to the actor  
+<- 2. System displays no victims
 
 ### Use case UC-3: Login
 | | |
@@ -39,13 +41,13 @@ Related Requirements | [FR-1](https://github.com/tarkvaraprojekt-2019/Tarkvarapr
 Initiating Actor | User
 Actor's Goal | To sign into the application
 Participating Actors | None worth mentioning
-Preconditions | User is logged out; User is on the landing page of the application
+Preconditions | User is logged out, User is on the landing page of the application
 Postconditions | User is logged in, User is on the overview page
 
 #### Flow of Events for Main Success Scenario:
--> 1. User enters its username and password  
+-> 1. User enters their username and password  
 -> 2. User click on the button "SISENE"  
-<- 3. System verifies entered infromation  
+<- 3. System verifies entered information  
 <- 4. Upon successful authentication the system directs the user to the overview page  
 
 ### Use case UC-4: Administrator adding new account
@@ -59,7 +61,7 @@ Preconditions | Administrator is logged in; Administrator is on page "Kasutajad"
 Postconditions | Administrator is logged in, an entry has been added to table of accounts
 
 #### Flow of Events for Main Success Scenario:
--> 1. Administrator clicks on the button "Lisa kasutaja" 
+-> 1. Administrator clicks on the button "Lisa kasutaja"  
 -> 2. Administrator enters the new user's name, username and password  
 -> 3. Administrator selects the new user's district from a drop-down list  
 -> 4. Administrator clicks on the button "Kinnita"    
@@ -337,46 +339,8 @@ Postconditions | Administrator is logged in, Administrator has a .csv file conta
 -> 1. Administrator clicks on the button "EKSPORDI ANDMED ANDMEBAASIST"      
 -> 2. The system prepares a .csv file to be downloaded containing all existing victim and incident data  
 <- 3. The system initiates the download of the .csv file.  
-<- 6. System notifies the administrator when the database has finished downloading the .csv data   
+<- 4. System notifies the administrator when the database has finished downloading the .csv data
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. System fails to create .csv file  
-<- 1. System notifies the administrator that the .csv file could not be exported. Database is unchanged and administrator stays on page "VARUNDUS"    
-
-<!--- "Automatic" issue linking --->
-[#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
-[#2]: https://github.com/TornOne/Tarkvaraprojekt/issues/2
-[#3]: https://github.com/TornOne/Tarkvaraprojekt/issues/3
-[#4]: https://github.com/TornOne/Tarkvaraprojekt/issues/4
-[#5]: https://github.com/TornOne/Tarkvaraprojekt/issues/5
-[#6]: https://github.com/TornOne/Tarkvaraprojekt/issues/6
-[#7]: https://github.com/TornOne/Tarkvaraprojekt/issues/7
-[#8]: https://github.com/TornOne/Tarkvaraprojekt/issues/8
-[#9]: https://github.com/TornOne/Tarkvaraprojekt/issues/9
-[#10]: https://github.com/TornOne/Tarkvaraprojekt/issues/10
-[#11]: https://github.com/TornOne/Tarkvaraprojekt/issues/11
-[#12]: https://github.com/TornOne/Tarkvaraprojekt/issues/12
-[#13]: https://github.com/TornOne/Tarkvaraprojekt/issues/13
-[#14]: https://github.com/TornOne/Tarkvaraprojekt/issues/14
-[#15]: https://github.com/TornOne/Tarkvaraprojekt/issues/15
-[#16]: https://github.com/TornOne/Tarkvaraprojekt/issues/16
-[#17]: https://github.com/TornOne/Tarkvaraprojekt/issues/17
-[#18]: https://github.com/TornOne/Tarkvaraprojekt/issues/18
-[#19]: https://github.com/TornOne/Tarkvaraprojekt/issues/19
-[#20]: https://github.com/TornOne/Tarkvaraprojekt/issues/20
-[#21]: https://github.com/TornOne/Tarkvaraprojekt/issues/21
-[#22]: https://github.com/TornOne/Tarkvaraprojekt/issues/22
-[#23]: https://github.com/TornOne/Tarkvaraprojekt/issues/23
-[#24]: https://github.com/TornOne/Tarkvaraprojekt/issues/24
-[#25]: https://github.com/TornOne/Tarkvaraprojekt/issues/25
-[#26]: https://github.com/TornOne/Tarkvaraprojekt/issues/26
-[#27]: https://github.com/TornOne/Tarkvaraprojekt/issues/27
-[#28]: https://github.com/TornOne/Tarkvaraprojekt/issues/28
-[#29]: https://github.com/TornOne/Tarkvaraprojekt/issues/29
-[#30]: https://github.com/TornOne/Tarkvaraprojekt/issues/30
-[#31]: https://github.com/TornOne/Tarkvaraprojekt/issues/31
-[#32]: https://github.com/TornOne/Tarkvaraprojekt/issues/32
-[#33]: https://github.com/TornOne/Tarkvaraprojekt/issues/33
-[#34]: https://github.com/TornOne/Tarkvaraprojekt/issues/34
-[#35]: https://github.com/TornOne/Tarkvaraprojekt/issues/35
-[#36]: https://github.com/TornOne/Tarkvaraprojekt/issues/36
+<- 1. System notifies the administrator that the .csv file could not be exported. Database is unchanged and administrator stays on page "VARUNDUS"
