@@ -130,7 +130,8 @@ Postconditions | User is logged in
 -> 1. User clicks the button named "MUUDA PAROOLI"     
 -> 2. User enters their new password in the fields "UUS PAROOL ESIMEST KORDA" and "UUS PAROOL TEIST KORDA"  
 -> 3. User confirms its selection by pressing the button "SALVESTA"  
--> 4. User is notified by the system that their password has changed  
+-> 4. System edits the database entry of the user's password
+-> 5. User is notified by the system that their password has changed  
  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
@@ -138,6 +139,8 @@ Postconditions | User is logged in
 <- 1. System notifies the user of mismatching passwords and highlights the two fields. Password is unchanged.  
 2b. User has entered a password that is not 8 characters long (**EXTRA CONDITIONS**)  
 <- 1. System notifies the user of incorrect password type and highlights the two fields. Password is unchanged.  
+4a. System fails to edit the user's password  
+<- 1. System notifies the user of an unknown error. Password is unchanged.  
 
 <!--- "Automatic" issue linking --->
 [#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
