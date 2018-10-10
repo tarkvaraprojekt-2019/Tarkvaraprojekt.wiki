@@ -323,7 +323,25 @@ Postconditions | Administrator is logged in, database is restored to the backup 
 3a. Administrator cancels their selection   
 <- 1. Database is unchanged and user stays on page "VARUNDUS" 
 
+### Use case UC-15: Export existing victim and incident data
+| | |
+--- | ---
+Related Requirements | [FR-16](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements) 
+Initiating Actor | Administrator
+Actor's Goal | To export .csv file containing existing victim and incident data from the system
+Participating Actors | None worth mentioning
+Preconditions | Administrator is logged in, Administrator is on page "VARUNDUS", Administrator has sufficient storage on their computer for the .csv file
+Postconditions | Administrator is logged in, Administrator has a .csv file containing all existing victim and incident data
 
+#### Flow of Events for Main Success Scenario:  
+-> 1. Administrator clicks on the button "EKSPORDI ANDMED ANDMEBAASIST"      
+-> 2. The system prepares a .csv file to be downloaded containing all existing victim and incident data  
+<- 3. The system initiates the download of the .csv file.  
+<- 6. System notifies the administrator when the database has finished downloading the .csv data   
+
+#### Flow of Events for Extensions (Alternate Scenarios):
+2a. System fails to create .csv file  
+<- 1. System notifies the administrator that the .csv file could not be exported. Database is unchanged and administrator stays on page "VARUNDUS"    
 
 <!--- "Automatic" issue linking --->
 [#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
