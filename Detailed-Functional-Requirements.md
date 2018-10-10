@@ -16,7 +16,7 @@ Postconditions | User is logged out
 ### Use case UC-2: Search
 | | |
 --- | ---
-Related Requirements | [FR-8](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
+Related Requirements | [FR-7](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
 Initiating Actor | User
 Actor's Goal | To find detail on victim and cases relating to a certain victim ID
 Participating Actors | None worth mentioning
@@ -97,10 +97,10 @@ Postconditions | Administrator is logged in, the deleted user has been removed t
 ### Use case UC-6: Adding new domestic violence victims
 | | |
 --- | ---
-Related Requirements | [FR-8](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
+Related Requirements | [FR-9](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
 Initiating Actor | User
 Actor's Goal | To add a new domestic violence victim entry
-Participating Actors | Table of accounts, User
+Participating Actors | None worth mentioning
 Preconditions | User is logged in, User is on overview page
 Postconditions | User is logged in, the added victim can be found via UC-2
 
@@ -115,6 +115,29 @@ Postconditions | User is logged in, the added victim can be found via UC-2
 #### Flow of Events for Extensions (Alternate Scenarios):
 5a. Administrator has cancelled its deletion by clicking on the button "TÜHISTA"  
 <- 1. System redirects the user to the overview page and the new victim is not added to database 
+
+### Use case UC-7: Changing existing password
+| | |
+--- | ---
+Related Requirements | [FR-3](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
+Initiating Actor | User
+Actor's Goal | To change their existing password
+Participating Actors | 
+Preconditions | User is logged in, User is on page "SÄTTED"
+Postconditions | User is logged in
+
+#### Flow of Events for Main Success Scenario:
+-> 1. User clicks the button named "MUUDA PAROOLI"     
+-> 2. User enters their new password in the fields "UUS PAROOL ESIMEST KORDA" and "UUS PAROOL TEIST KORDA"  
+-> 3. User confirms its selection by pressing the button "SALVESTA"  
+-> 4. User is notified by the system that their password has changed  
+ 
+
+#### Flow of Events for Extensions (Alternate Scenarios):
+2a. User has entered mismatching passwords in the two fields
+<- 1. System notifies the user of mismatching passwords and highlights the two fields. Password is unchanged.
+2b. User has entered a password that is not 8 characters long (**EXTRA CONDITIONS**)
+<- 1. System notifies the user of incorrect password type and highlights the two fields. Password is unchanged.
 
 <!--- "Automatic" issue linking --->
 [#1]: https://github.com/TornOne/Tarkvaraprojekt/issues/1
