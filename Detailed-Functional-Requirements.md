@@ -258,7 +258,7 @@ Postconditions | Administrator is logged in
 ### Use case UC-12: Import existing victim and incident data
 | | |
 --- | ---
-Related Requirements | [FR-13](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements) [FR-14](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements) 
+Related Requirements | [FR-15](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements) 
 Initiating Actor | Administrator
 Actor's Goal | To import a .csv file containing existing victim and incident data to the system
 Participating Actors | None worth mentioning
@@ -278,6 +278,26 @@ Postconditions | Administrator is logged in, database contains data from importe
 <- 1. System notifies the administrator that the data could not be imported. Database is unchanged and administrator stays on page "VARUNDUS"   
 3a. Administrator cancels their selection   
 <- 1. Database is unchanged and user stays on page VARUNDUS 
+
+### Use case UC-13: Download database backup
+| | |
+--- | ---
+Related Requirements | [FR-17](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements) 
+Initiating Actor | Administrator
+Actor's Goal | To obtain a backup of the application's database
+Participating Actors | None worth mentioning
+Preconditions | Administrator is logged in, Administrator is on page "VARUNDUS", Administrator has sufficient storage room on their computer
+Postconditions | Administrator is logged in, Administrator has a backup version of the database
+
+#### Flow of Events for Main Success Scenario:  
+-> 1. Administrator clicks on the button "EXPORDI ANDMEBAAS"     
+-> 2. The system creates a backup file for downloading  
+<- 3. The system initiates the download into the administrators computer  
+<- 4. System notifies the administrator when the backup file has been downloaded  
+
+#### Flow of Events for Extensions (Alternate Scenarios):
+2a. System fails to create backup file  
+<- 1. System notifies the administrator that the backup could not be exported. Database is unchanged and administrator stays on page "VARUNDUS"    
 
 
 <!--- "Automatic" issue linking --->
