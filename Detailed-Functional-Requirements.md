@@ -50,6 +50,11 @@ Postconditions | User is logged in, User is on the overview page
 <- 3. System verifies entered information  
 <- 4. Upon successful authentication the system directs the user to the overview page  
 
+#### Flow of Events for Extensions (Alternate Scenarios):
+3a. System verifies login credentials as incorrect  
+<- 1. System detects error and signals to the actor  
+<- 2. User stays on login page 
+
 ### Use case UC-4: Administrator adding new account
 | | |
 --- | ---
@@ -62,17 +67,13 @@ Postconditions | Administrator is logged in, an entry has been added to table of
 
 #### Flow of Events for Main Success Scenario:
 -> 1. Administrator clicks on the button "Lisa kasutaja"  
--> 2. Administrator enters the new user's name, username and password  
--> 3. Administrator selects the new user's district from a drop-down list  
--> 4. Administrator clicks on the button "Kinnita"    
-<- 5. Administrator is notified by the system that a new account has been made  
-<- 6. The table of accounts is updated with the new account entry  
+-> 2. Administrator enters the new user's username and password  
+-> 3. Administrator clicks on the button "Kinnita"    
+<- 4. The table of accounts is updated with the new account entry  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
-2a. Administrator has left either new user's name, username, or password field empty  
+2a. Administrator has left either new user's username, or password field empty  
 <- 1. System detects error and signals to the actor via highlighting empty fields  
-3a. Administrator has not selected a district for the new user  
-<- 1. System detects error and signals to the actor via highlighting the empty field  
 
 ### Use case UC-5: Administrator deleting existing account
 | | |
@@ -89,10 +90,12 @@ Postconditions | Administrator is logged in, the deleted user has been removed t
 -> 2. Administrator clicks the button named delete located next to the user's entry   
 <- 3. The system asks for confirmation via pop up window  
 -> 4. Administrator confirms its selection      
-<- 5. The system restricts the deleted user's access to the application  
+<- 5. The system removes the deleted user's login details from the database  
 <- 6. The table of accounts is updated with the removal of the deleted account   
 
 #### Flow of Events for Extensions (Alternate Scenarios):
+2a. Administrator tries to delete themselves
+<- 1. System does not allow to delete administrator and displays an error. Table of accounts is unchanged.
 4a. Administrator has cancelled its deletion by clicking on the button "Cancel"  
 <- 1. System closes its pop up window and the table of account is unchanged  
 
@@ -109,7 +112,7 @@ Postconditions | User is logged in, the added victim can be found via UC-2
 #### Flow of Events for Main Success Scenario:
 -> 1. Include::Search (UC-2) - User has determined that the victim is not listed in the database  
 -> 2. User clicks the button named "UUS ISIK"   
--> 3. User fills out the required form inputs (first name, last name?) and optional inputs if they exist  
+-> 3. User fills out the form inputs the user has information about    
 -> 4. User selects the region from where the entry is being made via drop-down list  
 -> 5. Administrator confirms its selection by pressing the button "SALVESTA"    
  
@@ -125,24 +128,24 @@ Related Requirements | [FR-3](https://github.com/tarkvaraprojekt-2019/Tarkvarapr
 Initiating Actor | User
 Actor's Goal | To change their existing password
 Participating Actors | None worth mentioning
-Preconditions | User is logged in, User is on page "SÄTTED"
+Preconditions | User is logged in, User is on page "KASUTAJAD"
 Postconditions | User is logged in
 
 #### Flow of Events for Main Success Scenario:
 -> 1. User clicks the button named "MUUDA PAROOLI" and is redirected to page named "MUUDA PAROOLI"   
 -> 2. User enters their new password in the fields "UUS PAROOL ESIMEST KORDA" and "UUS PAROOL TEIST KORDA"  
 -> 3. User confirms its selection by pressing the button "SALVESTA"  
--> 4. System edits the database entry of the user's password
+-> 4. System edits the database entry of the user's password  
 <- 5. User is notified by the system that their password has changed  
  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. User has entered mismatching passwords in the two fields  
 <- 1. System notifies the user of mismatching passwords and highlights the two fields. Password is unchanged.  
-2b. User has entered a password that is not 8 characters long (**EXTRA CONDITIONS**)  
-<- 1. System notifies the user of incorrect password type and highlights the two fields. Password is unchanged. 
-3a. User clicks "TÜHISTA" button instead of "SALVESTA"
-<- 1. User is redirected back to page "SÄTTED". Password is unchanged.  
+2b. User has entered a password that is not 8 characters long  
+<- 1. System notifies the user of incorrect password type and highlights the two fields. Password is unchanged.  
+3a. User clicks "TÜHISTA" button instead of "SALVESTA"  
+<- 1. User is redirected back to page "KASUTAJAD". Password is unchanged.  
 4a. System fails to edit the user's password  
 <- 1. System notifies the user of an unknown error. Password is unchanged.  
 
@@ -162,9 +165,8 @@ Postconditions | User is logged in, Victim page has an entry in the cases table
 -> 3. User fills out the required fields with the information received from victim    
 -> 4. User confirms the validity of the infromation by pressing the button "SALVESTA"   
 -> 5. System saves the case to the database   
-<- 6. User is notified by the system that the case has been added  
-<- 7. User is redirected to the victim's page  
- 
+<- 6. User is redirected to the victim's page  
+
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 4a. User has left some required fields empty   
@@ -189,12 +191,11 @@ Postconditions | User is logged in, The modified case entry is visible in the ca
 -> 3. User fills out the appropriate fields with the new information received from the victim  
 -> 4. User confirms the validity of the infromation by pressing the button "SALVESTA"   
 -> 5. System saves the case to the database   
-<- 6. User is notified by the system that the case has been changed  
-<- 7. User is redirected to the victim's page  
+<- 6. User is redirected to the victim's page  
  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
-4a. User has left some required fields empty that were previously filled
+4a. User has left some required fields empty that were previously filled  
 <- 1. The empty field is highlighted upon losing focus  
 <- 2. System does not save the modified case to the database. User stays on the same page.  
 4b. User clicks "TÜHISTA" button instead of "SALVESTA"  
@@ -217,16 +218,12 @@ Postconditions | User is logged in
 -> 4. User fills out the appropriate fields with the new information about the victim  
 -> 5. User confirms the validity of the infromation by pressing the button "SALVESTA"   
 -> 6. System saves the new information to the database   
-<- 7. Buttons "SALVESTA" and "TÜHISTA" are replaced with "MUUDA ISIKUANDMEID" 
-<- 8. Modifiable fields become again unmodifiable  
-<- 9. User is notified by the system that information about the victim has been changed  
+<- 7. Buttons "SALVESTA" and "TÜHISTA" are replaced with "MUUDA ISIKUANDMEID"   
+<- 8. Modifiable fields become again unmodifiable    
  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
-4a. User has left some required fields empty that were previously filled  
-<- 1. The empty field is highlighted upon losing focus  
-<- 2. System does not save the modified information to the database. User stays on the same view.  
-4b. User clicks "TÜHISTA" button instead of "SALVESTA"  
+4a. User clicks "TÜHISTA" button instead of "SALVESTA"  
 <- 1. System does not save the modified information to the database. The victim data is replaced with previous information.  
 
 ### Use case UC-11: Download aggregated report
@@ -240,21 +237,20 @@ Preconditions | Administrator is logged in, Administrator is on page "ARUANDLUS"
 Postconditions | Administrator is logged in
 
 #### Flow of Events for Main Success Scenario:
--> 1. Administrator selects the beginning of the timeframe from where data is collected by clicking on the calendar button named "ANDMED ALATES KUUPÄEVAST:"    
--> 2. Administrator selects the ending of the timeframe from where data is collected by clicking on the calendar button named "ANDMED KUNI KUUPÄEVAST"    
--> 3. Administrator selects the attributes related to the victim that they wish to export from the column named "ISIKU ATRIBUUDID"  
--> 4. Administrator selects the attributes related to the cases that they wish to export from the column named "JUHTUMI ATRIBUUDID"  
--> 5. Administrator clicks on the button "LAADI ANDMED ALLA" to download the data  
-<- 6. System notifies the administrator when the data has finished downloading  
+-> 1. Administrator selects the beginning of the timeframe from where data is collected by clicking on the calendar button named "ALATES KUUPÄEVAST:"    
+-> 2. Administrator selects the ending of the timeframe from where data is collected by clicking on the calendar button named "KUNI KUUPÄEVANI"    
+-> 3. Administrator selects the attributes related to the victim and the cases that they wish to export from the column named "ISIKU ATRIBUUDID"  
+-> 4. Administrator clicks on the button "LAADI ARUANNE ALLA" to download the report  
+<- 5. System notifies the administrator when the report has finished downloading  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 1a. Administrator selects the beginning of the timeframe but not the ending  
 <- 1. System interprets this as selecting data from the selected date to the current date  
 2a. Administrator selects the ending of the timeframe but not the beginning  
 <- 1. System interprets this as selecting data from the first entry to the selected date  
-3-4a. Administrator does not select any attributes  
+3a. Administrator does not select any attributes  
 <- 1. System notifies the administrator that at least one attribute has to be selected. The report is not downloaded and the administrator stays on the same page.  
-5a. Administrator clicks the button "TAGASI" instead  
+4a. Administrator clicks the button "TAGASI" instead  
 <- 1. System redirects the administrator to the page where they clicked from to the page "ARUANDLUS".  
   
 ### Use case UC-12: Import existing victim and incident data
