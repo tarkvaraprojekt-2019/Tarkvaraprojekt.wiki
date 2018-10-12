@@ -26,7 +26,7 @@ Postconditions | None worth mentioning
 #### Flow of Events for Main Success Scenario:
 -> 1. User fills any of the following fields "Eesnimi", "Perekonnanimi", "Isikukood", "Telefoninumber", "Meiliaadress", "Kliendi nr", and clicks "Otsi"  
 <- 2. System retrieves and displays a list of all found victims  
--> 3. User clicks on a victim
+-> 3. User clicks on a victim  
 <- 4. System redirects User to the victim's page
 
 #### Flow of Events for Extensions (Alternate Scenarios):
@@ -94,8 +94,8 @@ Postconditions | Administrator is logged in, the deleted user has been removed t
 <- 6. The table of accounts is updated with the removal of the deleted account   
 
 #### Flow of Events for Extensions (Alternate Scenarios):
-2a. Administrator tries to delete themselves
-<- 1. System does not allow to delete administrator and displays an error. Table of accounts is unchanged.
+2a. Administrator tries to delete themselves  
+<- 1. System does not allow to delete administrator and displays an error. Table of accounts is unchanged.  
 4a. Administrator has cancelled its deletion by clicking on the button "Cancel"  
 <- 1. System closes its pop up window and the table of account is unchanged  
 
@@ -240,8 +240,8 @@ Postconditions | Administrator is logged in
 -> 1. Administrator selects the beginning of the timeframe from where data is collected by clicking on the calendar button named "ALATES KUUPÄEVAST:"    
 -> 2. Administrator selects the ending of the timeframe from where data is collected by clicking on the calendar button named "KUNI KUUPÄEVANI"    
 -> 3. Administrator selects the attributes related to the victim and the cases that they wish to export from the column named "ISIKU ATRIBUUDID"  
+<- 4. System notifies the administrator when the report is ready for download  
 -> 4. Administrator clicks on the button "LAADI ARUANNE ALLA" to download the report  
-<- 5. System notifies the administrator when the report has finished downloading  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 1a. Administrator selects the beginning of the timeframe but not the ending  
@@ -250,7 +250,7 @@ Postconditions | Administrator is logged in
 <- 1. System interprets this as selecting data from the first entry to the selected date  
 3a. Administrator does not select any attributes  
 <- 1. System notifies the administrator that at least one attribute has to be selected. The report is not downloaded and the administrator stays on the same page.  
-4a. Administrator clicks the button "TAGASI" instead  
+5a. Administrator clicks the button "TAGASI" instead  
 <- 1. System redirects the administrator to the page where they clicked from to the page "ARUANDLUS".  
   
 ### Use case UC-12: Import existing victim and incident data
@@ -269,10 +269,9 @@ Postconditions | Administrator is logged in, database contains data from importe
 <- 3. The system asks for confirmation to import this file  
 -> 4. Administrator confirms their selection  
 -> 5. The system adds .csv file data into the database  
-<- 6. System notifies the administrator when the database has finished updating the data   
 
 #### Flow of Events for Extensions (Alternate Scenarios):
-2a. Administrator a file that is not .csv or contains inappropriate data  
+2a. Administrator imports a file that is not .csv or contains inappropriate data  
 <- 1. System notifies the administrator that the data could not be imported. Database is unchanged and administrator stays on page "VARUNDUS"   
 3a. Administrator cancels their selection   
 <- 1. Database is unchanged and user stays on page "VARUNDUS" 
@@ -290,8 +289,8 @@ Postconditions | Administrator is logged in, Administrator has a backup version 
 #### Flow of Events for Main Success Scenario:  
 -> 1. Administrator clicks on the button "EXPORDI ANDMEBAAS"     
 -> 2. The system creates a backup file for downloading  
-<- 3. The system initiates the download into the administrators computer  
-<- 4. System notifies the administrator when the backup file has been downloaded  
+<- 3. System notifies the administrator when the backup file is ready for downloading  
+<- 4. The system initiates the download into the administrators computer  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. System fails to create backup file  
@@ -313,7 +312,7 @@ Postconditions | Administrator is logged in, database is restored to the backup 
 <- 3. The system asks for confirmation to import this file 
 -> 4. Administrator confirms their selection  
 -> 5. The system modifies the database to correspond to the backup file  
-<- 6. System notifies the administrator when the database has finished being restored to the backup version
+<- 6. System notifies the administrator when the database has finished being restored to the backup version  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. Administrator a file that is not a database backup file  
@@ -333,9 +332,9 @@ Postconditions | Administrator is logged in, Administrator has a .csv file conta
 
 #### Flow of Events for Main Success Scenario:  
 -> 1. Administrator clicks on the button "EKSPORDI ANDMED ANDMEBAASIST"      
--> 2. The system prepares a .csv file to be downloaded containing all existing victim and incident data  
-<- 3. The system initiates the download of the .csv file.  
-<- 4. System notifies the administrator when the database has finished downloading the .csv data
+-> 2. The system prepares a .csv file to be downloaded containing all existing victim and incident data    
+<- 3. System notifies the administrator when the .csv data is ready for downloading  
+<- 4. The system initiates the download of the .csv file.  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. System fails to create .csv file  
