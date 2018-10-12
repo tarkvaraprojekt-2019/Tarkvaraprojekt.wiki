@@ -113,13 +113,7 @@ Postconditions | User is logged in, the added victim can be found via UC-2
 -> 1. Include::Search (UC-2) - User has determined that the victim is not listed in the database  
 -> 2. User clicks the button named "UUS ISIK"   
 -> 3. User fills out the form inputs the user has information about    
--> 4. User selects the region from where the entry is being made via drop-down list  
--> 5. Administrator confirms its selection by pressing the button "SALVESTA"    
- 
-
-#### Flow of Events for Extensions (Alternate Scenarios):
-5a. Administrator has cancelled its deletion by clicking on the button "TÜHISTA"  
-<- 1. System redirects the user to the overview page and the new victim is not added to database 
+-> 4. Administrator confirms its selection by pressing the button "SALVESTA"
 
 ### Use case UC-7: Changing existing password
 | | |
@@ -128,7 +122,7 @@ Related Requirements | [FR-3](https://github.com/tarkvaraprojekt-2019/Tarkvarapr
 Initiating Actor | User
 Actor's Goal | To change their existing password
 Participating Actors | None worth mentioning
-Preconditions | User is logged in, User is on page "KASUTAJAD"
+Preconditions | User is logged in
 Postconditions | User is logged in
 
 #### Flow of Events for Main Success Scenario:
@@ -142,7 +136,7 @@ Postconditions | User is logged in
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. User has entered mismatching passwords in the two fields  
 <- 1. System notifies the user of mismatching passwords and highlights the two fields. Password is unchanged.  
-2b. User has entered a password that is not 8 characters long  
+2b. User has entered a password that is not at least 8 characters long  
 <- 1. System notifies the user of incorrect password type and highlights the two fields. Password is unchanged.  
 3a. User clicks "TÜHISTA" button instead of "SALVESTA"  
 <- 1. User is redirected back to page "KASUTAJAD". Password is unchanged.  
@@ -160,16 +154,14 @@ Preconditions | User is logged in, An entry of the victim exists in the database
 Postconditions | User is logged in, Victim page has an entry in the cases table
 
 #### Flow of Events for Main Success Scenario:
--> 1. User clicks the button named "LISA JUHTUM"   
--> 2. User is redirected to a page named "LISA UUS JUHTUM"  
--> 3. User fills out the required fields with the information received from victim    
--> 4. User confirms the validity of the infromation by pressing the button "SALVESTA"   
--> 5. System saves the case to the database   
-<- 6. User is redirected to the victim's page  
-
+-> 1. User clicks the button named "LISA JUHTUM"  
+-> 2. User is redirected to the case's page 
+-> 3. User fills out the required fields with the information received from victim  
+-> 4. User confirms the validity of the information by pressing the button "SALVESTA"  
+-> 5. System saves the case to the database
 
 #### Flow of Events for Extensions (Alternate Scenarios):
-4a. User has left some required fields empty   
+4a. User has left some required fields empty  
 <- 1. The empty field is highlighted upon losing focus  
 <- 2. System does not save the case to the database. User stays on the same page.  
 4b. User clicks "TÜHISTA" button instead of "SALVESTA"  
@@ -187,12 +179,11 @@ Postconditions | User is logged in, The modified case entry is visible in the ca
 
 #### Flow of Events for Main Success Scenario:
 -> 1. User clicks the button named "MUUDA JUHTUMIT" next to the case they wish to change   
--> 2. User is redirected to a page named "MUUDA JUHTUMIT" where fields are autofilled with pre-existing info      
+-> 2. User is redirected to the case's page where fields are autofilled with existing info      
 -> 3. User fills out the appropriate fields with the new information received from the victim  
--> 4. User confirms the validity of the infromation by pressing the button "SALVESTA"   
--> 5. System saves the case to the database   
+-> 4. User confirms the validity of the information by pressing the button "SALVESTA"   
+-> 5. System saves the case to the database  
 <- 6. User is redirected to the victim's page  
- 
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 4a. User has left some required fields empty that were previously filled  
@@ -214,13 +205,12 @@ Postconditions | User is logged in
 #### Flow of Events for Main Success Scenario:
 -> 1. User clicks the button named "MUUDA ISIKUANDMEID"  
 <- 2. Fields about the victim that were previously not modifiable become modifiable   
-<- 3. The button "MUUDA JUHTUMIT" is replaced with buttons "SALVESTA" and "TÜHISTA"  
+<- 3. The button "MUUDA ISIKUANDMEID" is replaced with buttons "SALVESTA" and "TÜHISTA"  
 -> 4. User fills out the appropriate fields with the new information about the victim  
--> 5. User confirms the validity of the infromation by pressing the button "SALVESTA"   
+-> 5. User confirms the validity of the information by pressing the button "SALVESTA"   
 -> 6. System saves the new information to the database   
 <- 7. Buttons "SALVESTA" and "TÜHISTA" are replaced with "MUUDA ISIKUANDMEID"   
-<- 8. Modifiable fields become again unmodifiable    
- 
+<- 8. Modifiable fields become again unmodifiable  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 4a. User clicks "TÜHISTA" button instead of "SALVESTA"  
@@ -237,17 +227,17 @@ Preconditions | Administrator is logged in, Administrator is on page "ARUANDLUS"
 Postconditions | Administrator is logged in
 
 #### Flow of Events for Main Success Scenario:
--> 1. Administrator selects the beginning of the timeframe from where data is collected by clicking on the calendar button named "ALATES KUUPÄEVAST:"    
+-> 1. Administrator selects the beginning of the timeframe from where data is collected by clicking on the calendar button named "ALATES KUUPÄEVAST"    
 -> 2. Administrator selects the ending of the timeframe from where data is collected by clicking on the calendar button named "KUNI KUUPÄEVANI"    
--> 3. Administrator selects the attributes related to the victim and the cases that they wish to export from the column named "ISIKU ATRIBUUDID"  
+-> 3. Administrator selects the attributes related to the cases that they wish to export from the given columns  
 <- 4. System notifies the administrator when the report is ready for download  
--> 4. Administrator clicks on the button "LAADI ARUANNE ALLA" to download the report  
+-> 5. Administrator clicks on the button "LAADI ARUANNE ALLA" to download the report  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
-1a. Administrator selects the beginning of the timeframe but not the ending  
-<- 1. System interprets this as selecting data from the selected date to the current date  
-2a. Administrator selects the ending of the timeframe but not the beginning  
-<- 1. System interprets this as selecting data from the first entry to the selected date  
+1a. Administrator does not select the end of the timeframe  
+<- 1. System interprets this as selecting data to the current date  
+2a. Administrator does not select the start of the timeframe  
+<- 1. System interprets this as selecting data from the first entry  
 3a. Administrator does not select any attributes  
 <- 1. System notifies the administrator that at least one attribute has to be selected. The report is not downloaded and the administrator stays on the same page.  
 5a. Administrator clicks the button "TAGASI" instead  
@@ -283,7 +273,7 @@ Related Requirements | [FR-17](https://github.com/tarkvaraprojekt-2019/Tarkvarap
 Initiating Actor | Administrator
 Actor's Goal | To obtain a backup of the application's database
 Participating Actors | None worth mentioning
-Preconditions | Administrator is logged in, Administrator is on page "VARUNDUS", Administrator has sufficient storage room on their computer
+Preconditions | Administrator is logged in, Administrator is on page "VARUNDUS"
 Postconditions | Administrator is logged in, Administrator has a backup version of the database
 
 #### Flow of Events for Main Success Scenario:  
@@ -327,7 +317,7 @@ Related Requirements | [FR-16](https://github.com/tarkvaraprojekt-2019/Tarkvarap
 Initiating Actor | Administrator
 Actor's Goal | To export .csv file containing existing victim and incident data from the system
 Participating Actors | None worth mentioning
-Preconditions | Administrator is logged in, Administrator is on page "VARUNDUS", Administrator has sufficient storage on their computer for the .csv file
+Preconditions | Administrator is logged in, Administrator is on page "VARUNDUS"
 Postconditions | Administrator is logged in, Administrator has a .csv file containing all existing victim and incident data
 
 #### Flow of Events for Main Success Scenario:  
