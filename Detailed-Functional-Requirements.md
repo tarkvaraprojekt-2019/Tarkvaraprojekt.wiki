@@ -68,7 +68,7 @@ Postconditions | Administrator is logged in, an entry has been added to table of
 #### Flow of Events for Main Success Scenario:
 -> 1. Administrator clicks on the button "Lisa kasutaja"  
 -> 2. Administrator enters the new user's username and password  
--> 3. Administrator clicks on the button "Kinnita"    
+-> 3. Administrator clicks on the button "Salvesta"    
 <- 4. The table of accounts is updated with the new account entry  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
