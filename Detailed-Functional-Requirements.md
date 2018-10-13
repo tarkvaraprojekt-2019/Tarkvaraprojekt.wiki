@@ -252,7 +252,7 @@ Preconditions | Administrator is logged in, Administrator is on page "VARUNDUS",
 Postconditions | Administrator is logged in, database contains data from imported .csv file
 
 #### Flow of Events for Main Success Scenario:  
--> 1. Administrator clicks on the button "IMPORDI ANDMED ANDMEBAASI"     
+-> 1. Administrator clicks on the button "LAE ÜLES" under section "Põhitabeli CSV"     
 -> 2. Administrator selects a .csv file to be imported  
 <- 3. The system asks for confirmation to import this file  
 -> 4. Administrator confirms their selection  
