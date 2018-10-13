@@ -9,29 +9,29 @@ Preconditions | User is logged in
 Postconditions | User is logged out
 
 #### Flow of Events for Main Success Scenario:
--> 1. User clicks on the button "Logi välja"  
+-> 1. User clicks on the button "Logi välja"  [Vaade prototüübile](https://i.imgur.com/QaBhJk2.jpg)  
 <- 2. System clears any cookies and other session-related info from User's web browser  
-<- 3. System redirects User to the landing page  
+<- 3. System redirects User to the landing page [Vaade prototüübile](https://i.imgur.com/zqqQx5g.jpg)  
 
 ### Use case UC-2: Search
 | | |
 --- | ---
 Related Requirements | [FR-7](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements)
-Initiating Actor | User
+Initiating Actor | User, Victim
 Actor's Goal | To find details on a victim and cases relating to them
 Participating Actors | None worth mentioning
 Preconditions | User is logged in
 Postconditions | None worth mentioning
 
 #### Flow of Events for Main Success Scenario:
--> 1. User fills the search field with information supposedly related to the victim, and clicks "Otsi"  
-<- 2. System retrieves and displays a list of all found victims  
+-> 1. User fills the search field with information supposedly related to the victim, and clicks "Otsi" [Vaade prototüübile](https://i.imgur.com/Js2Zaqg.jpg)   
+<- 2. System retrieves and displays a list of all found victims  [Vaade prototüübile](https://i.imgur.com/k8NKTbZ.jpg)   
 -> 3. User clicks on a victim  
-<- 4. System redirects User to the victim's page
+<- 4. System redirects User to the victim's page  [Vaade prototüübile](https://i.imgur.com/PgykdfV.jpg)   
 
 #### Flow of Events for Extensions (Alternate Scenarios):
-2a. Victim ID is not associated with any cases or the User has insufficient rights to access them  
-<- 1. System detects error and signals to the actor  
+2a. Inserted information is not associated with any victim  
+<- 1. System detects error and signals to the actor  [Vaade prototüübile](https://i.imgur.com/kiOWzDV.jpg)  
 <- 2. System displays no victims
 
 ### Use case UC-3: Login
@@ -45,14 +45,14 @@ Preconditions | User is logged out, User is on the landing page of the applicati
 Postconditions | User is logged in, User is on the overview page
 
 #### Flow of Events for Main Success Scenario:
--> 1. User enters their username and password  
+-> 1. User enters their username and password   [Vaade prototüübile](https://i.imgur.com/gdeCHlL.jpg)  
 -> 2. User click on the button "SISENE"  
 <- 3. System verifies entered information  
 <- 4. Upon successful authentication the system directs the user to the overview page  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 3a. System verifies login credentials as incorrect  
-<- 1. System detects error and signals to the actor  
+<- 1. System detects error and signals to the actor  [Vaade prototüübile](https://i.imgur.com/lYv1LyG.jpg)  
 <- 2. User stays on login page 
 
 ### Use case UC-4: Administrator adding new account
@@ -66,14 +66,14 @@ Preconditions | Administrator is logged in; Administrator is on page "Kasutajad"
 Postconditions | Administrator is logged in, an entry has been added to table of accounts
 
 #### Flow of Events for Main Success Scenario:
--> 1. Administrator clicks on the button "Lisa kasutaja"  
--> 2. Administrator enters the new user's username and password  
+-> 1. Administrator clicks on the button "Lisa kasutaja"  [Vaade prototüübile](https://i.imgur.com/8EXzd5P.jpg)  
+-> 2. Administrator enters the new user's username and password  [Vaade prototüübile](https://i.imgur.com/AL7EIFc.jpg)  
 -> 3. Administrator clicks on the button "Salvesta"    
-<- 4. The table of accounts is updated with the new account entry  
+<- 4. The table of accounts is updated with the new account entry  [Vaade prototüübile](https://i.imgur.com/3xSdIyN.jpg)  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. Administrator has left either new user's username, or password field empty  
-<- 1. System detects error and signals to the actor via highlighting empty fields  
+<- 1. System detects error and signals to the actor via highlighting empty fields  [Vaade prototüübile](https://i.imgur.com/trmiFf6.jpg)  
 
 ### Use case UC-5: Administrator deleting existing account
 | | |
@@ -88,10 +88,10 @@ Postconditions | Administrator is logged in, the deleted user has been removed t
 #### Flow of Events for Main Success Scenario:
 -> 1. Administrator locates the user to be deleted on the table of accounts   
 -> 2. Administrator clicks the trash bin button located next to the user's entry   
-<- 3. The system asks for confirmation via pop up window  
+<- 3. The system asks for confirmation via pop up window   [Vaade prototüübile](https://i.imgur.com/02xo47d.jpg)  
 -> 4. Administrator confirms its selection      
 <- 5. The system removes the deleted user's login details from the database  
-<- 6. The table of accounts is updated with the removal of the deleted account   
+<- 6. The table of accounts is updated with the removal of the deleted account [Vaade prototüübile](https://i.imgur.com/o6CwfP2.jpg)  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. Administrator tries to delete themselves  
@@ -112,7 +112,7 @@ Postconditions | User is logged in, the added victim can be found via UC-2
 #### Flow of Events for Main Success Scenario:
 -> 1. Include::Search (UC-2) - User has determined that the victim is not listed in the database  
 -> 2. User clicks the button named "UUS ISIK"   
--> 3. User fills out the form inputs the user has information about    
+-> 3. User fills out the form inputs the user has information about [Vaade prototüübile](https://i.imgur.com/HXyZTEd.jpg)    
 -> 4. Administrator confirms its selection by pressing the button "SALVESTA"
 
 ### Use case UC-7: Changing existing password
@@ -126,20 +126,20 @@ Preconditions | User is logged in, User is on page "Kasutajad"
 Postconditions | User is logged in
 
 #### Flow of Events for Main Success Scenario:
--> 1. User clicks the button named "LÄHTESTA" and is redirected to page named "LÄHTESTA PAROOL"   
--> 2. User enters their new password in the fields "UUS PAROOL ESIMEST KORDA" and "UUS PAROOL TEIST KORDA"  
+-> 1. User clicks the button named "LÄHTESTA" and is redirected to page named "LÄHTESTA PAROOL" [Vaade prototüübile](https://i.imgur.com/1hTYx9y.jpg)   
+-> 2. User enters their new password in the fields "UUS PAROOL ESIMEST KORDA" and "UUS PAROOL TEIST KORDA"   [Vaade prototüübile](https://i.imgur.com/niVEeBN.jpg)   
 -> 3. User confirms its selection by pressing the button "SALVESTA"  
 -> 4. System edits the database entry of the user's password   
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. User has entered mismatching passwords in the two fields  
-<- 1. System notifies the user of mismatching passwords and highlights the two fields. Password is unchanged.  
+<- 1. System notifies the user of mismatching passwords and highlights the two fields. Password is unchanged.   [Vaade prototüübile](https://i.imgur.com/NSu92QO.jpg)   
 2b. User has entered a password that is not at least 8 characters long  
-<- 1. System notifies the user of incorrect password type and highlights the two fields. Password is unchanged.  
+<- 1. System notifies the user of incorrect password type and highlights the two fields. Password is unchanged.  [Vaade prototüübile](https://i.imgur.com/iPgPEXO.jpg)     
 3a. User clicks "TÜHISTA" button instead of "SALVESTA"  
 <- 1. User is redirected back to page "KASUTAJAD". Password is unchanged.  
 4a. System fails to edit the user's password  
-<- 1. System notifies the user of an unknown error. Password is unchanged.  
+<- 1. System notifies the user of an unknown error. Password is unchanged. [Vaade prototüübile](https://i.imgur.com/5QVuERZ.jpg)     
 
 ### Use case UC-8: Add new entry of domestic violence case for existing victims
 | | |
@@ -153,14 +153,14 @@ Postconditions | User is logged in, Victim page has an entry in the cases table
 
 #### Flow of Events for Main Success Scenario:
 -> 1. User clicks the button named "UUS JUHTUM"  
--> 2. User is redirected to the case's page  
--> 3. User fills out the required fields with the information received from victim    
+-> 2. User is redirected to the case's page  [Vaade prototüübile](https://i.imgur.com/tdtdL1z.jpg)     
+-> 3. User fills out the required fields with the information received from victim   [Vaade prototüübile](https://i.imgur.com/c84NuLs.jpg)  
 -> 4. User confirms the validity of the information by pressing the button "SALVESTA"  
 -> 5. System saves the case to the database
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 4a. User has left some required fields empty  
-<- 1. The empty field is highlighted upon losing focus  
+<- 1. The empty field is highlighted upon losing focus   [Vaade prototüübile](https://i.imgur.com/qcsPjud.jpg)  
 <- 2. System does not save the case to the database. User stays on the same page.  
 4b. User clicks "TÜHISTA" button instead of "SALVESTA"  
 <- 1. System does not save the case to the database. User is redirected back to the victim's page.  
@@ -176,16 +176,16 @@ Preconditions | User is logged in, An entry of the victim exists in the database
 Postconditions | User is logged in, The modified case entry is visible in the cases table
 
 #### Flow of Events for Main Success Scenario:
--> 1. User clicks the button named "MUUDA JUHTUMIT" next to the case they wish to change   
+-> 1. User clicks the button named "MUUDA JUHTUMIT" next to the case they wish to change   [Vaade prototüübile](https://i.imgur.com/TOC8JB8.jpg)  
 -> 2. User is redirected to the case's page where fields are autofilled with existing info      
--> 3. User fills out the appropriate fields with the new information received from the victim  
+-> 3. User fills out the appropriate fields with the new information received from the victim   [Vaade prototüübile](https://i.imgur.com/2e1qp5x.jpg)  
 -> 4. User confirms the validity of the information by pressing the button "SALVESTA"   
 -> 5. System saves the case to the database  
 <- 6. User is redirected to the victim's page  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 4a. User has left some required fields empty that were previously filled  
-<- 1. The empty field is highlighted upon losing focus  
+<- 1. The empty field is highlighted upon losing focus   [Vaade prototüübile](https://i.imgur.com/l5Cii1n.jpg)  
 <- 2. System does not save the modified case to the database. User stays on the same page.  
 4b. User clicks "TÜHISTA" button instead of "SALVESTA"  
 <- 1. System does not save the modified case to the database. User is redirected back to the victim's page.  
@@ -201,10 +201,10 @@ Preconditions | User is logged in, An entry of the victim exists in the database
 Postconditions | User is logged in
 
 #### Flow of Events for Main Success Scenario:
--> 1. User clicks the button named "MUUDA ISIKUANDMEID"  
+-> 1. User clicks the button named "MUUDA ISIKUANDMEID"   [Vaade prototüübile](https://i.imgur.com/vTyrV5L.jpg)  
 <- 2. Fields about the victim that were previously not modifiable become modifiable   
-<- 3. The button "MUUDA ISIKUANDMEID" is replaced with buttons "SALVESTA" and "TÜHISTA"  
--> 4. User fills out the appropriate fields with the new information about the victim  
+<- 3. The button "MUUDA ISIKUANDMEID" is replaced with buttons "SALVESTA" and "TÜHISTA"  [Vaade prototüübile](https://i.imgur.com/1Fu313D.jpg)   
+-> 4. User fills out the appropriate fields with the new information about the victim   [Vaade prototüübile](https://i.imgur.com/ZlMJIOg.jpg)   
 -> 5. User confirms the validity of the information by pressing the button "SALVESTA"   
 -> 6. System saves the new information to the database   
 <- 7. Buttons "SALVESTA" and "TÜHISTA" are replaced with "MUUDA ISIKUANDMEID"   
@@ -252,15 +252,15 @@ Preconditions | Administrator is logged in, Administrator is on page "VARUNDUS",
 Postconditions | Administrator is logged in, database contains data from imported .csv file
 
 #### Flow of Events for Main Success Scenario:  
--> 1. Administrator clicks on the button "LAE ÜLES" under section "Põhitabeli CSV"     
--> 2. Administrator selects a .csv file to be imported  
-<- 3. The system asks for confirmation to import this file  
+-> 1. Administrator clicks on the button "LAE ÜLES" under section "Põhitabeli CSV"  [Vaade prototüübile](https://i.imgur.com/2Dx9HMT.jpg)   
+-> 2. Administrator selects a .csv file to be imported  [Vaade prototüübile](https://i.imgur.com/ogZsOhO.jpg)   
+<- 3. The system asks for confirmation to import this file  [Vaade prototüübile](https://i.imgur.com/c5Xw7vx.jpg)  
 -> 4. Administrator confirms their selection  
 -> 5. The system adds .csv file data into the database  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. Administrator imports a file that is not .csv or contains inappropriate data  
-<- 1. System notifies the administrator that the data could not be imported. Database is unchanged and administrator stays on page "VARUNDUS"   
+<- 1. System notifies the administrator that the data could not be imported. Database is unchanged and administrator stays on page "VARUNDUS"   [Vaade prototüübile](https://i.imgur.com/bqvAoh0.jpg )  
 3a. Administrator cancels their selection   
 <- 1. Database is unchanged and user stays on page "VARUNDUS" 
 
@@ -277,12 +277,12 @@ Postconditions | Administrator is logged in, Administrator has a backup version 
 #### Flow of Events for Main Success Scenario:  
 -> 1. Administrator clicks on the button "LAE ALLA" under section "Andmebaasi varukoopia"     
 -> 2. The system creates a backup file for downloading  
-<- 3. System notifies the administrator when the backup file is ready for downloading  
+<- 3. System notifies the administrator when the backup file is ready for downloading   [Vaade prototüübile](https://i.imgur.com/gkBYftp.jpg)  
 <- 4. The system initiates the download into the administrators computer  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. System fails to create backup file  
-<- 1. System notifies the administrator that the backup could not be exported. Database is unchanged and administrator stays on page "VARUNDUS"    
+<- 1. System notifies the administrator that the backup could not be exported. Database is unchanged and administrator stays on page "VARUNDUS"    [Vaade prototüübile](https://i.imgur.com/ekKPjC7.jpg)  
 
 ### Use case UC-14: Restore database
 | | |
@@ -296,15 +296,15 @@ Postconditions | Administrator is logged in, database is restored to the backup 
 
 #### Flow of Events for Main Success Scenario:  
 -> 1. Administrator clicks on the button "LAE ÜLES" under section "Andmebaasi varukoopia"    
--> 2. Administrator selects the backup file to be used  
-<- 3. The system asks for confirmation to import this file  
+-> 2. Administrator selects the backup file to be used  [Vaade prototüübile](https://i.imgur.com/OyJz63t.jpg)  
+<- 3. The system asks for confirmation to import this file  [Vaade prototüübile](https://i.imgur.com/ezQljP3.jpg)  
 -> 4. Administrator confirms their selection  
 -> 5. The system modifies the database to correspond to the backup file  
-<- 6. System notifies the administrator when the database has finished being restored to the backup version  
+<- 6. System notifies the administrator when the database has finished being restored to the backup version   [Vaade prototüübile](https://i.imgur.com/KszCiiB.jpg)   
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. Administrator a file that is not a database backup file  
-<- 1. System notifies the administrator that the database could not be restored to an earlier version. Database is unchanged and administrator stays on page "VARUNDUS"   
+<- 1. System notifies the administrator that the database could not be restored to an earlier version. Database is unchanged and administrator stays on page "VARUNDUS"   [Vaade prototüübile](https://i.imgur.com/avAO6aQ.jpg)  
 3a. Administrator cancels their selection   
 <- 1. Database is unchanged and user stays on page "VARUNDUS" 
 
@@ -321,9 +321,9 @@ Postconditions | Administrator is logged in, Administrator has a .csv file conta
 #### Flow of Events for Main Success Scenario:  
 -> 1. Administrator clicks on the button "LAE ALLA" under section "Põhitabeli CSV".        
 -> 2. The system prepares a .csv file to be downloaded containing all existing victim and incident data    
-<- 3. System notifies the administrator when the .csv data is ready for downloading  
+<- 3. System notifies the administrator when the .csv data is ready for downloading   [Vaade prototüübile](https://i.imgur.com/WBhLLOR.jpg)   
 <- 4. The system initiates the download of the .csv file.  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. System fails to create .csv file  
-<- 1. System notifies the administrator that the .csv file could not be exported. Database is unchanged and administrator stays on page "VARUNDUS"
+<- 1. System notifies the administrator that the .csv file could not be exported. Database is unchanged and administrator stays on page "VARUNDUS"   [Vaade prototüübile](https://i.imgur.com/ss9e1WT.jpg)   
