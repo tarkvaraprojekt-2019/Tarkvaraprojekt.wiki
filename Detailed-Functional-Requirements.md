@@ -24,7 +24,7 @@ Preconditions | User is logged in
 Postconditions | None worth mentioning
 
 #### Flow of Events for Main Success Scenario:
--> 1. User fills any of the following fields "Eesnimi", "Perekonnanimi", "Isikukood", "Telefoninumber", "Meiliaadress", "Kliendi nr", and clicks "Otsi"  
+-> 1. User fills the search field with information supposedly related to the victim, and clicks "Otsi"  
 <- 2. System retrieves and displays a list of all found victims  
 -> 3. User clicks on a victim  
 <- 4. System redirects User to the victim's page
