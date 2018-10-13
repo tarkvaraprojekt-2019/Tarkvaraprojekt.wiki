@@ -275,7 +275,7 @@ Preconditions | Administrator is logged in, Administrator is on page "VARUNDUS"
 Postconditions | Administrator is logged in, Administrator has a backup version of the database
 
 #### Flow of Events for Main Success Scenario:  
--> 1. Administrator clicks on the button "EXPORDI ANDMEBAAS"     
+-> 1. Administrator clicks on the button "LAE ALLA" under section "Andmebaasi varukoopia"     
 -> 2. The system creates a backup file for downloading  
 <- 3. System notifies the administrator when the backup file is ready for downloading  
 <- 4. The system initiates the download into the administrators computer  
