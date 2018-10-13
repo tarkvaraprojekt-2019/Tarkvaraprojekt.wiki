@@ -87,7 +87,7 @@ Postconditions | Administrator is logged in, the deleted user has been removed t
 
 #### Flow of Events for Main Success Scenario:
 -> 1. Administrator locates the user to be deleted on the table of accounts   
--> 2. Administrator clicks the button named delete located next to the user's entry   
+-> 2. Administrator clicks the trash bin button located next to the user's entry   
 <- 3. The system asks for confirmation via pop up window  
 -> 4. Administrator confirms its selection      
 <- 5. The system removes the deleted user's login details from the database  
