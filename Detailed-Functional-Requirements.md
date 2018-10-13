@@ -152,7 +152,7 @@ Preconditions | User is logged in, An entry of the victim exists in the database
 Postconditions | User is logged in, Victim page has an entry in the cases table
 
 #### Flow of Events for Main Success Scenario:
--> 1. User clicks the button named "LISA JUHTUM"  
+-> 1. User clicks the button named "UUS JUHTUM"  
 -> 2. User is redirected to the case's page  
 -> 3. User fills out the required fields with the information received from victim    
 -> 4. User confirms the validity of the information by pressing the button "SALVESTA"  
