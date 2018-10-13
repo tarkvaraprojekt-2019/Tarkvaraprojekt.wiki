@@ -126,7 +126,7 @@ Preconditions | User is logged in, User is on page "Kasutajad"
 Postconditions | User is logged in
 
 #### Flow of Events for Main Success Scenario:
--> 1. User clicks the button named "Lähtesta" and is redirected to page named "Lähtesta parool"   
+-> 1. User clicks the button named "LÄHTESTA" and is redirected to page named "LÄHTESTA PAROOL"   
 -> 2. User enters their new password in the fields "UUS PAROOL ESIMEST KORDA" and "UUS PAROOL TEIST KORDA"  
 -> 3. User confirms its selection by pressing the button "SALVESTA"  
 -> 4. System edits the database entry of the user's password  
