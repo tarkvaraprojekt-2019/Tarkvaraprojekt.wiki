@@ -319,7 +319,7 @@ Preconditions | Administrator is logged in, Administrator is on page "VARUNDUS"
 Postconditions | Administrator is logged in, Administrator has a .csv file containing all existing victim and incident data
 
 #### Flow of Events for Main Success Scenario:  
--> 1. Administrator clicks on the button "EKSPORDI ANDMED ANDMEBAASIST"      
+-> 1. Administrator clicks on the button "LAE ALLA" under section "Põhitabeli CSV".        
 -> 2. The system prepares a .csv file to be downloaded containing all existing victim and incident data    
 <- 3. System notifies the administrator when the .csv data is ready for downloading  
 <- 4. The system initiates the download of the .csv file.  
