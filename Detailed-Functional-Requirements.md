@@ -295,9 +295,9 @@ Preconditions | Administrator is logged in, Administrator is on page "VARUNDUS",
 Postconditions | Administrator is logged in, database is restored to the backup version
 
 #### Flow of Events for Main Success Scenario:  
--> 1. Administrator clicks on the button "TAASTA ANDMEBAAS VARUNDUSFAILIGA"    
+-> 1. Administrator clicks on the button "LAE ÜLES" under section "Andmebaasi varukoopia"    
 -> 2. Administrator selects the backup file to be used  
-<- 3. The system asks for confirmation to import this file 
+<- 3. The system asks for confirmation to import this file  
 -> 4. Administrator confirms their selection  
 -> 5. The system modifies the database to correspond to the backup file  
 <- 6. System notifies the administrator when the database has finished being restored to the backup version  
