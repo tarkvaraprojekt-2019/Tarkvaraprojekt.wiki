@@ -129,9 +129,7 @@ Postconditions | User is logged in
 -> 1. User clicks the button named "LÄHTESTA" and is redirected to page named "LÄHTESTA PAROOL"   
 -> 2. User enters their new password in the fields "UUS PAROOL ESIMEST KORDA" and "UUS PAROOL TEIST KORDA"  
 -> 3. User confirms its selection by pressing the button "SALVESTA"  
--> 4. System edits the database entry of the user's password  
-<- 5. User is notified by the system that their password has changed  
- 
+-> 4. System edits the database entry of the user's password   
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. User has entered mismatching passwords in the two fields  
