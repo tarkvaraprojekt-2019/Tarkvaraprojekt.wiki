@@ -215,6 +215,7 @@ Postconditions | User is logged in
 <- 1. System does not save the modified information to the database. The victim data is replaced with previous information.  
 
 ### Use case UC-11: Download aggregated report
+[Vaade prototüübile](https://i.imgur.com/Bi2sNVz.png)
 | | |
 --- | ---
 Related Requirements | [FR-13](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements) [FR-14](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements) 
