@@ -241,24 +241,7 @@ Postconditions | Administrator is logged in
 3a. Administrator does not select any attributes  
 <- 1. System notifies the administrator that at least one attribute has to be selected. The report is not downloaded and the administrator stays on the same page.  
 5a. Administrator clicks the button "TAGASI" instead  
-<- 1. System redirects the administrator to the page where they clicked from to the page "ARUANDLUS".  
-  
-### Use case UC-12: Import existing victim and incident data
-| | |
---- | ---
-Related Requirements | [FR-15](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Functional-Requirements) 
-Initiating Actor | Administrator
-Actor's Goal | To import a .csv file containing existing victim and incident data to the system
-Participating Actors | None worth mentioning
-Preconditions | Administrator is logged in, Administrator is on page "VARUNDUS", Administrator has a .csv file containing existing victim and incident data
-Postconditions | Administrator is logged in, database contains data from imported .csv file
-
-#### Flow of Events for Main Success Scenario:  
--> 1. Administrator clicks on the button "LAE ÜLES" under section "Põhitabeli CSV"  [Vaade prototüübile](https://i.imgur.com/2Dx9HMT.jpg)   
--> 2. Administrator selects a .csv file to be imported  [Vaade prototüübile](https://i.imgur.com/ogZsOhO.jpg)   
-<- 3. The system asks for confirmation to import this file  [Vaade prototüübile](https://i.imgur.com/c5Xw7vx.jpg)  
--> 4. Administrator confirms their selection  
--> 5. The system adds .csv file data into the database  
+<- 1. System redirects the administrator to the page where they clicked from to the page "ARUANDLUS".
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. Administrator imports a file that is not .csv or contains inappropriate data  
