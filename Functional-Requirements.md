@@ -25,11 +25,10 @@ The system will consist of a database, a frontend (web application) to input and
 * (12) Users shall be able to modify existing entries of domestic violence cases via an input form. [UC-9](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Detailed-Functional-Requirements)
 
 ### Report creation
-* (13) Administrators shall be able to download an aggregated report of the victim and incident data via designated button. [UC-11](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Detailed-Functional-Requirements)
+* (13) Administrators shall be able to download an aggregated report of the victim and incident data via a designated button. [UC-11](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Detailed-Functional-Requirements)
 * (14) Administrators shall be able to customize the content of the aggregated report before downloading by selecting the desired timeframe and data columns. [UC-11](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Detailed-Functional-Requirements)
 
 ### Backup management
-* (15) Administrators shall be able to import existing victim and incident data into the database from .csv files via a designated import button. [UC-12](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Detailed-Functional-Requirements)
 * (16) Administrators shall be able to export victim and incident data for the chosen timeframe in a .csv format via a designated export button. [UC-15](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Detailed-Functional-Requirements)
 * (17) Administrators shall be able to download database backups from the server via a designated button. [UC-13](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Detailed-Functional-Requirements)
 * (18) Administrators shall be able to restore the database from an existing backup via a designated button. [UC-14](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Detailed-Functional-Requirements)
