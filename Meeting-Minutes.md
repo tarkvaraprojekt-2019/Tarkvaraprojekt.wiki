@@ -66,4 +66,17 @@ Metadata peab salvestama
 SKA'le tahetakse kahte tabelit:
 * Ühe kuu aruanne on tegelikult table export. 
 * Kasutajate andmed
-	
+
+## Meeting four (21/11)
+Üldiselt on kõik "super". Sisselogimise, juhtumite ja sessioonide lisamise ja muutmisega ning CSV exporidga ollakse rahul.
+
+Kuupäev ja juhtumi lühikirjeldus sessiooni jaoks on okei. Võiks ka aja panna. Rohkem pole vaja, aga võib.  
+Juhtumeid ei tule ühe kasutaja jaoks palju erinevaid, nii et nende läbiklõpsimine on okei - kui tabelisse kasulikku informatsiooni ei mahu.
+
+Layout võib kompaktsem olla kui saab, aga võib tulla nii nagu tuleb.
+
+Vajadusel saab lasta paaril rakenduse tegelikul kasutajal rakendust testida.
+
+Aruanded on ainult sisemiseks kasutamiseks, nii et neid võib ka näidata brauseris - ei pea alla laadima, aga võib.
+
+Nõustuti hakata rakendust kasutama paralleelselt exceli täitmisega, et tuleksid välja võimalikud vead/probleemid.
