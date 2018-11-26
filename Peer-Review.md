@@ -1,4 +1,4 @@
-We reviewed "[Rendering farm manager}(https://courses.cs.ut.ee/2018/tvp/fall/Main/2018TartuArtsSchool)"
+We reviewed "[Rendering farm manager](https://courses.cs.ut.ee/2018/tvp/fall/Main/2018TartuArtsSchool)"
 
 ## Code review
 1. Server is written from scratch using low-level "socket" module while suitable higher-level module "serversocket" exists
