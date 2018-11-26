@@ -21,10 +21,11 @@ We reviewed "[Rendering farm manager](https://courses.cs.ut.ee/2018/tvp/fall/Mai
 
 1. Bugs:
   * Buttons to stop rendering disappear midway in, fixed by changing gui.py:285 from `if not blender == 0:` to `if not blender:`
-  * Deleting a strated project from queue does not stop rendering it
+  * Deleting a started project from queue does not stop rendering it
   * New clients are unable to delete old projects without starting a new one first
   * Closing the GUI does not exit program nor stop rendering
-  * Stopping rendering creates a corrupt file that is not cleaned up, rendering continues past the corrupt file
+  * Stopping rendering creates a corrupt file that is not cleaned up
+  * Corrupt files are ignored and not rendered, creating holes in the end result
 ## Installation
 1. No instructions to build from source code in repository, had to contact team
 1. Blender project to be rendered must be set to not "overwrite" from project itself, else render farm will not work properly
