@@ -1,3 +1,5 @@
+We reviewed "[Rendering farm manager}(https://courses.cs.ut.ee/2018/tvp/fall/Main/2018TartuArtsSchool)"
+
 ## Code review
 1. Server is written from scratch using low-level "socket" module while suitable higher-level module "serversocket" exists
 1. Blender is started with a system call while it has an official [Python API](https://docs.blender.org/api/)
