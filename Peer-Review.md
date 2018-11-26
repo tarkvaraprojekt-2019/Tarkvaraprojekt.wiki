@@ -10,7 +10,7 @@ We reviewed "[Rendering farm manager](https://courses.cs.ut.ee/2018/tvp/fall/Mai
 1. Python classes: a lot of instance variables are declared inside different functions, instead of __init__ where they should be. `client/main/gui.py` This makes following state really hard and is frowned upon in python projects. 
 1. Using classes at all: there’s no clear reason why classes should be used in a few places at all, yet all files contain exactly one class. Python is not java. Namespacing can be easily achieved with just using different files. `client/main/gui.py`
 1. Initialization should be all done in the constructor. I assume it’s not done this way since they needed to be able to run tests without the GUI, but this easily demonstrates a misuse of OO and bad coupling where the program logic and GUI logic are all intertwined and mixed up. `client/main/gui.py`
-1. Using enum classes to emulate statemachines is a ugly hack compared to actually using a state machine library. Although I have to give prize for actually noticing and using the state pattern. 
+1. Using enum classes to emulate statemachines is a ugly hack compared to actually using a state machine library. Although I have to give props for actually noticing and using the state pattern. 
 1. Error handling is done using exceptions in some places `server/main/clientthread.py` but return values in other places`client/main/client.py`. 
 1. Most functions don't return things but instead operate on global state. 
 1. Not using the with pattern for handling resources like socket connections. `server/main/server.py:189`
