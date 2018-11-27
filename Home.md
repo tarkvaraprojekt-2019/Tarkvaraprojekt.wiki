@@ -4,7 +4,7 @@ This system is being developed to replace large Excel sheets with a database and
 
 ## Navigation
 
-Our [Peer Review](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Peer-Review) can be accessed here  
+Our [Peer Review can be accessed here](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Peer-Review), and the [Peer Review Response can be accessed here](https://github.com/tarkvaraprojekt-2019/Tarkvaraprojekt/wiki/Peer-Review-Response).  
 See the [Project Plan](https://github.com/TornOne/Tarkvaraprojekt/wiki/Project-Plan) for the managerial info on the project.  
 [Nonfunctional Requirements](https://github.com/TornOne/Tarkvaraprojekt/wiki/Nonfunctional-Requirements) lists the more technical details,  
 [Functional Requirements](https://github.com/TornOne/Tarkvaraprojekt/wiki/Functional-Requirements) offers a more general overview of the planned functionality, while the  
