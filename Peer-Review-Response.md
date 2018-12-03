@@ -153,6 +153,6 @@ Kui tekib viga, siis peaks peaks viga näitama alert boxis, vähemalt prototüü
 * Varundus -> laealla db backup -> kui vajutad siis midagi ei juhtu.
 * Admini staatust ei saa eemaldada.
 * Puudub sisendi kontroll. Email ei pea vastama emaili standardile, number saab olla täht, ID, Telo nr ja isikukoodi saab negatiivseks scrollida, …
- * **V:** Parandatud seoses issuega #61 .
+  * **V:** Parandatud seoses issuega #61 .
 * Sisendit ei kontrollita paljudes kohtades. Nt. /api/create_incident.php, saadan tühja json objekti, tagastatakse 200 OK.
 * Sama kasutaja tekitamine mitu korda tagastab 200 OK. Kui kasutaja on juba olemas, tuleks tagastada 4xx.
