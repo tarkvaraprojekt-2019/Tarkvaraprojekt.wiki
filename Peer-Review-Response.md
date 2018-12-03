@@ -9,15 +9,21 @@
 * DB migration tooli pole kasutatud. Ilma selleta muutub SQL koodi haldamine keerukamaks. Hetkel on tehtud SQL selliselt, et kui peaks uus column tekkima, nimi muutuma, constraint lisama, siis tuleb terve tabel droppida ja siis uuesti andmebaasi sisestama. Kõik andmed kaovad droppimise käigus.
 * Selenium testid pythoniga. Selenium on üsna vana ning pythoni kasutusele võtmine on kahtlane, kuna rakenduse koodis on ainult php ja javascript. Võiks kasutada nt Cypress-i, kuna front-end on tehtud javascriptiga.
 * Liiga palju koodi sellise väikese rakenduse jaoks.
+  * **V:** Põhjuseks oli palju duplikaatkoodi, mis on peale peer reviewi kompaktsemaks kirjutatud.
 * Kahtlane omatehtud auth süsteem. Tuleks kasutada läbitestituid lahendusi. Omatehtud lahendused on ebaturvalised. Siia võiks ka käia lause: “don’t reinvent the wheel”.
 
 ### Muud probleemid:
 * Lisa uus isik: Isikukoodi ja telefoninumbri numbri scroller on ebavajalik. Kasutaja ei hakka miljardi jagu scrollima.
+  * **V:** Peale peer reviewi eemaldati arenduse käigus need scrollerid.
 * Kujundus on kohati paigast ära
+  * **V:** Ei ole täpsustatud, mis siin mõeldi, aga kujundust on parandatud #79, #86, 72 raames.
 * Kahtlane workflow: pole pull requeste, pole code reviewi. Kõik muudatused on tehtud master branchi.
+  * **V:** Code review ja testimise haru oleksid tõesti kasulikud olnud, aga otsustasime viimastel nädalatel seda mitte rakendada, et saaks võimalikult palju funktsionaalsust ja issuesid kaetud.
 * Kujundus pole responsive, juba keskmise suurusega aken on kohati suht kasutamatu
 * Wikis on kirjas “The current Excel sheets are difficult to use, and worse - allow incorrect data to be entered, which inhibits creating proper statistics based on that data.” Praegu ju saab sisestada vigast ja valet infot. Kuidas see rakendus seda olukorda parandab?
+  * **V:** Parandatud #61 raames.
 * Konsoolis warningud, errorid. Nt “The Components object is deprecated. It will soon be removed.”
+  * **V:** Errorite arvu on vähendatud peer review järgse arenduse käigus, warningute täielik eemaldamine nõuaks suuremahulisemat koodi- ja teekide refaktoreerimist, mida aja puuduse tõttu ei jõua parandada.
 * Viimased 56 commiti on neil master branchis failinud.
 * Iga päringu jaoks tehakse uus db conenction, see on kallis operatsioon.
 
@@ -62,6 +68,7 @@
   * Tühi rida .prettierrc
   * Semikoolonid vahel on vahel pole
   * Quotide kasutamine läbisegi, ‘, “, `
+  * **V:** Kahe front-end arendaja stiili erinevuse tõttu tekivad sellised ebaühtlustused, selle raames on task #47
 * Mõttetud kommentaarid
   * PrivateRoute.jsx
   * frontend\src\pages\backup\CSVBackup.jsx
@@ -70,10 +77,12 @@
   * frontend\src\pages\report\ReportLayout.jsx
   * Auth.js
   * ...
+  * **V:** Eemaldatud kommentaare failidest: Auth.js, ReportLayout.jsx, Gatsby-node.js, graphs.jsx. Muid kommentaare pidasime vajalikuks.
 * Kasutamata import
   * SessionTable.jsx
   * VictimTable.jsx
   * frontend\src\pages\report\columnSelection.jsx
+  * **V:** Eemaldatud kommentaare #47 raames
 * Kasutamata muutujad
   * Gatsby-node.js
   * ...
@@ -83,6 +92,8 @@
   * NewIncident.jsx
   * NewSession.jsx
   * Session.jsx
+  * **V:** Lisatud komponente ja funktsioone peale peer review järgset arendust commitiga f053bdf . 
+
 * Konsoolis logitakse infot mida ei peaks (isAdmin ja mingi data)
 * .prettierrc koodi stiili reeglid on algelised, tuleks täiendada.
 * Üleliigsed muutujad
@@ -92,6 +103,7 @@
   * Auth.js return false
   * ...
 * Faili nimed läbisegi kasutavad camelCase, PascalCase, kebab-case
+  * **V:** Tuleneb kahe arendaja stiili erinevusest, kõik stiiliparandused seostuvad issuega #47 .
 * const baseurl = host === "localhost" ? "http://localhost" : "https://andmebaas.naistetugi.ee"  Kas mingit paremat lahendust ei ole? See sisuliselt tähendab ju seda, et rakendus töötab ainult localhost:80 ja https://andmebaas.naistetugi.ee veebiaadresside peal, muul juhul tekib CORS viga sisse logimisel.
 
 
@@ -103,6 +115,7 @@ Kui tekib viga, siis peaks peaks viga näitama alert boxis, vähemalt prototüü
   * Teine alapunkt väidab, et kustutatakse kõik sessiooni spetsiifilised info kasutaja browserist. Kui teha uus isik, siis salvestatakse “clientFields” localstorage-sse. Kui logida välja, siis “clientFields” jääb ikka localstorage-sse alles. Lisaks on salvestatud ka “authToken”.
 * UC-2
   * Kui otsida näiteks “Pille”, siis tagastatakse 1 tulemus. Nüüd kui otsida “Kapsas”, siis “Pille” rida jääb alles aga peaks näitama 0 rida.
+  * **V:** Fixed with #94.
 * UC-3
   * Kasutajatunnuse kontrollimine on case insensitive.
     * 1) registreeri kasutaja “aaa”,
@@ -116,12 +129,14 @@ Kui tekib viga, siis peaks peaks viga näitama alert boxis, vähemalt prototüü
   * “System does not allow to delete administrator and displays an error. Table of accounts is unchanged. “- saab ikka kustutada teisi admineid.
 * UC-6
   * Kui luua isik, kelle isikukood/number/email on juba kasutusel, siis pärast salvestamist kuvatakse kasutajale valget ekraani.
+  * **V:** Olemasoleva isikukoodi korral ei saa uut isikut luua. Lisatud vastav veateade issuega #95 .
 * UC-7
   * Tavakasutaja ei saa muuta parooli.
   * Admin peab parooli sisestama ainult ühe korra. Võib kogemata valesti sisestada…
   * Kui admin muudab teise admini parooli, siis teine admin muutub tavakasutajaks.
 * UC-9
   * Ei ole kirjas millised väljad on kohustuslikud
+  * **V:** Tegelikult pole ükski väli kohustuslik. Viidud UC-9 kirjelduses vastav muudatud sisse.
 * UC-11
   * Download ei tööta
   * Administrator selects the attributes related to the cases that they wish to export from the given columns. Seda ei saa teha, pole mida valida.
@@ -138,5 +153,6 @@ Kui tekib viga, siis peaks peaks viga näitama alert boxis, vähemalt prototüü
 * Varundus -> laealla db backup -> kui vajutad siis midagi ei juhtu.
 * Admini staatust ei saa eemaldada.
 * Puudub sisendi kontroll. Email ei pea vastama emaili standardile, number saab olla täht, ID, Telo nr ja isikukoodi saab negatiivseks scrollida, …
+ * **V:** Parandatud seoses issuega #61 .
 * Sisendit ei kontrollita paljudes kohtades. Nt. /api/create_incident.php, saadan tühja json objekti, tagastatakse 200 OK.
 * Sama kasutaja tekitamine mitu korda tagastab 200 OK. Kui kasutaja on juba olemas, tuleks tagastada 4xx.
