@@ -9,12 +9,12 @@
 * DB migration tooli pole kasutatud. Ilma selleta muutub SQL koodi haldamine keerukamaks. Hetkel on tehtud SQL selliselt, et kui peaks uus column tekkima, nimi muutuma, constraint lisama, siis tuleb terve tabel droppida ja siis uuesti andmebaasi sisestama. Kõik andmed kaovad droppimise käigus.
 * Selenium testid pythoniga. Selenium on üsna vana ning pythoni kasutusele võtmine on kahtlane, kuna rakenduse koodis on ainult php ja javascript. Võiks kasutada nt Cypress-i, kuna front-end on tehtud javascriptiga.
 * Liiga palju koodi sellise väikese rakenduse jaoks.
-  * **V:** Põhjuseks oli palju duplikaatkoodi, mis on peale peer reviewi kompaktsemaks kirjutatud.
+  * **V:** Põhjuseks oli palju duplikaatkoodi, mis on peale peer reviewi kompaktsemaks kirjutatud commitiga f053bdf.
 * Kahtlane omatehtud auth süsteem. Tuleks kasutada läbitestituid lahendusi. Omatehtud lahendused on ebaturvalised. Siia võiks ka käia lause: “don’t reinvent the wheel”.
 
 ### Muud probleemid:
 * Lisa uus isik: Isikukoodi ja telefoninumbri numbri scroller on ebavajalik. Kasutaja ei hakka miljardi jagu scrollima.
-  * **V:** Peale peer reviewi eemaldati arenduse käigus need scrollerid.
+  * **V:** Peale peer reviewi eemaldati arenduse käigus need scrollerid commitiga 9fca9fe.
 * Kujundus on kohati paigast ära
   * **V:** Ei ole täpsustatud, mis siin mõeldi, aga kujundust on parandatud #79, #86, 72 raames.
 * Kahtlane workflow: pole pull requeste, pole code reviewi. Kõik muudatused on tehtud master branchi.
