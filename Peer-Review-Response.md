@@ -1,9 +1,11 @@
 ### Probleemid paigaldamisega ja runnimisega
+  * **V:** Projekti skoobis pole serveri ning andmebaasi lihtne seadistamine. Kliendi serverisse on süsteem üles seatud ning töötab, eeldame, et kui keegi soovib seda oma masinasse üles seada, siis tal on piisavalt tehnilisi oskusi, et seadistada ka default settinguid (nt Apache moodulid) ümber.
 * Default parool ja username on ainult ubuntu installi all readmes.
 * CORS errorid kui sisse logida (vt bugs).
 * Pole kirjas kuidas apache mooduleid sisse lülitada, aga on kirjas et seda peab tegema (windowsi probleem).
 * Installeerimisel pannakse apache confi kirja, et aadress peab olema 127.0.0.1 ja seega ei saa veebilehele ilma seadistamata ligi välistest masinatest.
 * 4 arvuti peal prooviti paigaldada, ainult 1 sai paigaldatud. (2 win, 2 linuxit, töötas linuxiga).
+  * **V:** See on töötanud kolmes Windowsi masinas, Ubuntu virtuaalmasinas ning Linuxi serveris. Vajaduse korral saame abistada paigaldamisega, aga see pole projekti teema.
 
 ### Arhitektuuri vead:
 * DB migration tooli pole kasutatud. Ilma selleta muutub SQL koodi haldamine keerukamaks. Hetkel on tehtud SQL selliselt, et kui peaks uus column tekkima, nimi muutuma, constraint lisama, siis tuleb terve tabel droppida ja siis uuesti andmebaasi sisestama. Kõik andmed kaovad droppimise käigus.
@@ -26,6 +28,7 @@
 * Konsoolis warningud, errorid. Nt “The Components object is deprecated. It will soon be removed.”
   * **V:** Errorite arvu on vähendatud peer review järgse arenduse käigus, warningute täielik eemaldamine nõuaks suuremahulisemat koodi ja teekide refaktoreerimist, mida aja puuduse tõttu ei jõua parandada.
 * Viimased 56 commiti on neil master branchis failinud.
+  * **V:** Tegemist on CI testimise bugiga
 * Iga päringu jaoks tehakse uus db conenction, see on kallis operatsioon.
   * **V:** Kuna iga päring on eraldiseisev, siis pole meil võimalik hoida andmebaasi ühendust avatuna kahe päringu vahel. PHP sulgeb selle automaatselt kui kood käivitamise lõpetab. Ei anna parandada.
 
@@ -56,17 +59,22 @@
 
 #### Andmebaas:
 * Testdb.sql failis on liiga palju koodi ühte kohta pandud. Üldse mille jaoks see testdb.sql on?
+  * **V:** testdb.sql on kärbitud osa täielikust andmebaasist, mida me kasutame testimiseks. See on automaatselt genereeritud ning pole kuskil väljaspool testkeskkonda kasutuseks.
 * Kood kahes kohas. Sql ja test_conf folderid.
+  * **V:** Sql folderis on meie andmebaasi loomiseks kasutatud käsud. test_conf folderis on testkeskkonna üles seadmiseks vajalikud asjad.
 * Database migration tooli tuleks kasutada.
+ * **V:** Kasutame mysqldumpi.
 * Reset_tokens on ebavajalik. Ei lisa funktsionaalsust ega ka turvalisust. Lihtsalt mõttetu prügikoristus.
   * **V:** Ei usu, et väide vastab tõele. Juhul kui keegi on kätte saanud tokeni, ei ole tal praeguse süsteemiga seda võimalik igavesti kasutada. Jääb hetkese seisuga sisse.
 * Milleks kasutada foreign key-sid kui need disablitakse? “SET foreing_key_checks = 0”
+  * **V:** See oli testdb.sql failis automaatselt genereeritud rida, kuid ebavajalik ja eemaldatud.
 * Mõttetud kommentaarid tekitavad müra.
 * Kehvad muutuja nimed. Näiteks create_user (p_name, p_pass), mida “p” tähendab? Person? Miks mitte person_name ja person_pass siis?
   * **V:** Näiteks on võetud MariaDB ametlik protseduuride tegemise kood. "p" tähistab, et tegemist on parameetri väärtusega, mitte näiteks mõne tulba väärtusega. Ei plaani muuta.
 * Võiks kasutada sama delimiteri kõikjal.
   * **V:** Ei ole päris kindel, mida mõeldud on. Kasutame igal pool default delimiteri. Ei näe põhjust seda millekski muuks muuta.
 * TRUNCATE-ing tables is useless because the tables are dropped and then recreated.
+  * **V:** Jällegi testdb.sql, pole lõpliku projekti osa ning pole piisavalt kasutatud, et vaja optimeerida.
 * ‘Teadmata’ asemel võiks olla NULL.
   * **V:** Klient on spetsiifiliselt soovinud, et oleks võimalik valida "Teadmata". NULL ja "Teadmata" erinevus on, et NULL puhul väärtus puudub, kuid "Teadmata" puhul on see kinnitatult teadmata. Ei plaani muuta.
 * Miks mitte kasutada ‘Vanus’-e asemel reaalset vanust?
