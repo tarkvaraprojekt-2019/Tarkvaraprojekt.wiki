@@ -11,6 +11,7 @@
 * DB migration tooli pole kasutatud. Ilma selleta muutub SQL koodi haldamine keerukamaks. Hetkel on tehtud SQL selliselt, et kui peaks uus column tekkima, nimi muutuma, constraint lisama, siis tuleb terve tabel droppida ja siis uuesti andmebaasi sisestama. Kõik andmed kaovad droppimise käigus.
   * **V:** Ei leia, et see vastaks tõele. Columnite, constraintide, jm. lisamine, muutmine ja eemaldamine ei vaja tabeli minemaviskamist ja uuesti tegemist. Kusjuures, neid muudatusi on tehtud ja need on edukad olnud. Ei plaani midagi muuta.
 * Selenium testid pythoniga. Selenium on üsna vana ning pythoni kasutusele võtmine on kahtlane, kuna rakenduse koodis on ainult php ja javascript. Võiks kasutada nt Cypress-i, kuna front-end on tehtud javascriptiga.
+  * **V:** Selenium on valitud osaliselt selle pärast, et tegemist pole JavaScriptiga.
 * Liiga palju koodi sellise väikese rakenduse jaoks.
   * **V:** Põhjuseks oli palju duplikaatkoodi, mis on peale peer reviewi kompaktsemaks kirjutatud commitiga f053bdf. Samuti nõustume, et koodi on tõepoolest rohkem kui oleksime arvanud, kuid sinna pole kohati midagi parata. Koodi on palju, sest vähemaga ei saa vajalikku funktsionaalsust tehtud.
 * Kahtlane omatehtud auth süsteem. Tuleks kasutada läbitestituid lahendusi. Omatehtud lahendused on ebaturvalised. Siia võiks ka käia lause: “don’t reinvent the wheel”.
