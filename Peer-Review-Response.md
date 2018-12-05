@@ -70,6 +70,7 @@
 * Milleks kasutada foreign key-sid kui need disablitakse? “SET foreing_key_checks = 0”
   * **V:** See oli testdb.sql failis automaatselt genereeritud rida, kuid ebavajalik ja eemaldatud.
 * Mõttetud kommentaarid tekitavad müra.
+  * **V:** Ei suutnud leida mõttetuid kommentaare andmebaasis.
 * Kehvad muutuja nimed. Näiteks create_user (p_name, p_pass), mida “p” tähendab? Person? Miks mitte person_name ja person_pass siis?
   * **V:** Näiteks on võetud MariaDB ametlik protseduuride tegemise kood. "p" tähistab, et tegemist on parameetri väärtusega, mitte näiteks mõne tulba väärtusega. Ei plaani muuta.
 * Võiks kasutada sama delimiteri kõikjal.
