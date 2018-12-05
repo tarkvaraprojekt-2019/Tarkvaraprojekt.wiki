@@ -15,6 +15,7 @@
 * Liiga palju koodi sellise väikese rakenduse jaoks.
   * **V:** Põhjuseks oli palju duplikaatkoodi, mis on peale peer reviewi kompaktsemaks kirjutatud commitiga f053bdf. Samuti nõustume, et koodi on tõepoolest rohkem kui oleksime arvanud, kuid sinna pole kohati midagi parata. Koodi on palju, sest vähemaga ei saa vajalikku funktsionaalsust tehtud.
 * Kahtlane omatehtud auth süsteem. Tuleks kasutada läbitestituid lahendusi. Omatehtud lahendused on ebaturvalised. Siia võiks ka käia lause: “don’t reinvent the wheel”.
+  * **V:** Ei soovinud, et rakendus tugineks välistele teekidele, mis võivad eemaldatud saada. On kasutatud PHP sisseehitatud funktsioone ja usutavatelt saitidelt leitud praktikaid. Ei leia, et oleks tehtud välditavat lisatööd.
 
 ### Muud probleemid:
 * Lisa uus isik: Isikukoodi ja telefoninumbri numbri scroller on ebavajalik. Kasutaja ei hakka miljardi jagu scrollima.
@@ -57,6 +58,7 @@
   * jne ...
   * **V:** Pakkumine on hea ja oleme seda ka ise arutanud ja teha soovinud, kuid praegu jääb see ajapuuduse tõttu välja.
 * Kahtlane auth süsteem. Random_bytes, “username:token:is_admin”, base64 encode.
+  * **V:** Ka ülal põhjendatud. Random bytes kasutab OS-i krüptograafiliselt turvalist random number generatorit, tokeni formaati on parandatud, base64 encode lubab kasutada paroolides ja mujal ka suvalisi tähemärke, ilma et need muude süsteemidega konfliktis oleksid.
 
 #### Andmebaas:
 * Testdb.sql failis on liiga palju koodi ühte kohta pandud. Üldse mille jaoks see testdb.sql on?
@@ -119,9 +121,9 @@
 * Kasutamata muutujad
   * Gatsby-node.js
   * ...
-    * **V:** Eemaldatud varasemalt väljakommenteeritud koodujupp. 
+  * **V:** Eemaldatud varasemalt väljakommenteeritud koodijupp. 
 * Imelik hardcoded data SimpleLineChart.js
-  * **V:** See oli osa prototüübist. See feature polnud nii tähts ja on alles nüüd, 4. tähtajaks, implementeeritud. 
+  * **V:** See oli osa prototüübist. See feature polnud nii tähtis ja on plaanitud 4. iteratsiooniks implementeerida. 
   
 * Mega pikad ja segased failid, ilmselt saaks vähendada html kogust funktsioonidega või komponentidega
   * Incident.jsx
@@ -135,11 +137,11 @@
 * Üleliigsed muutujad
   * User, pass - auth.js
   * …
-    * **V:** Parandatud. 
+  * **V:** Parandatud. 
 * Dead code
   * Auth.js return false
   * ...
-    * **V:** Parandatud. 
+  * **V:** Parandatud. 
 * Faili nimed läbisegi kasutavad camelCase, PascalCase, kebab-case
   * **V:** Tuleneb kahe arendaja stiili erinevusest, kõik stiiliparandused seostuvad issuega #47.
 * const baseurl = host === "localhost" ? "http://localhost" : "https://andmebaas.naistetugi.ee"  Kas mingit paremat lahendust ei ole? See sisuliselt tähendab ju seda, et rakendus töötab ainult localhost:80 ja https://andmebaas.naistetugi.ee veebiaadresside peal, muul juhul tekib CORS viga sisse logimisel.
