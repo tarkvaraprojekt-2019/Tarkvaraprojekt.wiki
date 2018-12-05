@@ -64,7 +64,7 @@
 * Kood kahes kohas. Sql ja test_conf folderid.
   * **V:** Sql folderis on meie andmebaasi loomiseks kasutatud käsud. test_conf folderis on testkeskkonna üles seadmiseks vajalikud asjad.
 * Database migration tooli tuleks kasutada.
- * **V:** Kasutame mysqldumpi.
+  * **V:** Kasutame mysqldumpi.
 * Reset_tokens on ebavajalik. Ei lisa funktsionaalsust ega ka turvalisust. Lihtsalt mõttetu prügikoristus.
   * **V:** Ei usu, et väide vastab tõele. Juhul kui keegi on kätte saanud tokeni, ei ole tal praeguse süsteemiga seda võimalik igavesti kasutada. Jääb hetkese seisuga sisse.
 * Milleks kasutada foreign key-sid kui need disablitakse? “SET foreing_key_checks = 0”
