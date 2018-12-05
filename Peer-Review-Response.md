@@ -25,6 +25,8 @@
 * Kahtlane workflow: pole pull requeste, pole code reviewi. Kõik muudatused on tehtud master branchi.
   * **V:** Code review ja testimise haru oleksid tõesti kasulikud olnud, aga otsustasime viimastel nädalatel seda mitte rakendada, et saaks võimalikult palju funktsionaalsust ja issuesid kaetud.
 * Kujundus pole responsive, juba keskmise suurusega aken on kohati suht kasutamatu
+  * **V:** Oleme teadlikud sellest. Kuna see pole requirement'ides kirjas, siis see on feature, milleni
+  plaanisime jõuda alles siis kui tähtsamad osad on tehtud. 
 * Wikis on kirjas “The current Excel sheets are difficult to use, and worse - allow incorrect data to be entered, which inhibits creating proper statistics based on that data.” Praegu ju saab sisestada vigast ja valet infot. Kuidas see rakendus seda olukorda parandab?
   * **V:** Õige märkus. Parandatud #61 raames.
 * Konsoolis warningud, errorid. Nt “The Components object is deprecated. It will soon be removed.”
@@ -137,15 +139,15 @@
 * Üleliigsed muutujad
   * User, pass - auth.js
   * …
-  * **V:** Parandatud. 
+    * **V:** Oli hea soovitus. On nüüd tehtud. 
 * Dead code
   * Auth.js return false
   * ...
-  * **V:** Parandatud. 
+    * **V:** Oli hea soovitus. On nüüd tehtud. 
 * Faili nimed läbisegi kasutavad camelCase, PascalCase, kebab-case
   * **V:** Tuleneb kahe arendaja stiili erinevusest, kõik stiiliparandused seostuvad issuega #47.
 * const baseurl = host === "localhost" ? "http://localhost" : "https://andmebaas.naistetugi.ee"  Kas mingit paremat lahendust ei ole? See sisuliselt tähendab ju seda, et rakendus töötab ainult localhost:80 ja https://andmebaas.naistetugi.ee veebiaadresside peal, muul juhul tekib CORS viga sisse logimisel.
-  * **V:** Parandatud. 
+  * **V:** Oli hea soovitus. On nüüd tehtud. 
 
 
 
@@ -154,7 +156,7 @@ Kui tekib viga, siis peaks peaks viga näitama alert boxis, vähemalt prototüü
 
 * UC-1
   * Teine alapunkt väidab, et kustutatakse kõik sessiooni spetsiifilised info kasutaja browserist. Kui teha uus isik, siis salvestatakse “clientFields” localstorage-sse. Kui logida välja, siis “clientFields” jääb ikka localstorage-sse alles. Lisaks on salvestatud ka “authToken”.
-    * **V:** Parandatud
+    * **V:** Oli hea soovitus. On nüüd tehtud. 
 * UC-2
   * Kui otsida näiteks “Pille”, siis tagastatakse 1 tulemus. Nüüd kui otsida “Kapsas”, siis “Pille” rida jääb alles aga peaks näitama 0 rida.
   * **V:** Fixed with #94.
@@ -167,9 +169,14 @@ Kui tekib viga, siis peaks peaks viga näitama alert boxis, vähemalt prototüü
     * **V:** Parandatud commitis 5f3205f ja 96bc578. 
 * UC-4
   * Kui ei sisesta kasutajanime või parooli, siis viga kuvatakse inglise keeles.
+    * **V:** Olime teadlikud sellest. See on browseri põhine vea märge, mida ei tundunud vajalikuks ümber kirjutada. 
+    Kui klient kasutab eesti keelset browserit, siis on ka vastus ilusti eesti keeles. 
   * Kui kasutajanime pikkus on liiga pikk, siis salvesta nuppu vajutades suunatakse “Kasutajad” kuva peale, kuid kasutajat ennast pole seal. Lisaks pole tekkinud ka kirjet andmebaasi.
+    * **V:** Kuna kasutajaid saab lisada ainult administraator ja kasutajanimedena kasutatakse päris nimesid, 
+    siis sellist olukorda kus tuleb pikem kui 64 characteri kasutajanimi ei saa tegelikult juhtuda. 
 * UC-5
-  * “System does not allow to delete administrator and displays an error. Table of accounts is unchanged. “- saab ikka kustutada teisi admineid.
+  * “System does not allow to delete administrator and displays an error. Table of accounts is unchanged. “
+    * **V:** Saab ikka kustutada teisi admineid. Enda kasutajat ei saa kustutada. Endalt ei saa ka admini õigusi ära võtta.
 * UC-6
   * Kui luua isik, kelle isikukood/number/email on juba kasutusel, siis pärast salvestamist kuvatakse kasutajale valget ekraani.
   * **V:** Olemasoleva isikukoodi korral ei saa uut isikut luua. Lisatud vastav veateade issuega #95 .
@@ -177,7 +184,7 @@ Kui tekib viga, siis peaks peaks viga näitama alert boxis, vähemalt prototüü
   * Tavakasutaja ei saa muuta parooli.
     * **V:** Parandatud e88af7. 
   * Admin peab parooli sisestama ainult ühe korra. Võib kogemata valesti sisestada…
-    * **V:** Parandatud
+    * **V:** Oli juba enne plaanis parandada. Nüüdseks on parandatud. 
   * Kui admin muudab teise admini parooli, siis teine admin muutub tavakasutajaks.
 * UC-9
   * Ei ole kirjas millised väljad on kohustuslikud
@@ -186,6 +193,7 @@ Kui tekib viga, siis peaks peaks viga näitama alert boxis, vähemalt prototüü
   * Download ei tööta
     * **V:** Parandatud. 
   * Administrator selects the attributes related to the cases that they wish to export from the given columns. Seda ei saa teha, pole mida valida.
+    * **V:** Parandamisel.
   * Flow of Events for Extensions räägib impordist, mida aruandluses teha ei saa
 * UC-13
   * Download ei tööta.
