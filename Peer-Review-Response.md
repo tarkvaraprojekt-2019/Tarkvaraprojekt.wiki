@@ -135,7 +135,9 @@
   * **V:** Lisatud komponente ja funktsioone peale peer review järgset arendust commitiga f053bdf. 
 
 * Konsoolis logitakse infot mida ei peaks (isAdmin ja mingi data)
+  * **V:** Rakendus on veel tegemisel ja see on kasulik informatsioon arendamise jaoks. Üldiselt on märkus õige ja logitav info eemaldatakse rakenduse valmissaamisel.
 * .prettierrc koodi stiili reeglid on algelised, tuleks täiendada.
+  * **V:** Nendest reeglitest on meie koodibaasi jaoks piisavalt.
 * Üleliigsed muutujad
   * User, pass - auth.js
   * …
@@ -201,11 +203,15 @@ Kui tekib viga, siis peaks peaks viga näitama alert boxis, vähemalt prototüü
 * UC-14
   * Ei osanud seda testida sest pole kirjas mis formaadis see fail olema peaks. Pildi peal on txt aga sisu ikka ei tea. Ja allalaadimine ei tööta nii et pole ühtegi näidisfaili.
   * Alternatiivne olukord, kus saadetakse vales formaadis fail, ei käitu vastavalt kirjeldusele. JPG üleslaadimine ei visanud ühtegi teadet, midagi ei juhtunud.
+  * **V:** Use Case'is toodud funktsionaalsus pole veel implementeeritud.
 
 ### Muud bugid
 * Aruandlus -> unikaalseid kliente -> vajuta mingi labeli peal olevat x nuppu -> t.chipData.concat is not a function.
+  * **V:** Aruandluse funktsionaalsus pole veel implementeeritud.
 * Aruandlus -> lae alla CSV -> kui vajutad siis page refreshib aga faili ei tule.
+  * **V:** Aruandluse funktsionaalsus pole veel implementeeritud.
 * Varundus -> laealla db backup -> kui vajutad siis midagi ei juhtu.
+  * **V:** Varunduse funktsionaalsus pole veel implementeeritud.
 * Admini staatust ei saa eemaldada.
   * **V:** Ei vasta täielikult tõele. Iseenda admin staatust ei saa eemaldada - põhjuseks, et ei tekiks olukorda, et süsteem jääb kellegi vea tõttu ilma administraatorkasutajata.
 * Puudub sisendi kontroll. Email ei pea vastama emaili standardile, number saab olla täht, ID, Telo nr ja isikukoodi saab negatiivseks scrollida, …
