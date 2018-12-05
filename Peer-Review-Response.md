@@ -42,7 +42,7 @@
 * Index.php sisaldab mingit random gifi.
   * **V:** See ei häiri mingil moel rakenduse tööd, ega oma negatiivseid külgi.
 * Ebaühtlane koodi stiil, nt mõnes kohas echo “...“ teises kohas echo(“...”).
- * **V:** Tähelepanek on mõistlik. Oleme kohati koodi stiili ühtlustanud, näiteks echode tagant on sulud eemaldatud.
+  * **V:** Tähelepanek on mõistlik. Oleme kohati koodi stiili ühtlustanud, näiteks echode tagant on sulud eemaldatud.
 * Liiga palju mõttetuid kommentaare, lisab müra.
   * **V:** Leiame, et koodi on kommenteeritud mõistlikult ja see parandab loetavust kui kunagi hiljem koodi poole tagasi pöörduda. Ei plaani API kommentaaride struktuuri muuta.
 * Targem oleks salvestada andmebaasi timestamp, mitte kuupäev.
