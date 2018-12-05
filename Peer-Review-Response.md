@@ -80,6 +80,11 @@
 
 #### Front-end:
 * CSS klassid defineeritud javascript failis (nt frontend\src\components\Layout\index.jsx). Stiil ja äriloogika võiksid olla eraldatud.
+    * **V:** Faile nii üles seada oli teadlik otsus. See on standard viis kuidas React'i komponente CSS-in-JS lahendusega teha.
+    Stiil ja äriloogika ei ole selle tõttu segamini. HTML ja CSS on niikuinii väga sõltuvad üksteisest, mistõttu
+    on palju loogilisem teha väikeseid self-contained komponente, mis igaüks teeb enda väikest osa ja millel on minimaalne 
+    CSS seda toetamas. Äriloogika komponentidel (nt frontend/src/withRoot.js ) pole CSS'i üldse. 
+    
 * Koodi stiil pole ühtlane
   * 4 tühikut (nt IncidentTable.jsx) vs 2 tühikut (nt SignIn.jsx)
   * Tühjad read sarnaste importide vahel
@@ -104,7 +109,10 @@
 * Kasutamata muutujad
   * Gatsby-node.js
   * ...
+    * **V:** Eemaldatud varasemalt väljakommenteeritud koodujupp. 
 * Imelik hardcoded data SimpleLineChart.js
+  * **V:** See oli osa prototüübist. See feature polnud nii tähts ja on alles nüüd, 4. tähtajaks, implementeeritud. 
+  
 * Mega pikad ja segased failid, ilmselt saaks vähendada html kogust funktsioonidega või komponentidega
   * Incident.jsx
   * NewIncident.jsx
@@ -117,12 +125,15 @@
 * Üleliigsed muutujad
   * User, pass - auth.js
   * …
+    * **V:** Parandatud. 
 * Dead code
   * Auth.js return false
   * ...
+    * **V:** Parandatud. 
 * Faili nimed läbisegi kasutavad camelCase, PascalCase, kebab-case
   * **V:** Tuleneb kahe arendaja stiili erinevusest, kõik stiiliparandused seostuvad issuega #47.
 * const baseurl = host === "localhost" ? "http://localhost" : "https://andmebaas.naistetugi.ee"  Kas mingit paremat lahendust ei ole? See sisuliselt tähendab ju seda, et rakendus töötab ainult localhost:80 ja https://andmebaas.naistetugi.ee veebiaadresside peal, muul juhul tekib CORS viga sisse logimisel.
+  * **V:** Parandatud. 
 
 
 
@@ -131,6 +142,7 @@ Kui tekib viga, siis peaks peaks viga näitama alert boxis, vähemalt prototüü
 
 * UC-1
   * Teine alapunkt väidab, et kustutatakse kõik sessiooni spetsiifilised info kasutaja browserist. Kui teha uus isik, siis salvestatakse “clientFields” localstorage-sse. Kui logida välja, siis “clientFields” jääb ikka localstorage-sse alles. Lisaks on salvestatud ka “authToken”.
+    * **V:** Parandatud
 * UC-2
   * Kui otsida näiteks “Pille”, siis tagastatakse 1 tulemus. Nüüd kui otsida “Kapsas”, siis “Pille” rida jääb alles aga peaks näitama 0 rida.
   * **V:** Fixed with #94.
@@ -140,6 +152,7 @@ Kui tekib viga, siis peaks peaks viga näitama alert boxis, vähemalt prototüü
     * 2) registreeri kasutaja AAA,
     * 3) kasutaja “aaa” kirjutati üle, ainult “AAA” tekkis andmebaasi.
   * Kui teha kasutaja “::”, ja logida sisse sellega kasutades täiesti suvalist parooli, siis front-end läheb lolliks. Põhjuseks, omatehtud auth süsteem.
+    * **V:** Parandatud commitis 5f3205f ja 96bc578. 
 * UC-4
   * Kui ei sisesta kasutajanime või parooli, siis viga kuvatakse inglise keeles.
   * Kui kasutajanime pikkus on liiga pikk, siis salvesta nuppu vajutades suunatakse “Kasutajad” kuva peale, kuid kasutajat ennast pole seal. Lisaks pole tekkinud ka kirjet andmebaasi.
@@ -150,17 +163,21 @@ Kui tekib viga, siis peaks peaks viga näitama alert boxis, vähemalt prototüü
   * **V:** Olemasoleva isikukoodi korral ei saa uut isikut luua. Lisatud vastav veateade issuega #95 .
 * UC-7
   * Tavakasutaja ei saa muuta parooli.
+    * **V:** Parandatud e88af7. 
   * Admin peab parooli sisestama ainult ühe korra. Võib kogemata valesti sisestada…
+    * **V:** Parandatud
   * Kui admin muudab teise admini parooli, siis teine admin muutub tavakasutajaks.
 * UC-9
   * Ei ole kirjas millised väljad on kohustuslikud
-  * **V:** Tegelikult pole ükski väli kohustuslik. Viidud UC-9 kirjelduses vastav muudatud sisse.
+    * **V:** Tegelikult pole ükski väli kohustuslik. Viidud UC-9 kirjelduses vastav muudatud sisse.
 * UC-11
   * Download ei tööta
+    * **V:** Parandatud. 
   * Administrator selects the attributes related to the cases that they wish to export from the given columns. Seda ei saa teha, pole mida valida.
   * Flow of Events for Extensions räägib impordist, mida aruandluses teha ei saa
 * UC-13
   * Download ei tööta.
+    * **V:** Parandatud. 
 * UC-14
   * Ei osanud seda testida sest pole kirjas mis formaadis see fail olema peaks. Pildi peal on txt aga sisu ikka ei tea. Ja allalaadimine ei tööta nii et pole ühtegi näidisfaili.
   * Alternatiivne olukord, kus saadetakse vales formaadis fail, ei käitu vastavalt kirjeldusele. JPG üleslaadimine ei visanud ühtegi teadet, midagi ei juhtunud.
