@@ -141,11 +141,11 @@
 * Üleliigsed muutujad
   * User, pass - auth.js
   * …
-    * **V:** Oli hea soovitus. On nüüd tehtud. 
+  * **V:** Oli hea soovitus. On nüüd tehtud. 
 * Dead code
   * Auth.js return false
   * ...
-    * **V:** Oli hea soovitus. On nüüd tehtud. 
+  * **V:** Oli hea soovitus. On nüüd tehtud. 
 * Faili nimed läbisegi kasutavad camelCase, PascalCase, kebab-case
   * **V:** Tuleneb kahe arendaja stiili erinevusest, kõik stiiliparandused seostuvad issuega #47.
 * const baseurl = host === "localhost" ? "http://localhost" : "https://andmebaas.naistetugi.ee"  Kas mingit paremat lahendust ei ole? See sisuliselt tähendab ju seda, et rakendus töötab ainult localhost:80 ja https://andmebaas.naistetugi.ee veebiaadresside peal, muul juhul tekib CORS viga sisse logimisel.
@@ -161,12 +161,13 @@ Kui tekib viga, siis peaks peaks viga näitama alert boxis, vähemalt prototüü
     * **V:** Oli hea soovitus. On nüüd tehtud. 
 * UC-2
   * Kui otsida näiteks “Pille”, siis tagastatakse 1 tulemus. Nüüd kui otsida “Kapsas”, siis “Pille” rida jääb alles aga peaks näitama 0 rida.
-  * **V:** Fixed with #94.
+    * **V:** Fixed with #94.
 * UC-3
   * Kasutajatunnuse kontrollimine on case insensitive.
     * 1) registreeri kasutaja “aaa”,
     * 2) registreeri kasutaja AAA,
     * 3) kasutaja “aaa” kirjutati üle, ainult “AAA” tekkis andmebaasi.
+    * **V:** Vaatasime probleemi üle ja kuna muutsime vahepeal natukene kasutajate tegemise süsteemi, siis võib-olla sai selle käigus probleem lahendatud. Igatahes, enam seda probleemi ei eksisteeri.
   * Kui teha kasutaja “::”, ja logida sisse sellega kasutades täiesti suvalist parooli, siis front-end läheb lolliks. Põhjuseks, omatehtud auth süsteem.
     * **V:** Parandatud commitis 5f3205f ja 96bc578. 
 * UC-4
@@ -181,13 +182,14 @@ Kui tekib viga, siis peaks peaks viga näitama alert boxis, vähemalt prototüü
     * **V:** Saab ikka kustutada teisi admineid. Enda kasutajat ei saa kustutada. Endalt ei saa ka admini õigusi ära võtta.
 * UC-6
   * Kui luua isik, kelle isikukood/number/email on juba kasutusel, siis pärast salvestamist kuvatakse kasutajale valget ekraani.
-  * **V:** Olemasoleva isikukoodi korral ei saa uut isikut luua. Lisatud vastav veateade issuega #95 .
+    * **V:** Olemasoleva isikukoodi korral ei saa uut isikut luua. Lisatud vastav veateade issuega #95 .
 * UC-7
   * Tavakasutaja ei saa muuta parooli.
     * **V:** Parandatud e88af7. 
   * Admin peab parooli sisestama ainult ühe korra. Võib kogemata valesti sisestada…
     * **V:** Oli juba enne plaanis parandada. Nüüdseks on parandatud. 
   * Kui admin muudab teise admini parooli, siis teine admin muutub tavakasutajaks.
+    * **V:** Vaatasime probleemi üle ja kuna muutsime vahepeal natukene kasutajate tegemise süsteemi, siis võib-olla sai selle käigus probleem lahendatud. Igatahes, enam seda probleemi ei eksisteeri.
 * UC-9
   * Ei ole kirjas millised väljad on kohustuslikud
     * **V:** Tegelikult pole ükski väli kohustuslik. Viidud UC-9 kirjelduses vastav muudatud sisse.
@@ -197,6 +199,7 @@ Kui tekib viga, siis peaks peaks viga näitama alert boxis, vähemalt prototüü
   * Administrator selects the attributes related to the cases that they wish to export from the given columns. Seda ei saa teha, pole mida valida.
     * **V:** Parandamisel.
   * Flow of Events for Extensions räägib impordist, mida aruandluses teha ei saa
+    * **V:** Import funktsionaalsus tunnistati hiljuti kliendi poolt ebavajalikuks, nii et see eemaldati rakendusest. UC kirjeldus on nüüd ka kordategemisel.
 * UC-13
   * Download ei tööta.
     * **V:** Parandatud. 
@@ -217,5 +220,6 @@ Kui tekib viga, siis peaks peaks viga näitama alert boxis, vähemalt prototüü
 * Puudub sisendi kontroll. Email ei pea vastama emaili standardile, number saab olla täht, ID, Telo nr ja isikukoodi saab negatiivseks scrollida, …
   * **V:** Hea tähelepanek. Parandatud seoses issuega #61.
 * Sisendit ei kontrollita paljudes kohtades. Nt. /api/create_incident.php, saadan tühja json objekti, tagastatakse 200 OK.
+  * **V:** Sisendit kontrollitakse piisaval määral, et vältida võimalikku pahatahtlikku tegevust andmebaasi vastu ning et teavitada kasutajat võimalikest vigadest. Süsteem ei pea suutma käituda korralikult arbitraarse sisendi korral, mida kasutaja ei saa saata.
 * Sama kasutaja tekitamine mitu korda tagastab 200 OK. Kui kasutaja on juba olemas, tuleks tagastada 4xx.
   * **V:** Hea tähelepanek. Parandatud praeguses rakenduse versioonis.
