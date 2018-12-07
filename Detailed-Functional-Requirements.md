@@ -96,7 +96,7 @@ Postconditions | Administrator is logged in, the deleted user has been removed t
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. Administrator tries to delete themselves  
 <- 1. System does not allow to delete administrator and displays an error. Table of accounts is unchanged.  
-4a. Administrator has cancelled its deletion by clicking on the button "Cancel"  
+4a. Administrator has cancelled its deletion by clicking on the button "Ei"  
 <- 1. System closes its pop up window and the table of account is unchanged  
 
 ### Use case UC-6: Adding new domestic violence victims
