@@ -66,14 +66,14 @@ Preconditions | Administrator is logged in; Administrator is on page "Kasutajad"
 Postconditions | Administrator is logged in, an entry has been added to table of accounts
 
 #### Flow of Events for Main Success Scenario:
--> 1. Administrator clicks on the button "Lisa kasutaja"  [Vaade prototüübile](https://i.imgur.com/8EXzd5P.jpg)  
+-> 1. Administrator clicks on the button "Lisa uus kasutaja"  [Vaade prototüübile](https://i.imgur.com/8EXzd5P.jpg)  
 -> 2. Administrator enters the new user's username and password  [Vaade prototüübile](https://i.imgur.com/AL7EIFc.jpg)  
 -> 3. Administrator clicks on the button "Salvesta"    
 <- 4. The table of accounts is updated with the new account entry  [Vaade prototüübile](https://i.imgur.com/3xSdIyN.jpg)  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
-2a. Administrator has left either new user's username, or password field empty  
-<- 1. System detects error and signals to the actor via highlighting empty fields  [Vaade prototüübile](https://i.imgur.com/trmiFf6.jpg)  
+2a. Administrator has left either the new user's username or password field empty, or the passwords do not match.  
+<- 1. System detects the error and signals to the actor via an error message.  [Vaade prototüübile](https://i.imgur.com/trmiFf6.jpg)  
 
 ### Use case UC-5: Administrator deleting existing account
 | | |
