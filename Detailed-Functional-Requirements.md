@@ -126,20 +126,16 @@ Preconditions | User is logged in, User is on page "Kasutajad"
 Postconditions | User is logged in
 
 #### Flow of Events for Main Success Scenario:
--> 1. User clicks the button named "LÄHTESTA" and is redirected to page named "LÄHTESTA PAROOL" [Vaade prototüübile](https://i.imgur.com/1hTYx9y.jpg)   
--> 2. User enters their new password in the fields "UUS PAROOL ESIMEST KORDA" and "UUS PAROOL TEIST KORDA"   [Vaade prototüübile](https://i.imgur.com/niVEeBN.jpg)   
+-> 1. User clicks the button named "MUUDA PAROOLI" and is redirected to page named "LÄHTESTA PAROOL" [Vaade prototüübile](https://i.imgur.com/1hTYx9y.jpg)   
+-> 2. User enters their new password in the fields "Parool" and "Parool uuesti"   [Vaade prototüübile](https://i.imgur.com/niVEeBN.jpg)   
 -> 3. User confirms its selection by pressing the button "SALVESTA"  
 -> 4. System edits the database entry of the user's password   
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 2a. User has entered mismatching passwords in the two fields  
-<- 1. System notifies the user of mismatching passwords and highlights the two fields. Password is unchanged.   [Vaade prototüübile](https://i.imgur.com/NSu92QO.jpg)   
-2b. User has entered a password that is not at least 8 characters long  
-<- 1. System notifies the user of incorrect password type and highlights the two fields. Password is unchanged.  [Vaade prototüübile](https://i.imgur.com/iPgPEXO.jpg)     
-3a. User clicks "TÜHISTA" button instead of "SALVESTA"  
-<- 1. User is redirected back to page "KASUTAJAD". Password is unchanged.  
-4a. System fails to edit the user's password  
-<- 1. System notifies the user of an unknown error. Password is unchanged. [Vaade prototüübile](https://i.imgur.com/5QVuERZ.jpg)     
+<- 1. System notifies the user of mismatching passwords. Password is unchanged.  [Vaade prototüübile](https://i.imgur.com/NSu92QO.jpg)  
+2b. User has entered a password that is not at least 6 characters long  
+<- 1. System notifies the user of incorrect password type. Password is unchanged.  [Vaade prototüübile](https://i.imgur.com/iPgPEXO.jpg)    
 
 ### Use case UC-8: Add new entry of domestic violence case for existing victims
 | | |
