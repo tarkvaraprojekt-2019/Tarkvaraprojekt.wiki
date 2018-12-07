@@ -126,7 +126,7 @@ Preconditions | User is logged in, User is on page "Kasutajad"
 Postconditions | User is logged in
 
 #### Flow of Events for Main Success Scenario:
--> 1. User clicks the button named "MUUDA PAROOLI" and is redirected to page named "LÄHTESTA PAROOL" [Vaade prototüübile](https://i.imgur.com/1hTYx9y.jpg)   
+-> 1. User clicks the button named "MUUDA PAROOLI" and is redirected to the corresponding page [Vaade prototüübile](https://i.imgur.com/1hTYx9y.jpg)   
 -> 2. User enters their new password in the fields "Parool" and "Parool uuesti"   [Vaade prototüübile](https://i.imgur.com/niVEeBN.jpg)   
 -> 3. User confirms its selection by pressing the button "SALVESTA"  
 -> 4. System edits the database entry of the user's password   
