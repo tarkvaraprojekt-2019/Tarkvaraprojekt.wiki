@@ -165,20 +165,19 @@ Related Requirements | [FR-12](https://github.com/tarkvaraprojekt-2019/Tarkvarap
 Initiating Actor | User
 Actor's Goal | To modify an existing case for an existing victim
 Participating Actors | Victim
-Preconditions | User is logged in, An entry of the victim exists in the database, User is on Victim's page, User has received new information about the victim's case, Victim page has an entry in the cases table
+Preconditions | User is logged in, An entry of the victim exists in the database, User is on Incident's page, User has received new information about the victim's case, Victim page has an entry in the cases table
 Postconditions | User is logged in, The modified case entry is visible in the cases table
 
 #### Flow of Events for Main Success Scenario:
--> 1. User clicks the button named "MUUDA JUHTUMIT" next to the case they wish to change   [Vaade prototüübile](https://i.imgur.com/TOC8JB8.jpg)  
--> 2. User is redirected to the case's page where fields are autofilled with existing info      
+-> 1. User clicks the button named "MUUDA JUHTUMI ANDMEID" next to the case they wish to change   [Vaade prototüübile](https://i.imgur.com/TOC8JB8.jpg)  
+-> 2. User is redirected to the case's page where fields are pre-filled with existing info      
 -> 3. User fills out the appropriate fields with the new information received from the victim   [Vaade prototüübile](https://i.imgur.com/2e1qp5x.jpg)  
 -> 4. User confirms the validity of the information by pressing the button "SALVESTA"   
--> 5. System saves the case to the database  
-<- 6. User is redirected to the victim's page  
+-> 5. System saves the case to the database    
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 4a. User clicks "TÜHISTA" button instead of "SALVESTA"  
-<- 1. System does not save the modified case to the database. User is redirected back to the victim's page.  
+<- 1. System does not save the modified case to the database. All field are reverted to their previous values. 
 
 ### Use case UC-10: Modify existing entry of domestic violence victims
 | | |
@@ -217,11 +216,11 @@ Preconditions | Administrator is logged in, Administrator is on page "ARUANDLUS"
 Postconditions | Administrator is logged in
 
 #### Flow of Events for Main Success Scenario:
--> 1. Administrator selects the beginning of the timeframe from where data is collected by clicking on the calendar button named "ALATES KUUPÄEVAST"    
--> 2. Administrator selects the ending of the timeframe from where data is collected by clicking on the calendar button named "KUNI KUUPÄEVANI"    
+-> 1. Administrator selects the beginning of the timeframe from where data is collected by clicking on the calendar button titles "Alates"    
+-> 2. Administrator selects the ending of the timeframe from where data is collected by clicking on the calendar button titled "Kuni"    
 -> 3. Administrator selects the attributes related to the cases that they wish to export from the given columns  
 <- 4. System notifies the administrator when the report is ready for download  
--> 5. Administrator clicks on the button "LAADI ARUANNE ALLA" to download the report  
+-> 5. Administrator clicks on the button "LAE VALITUD ANDMED ALLA CSV'NA" to download the report  
 
 #### Flow of Events for Extensions (Alternate Scenarios):
 1a. Administrator does not select the end of the timeframe  
@@ -229,15 +228,7 @@ Postconditions | Administrator is logged in
 2a. Administrator does not select the start of the timeframe  
 <- 1. System interprets this as selecting data from the first entry  
 3a. Administrator does not select any attributes  
-<- 1. System notifies the administrator that at least one attribute has to be selected. The report is not downloaded and the administrator stays on the same page.  
-5a. Administrator clicks the button "TAGASI" instead  
-<- 1. System redirects the administrator to the page where they clicked from to the page "ARUANDLUS".
-
-#### Flow of Events for Extensions (Alternate Scenarios):
-2a. Administrator imports a file that is not .csv or contains inappropriate data  
-<- 1. System notifies the administrator that the data could not be imported. Database is unchanged and administrator stays on page "VARUNDUS"   [Vaade prototüübile](https://i.imgur.com/bqvAoh0.jpg )  
-3a. Administrator cancels their selection   
-<- 1. Database is unchanged and user stays on page "VARUNDUS" 
+<- 1. System notifies the administrator that at least one attribute has to be selected. The report is not downloaded and the administrator stays on the same page.
 
 ### Use case UC-13: Download database backup
 | | |
