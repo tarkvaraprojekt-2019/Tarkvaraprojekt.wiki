@@ -155,10 +155,7 @@ Postconditions | User is logged in, Victim page has an entry in the cases table
 -> 5. System saves the case to the database
 
 #### Flow of Events for Extensions (Alternate Scenarios):
-4a. User has left some required fields empty  
-<- 1. The empty field is highlighted upon losing focus   [Vaade prototüübile](https://i.imgur.com/qcsPjud.jpg)  
-<- 2. System does not save the case to the database. User stays on the same page.  
-4b. User clicks "TÜHISTA" button instead of "SALVESTA"  
+4a. User clicks "TÜHISTA" button instead of "SALVESTA"  
 <- 1. System does not save the case to the database. User is redirected back to the victim's page.  
 
 ### Use case UC-9: Modify existing entry of domestic violence case for existing victims
