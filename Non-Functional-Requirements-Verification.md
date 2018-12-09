@@ -1,4 +1,4 @@
-**Testing usability requirements #28 and #29 as one test:**
+## Testing usability requirements #28 and #29 as one test:
 * (28) The user shall be able to locate and use a navigation button for navigating from page to page in under 10 seconds with at least 90% accuracy. (Accuracy: clicking a button will lead the user where he/she intended to go.);
 * (29) The user shall be able to recognize his/her access controls of the system in under 5 seconds with at least 80% accuracy. (Accuracy: being able to recognize the designated access controls.)
 
@@ -21,7 +21,7 @@ If the task was completed successfully, OK is inserted into the table. Otherwise
 |4|OK|OK|User added additional data upon creation (first name)|OK|User did not locate backup screen, realized it was not possible with given account|100%|100%|
 |5|OK|OK|OK|OK|User did not locate backup screen, realized it was not possible with given account|100%|100%|
 
-### Non-functional Requirement 23 test
+## Non-functional Requirement 23 test
 (23) The system shall be able to handle up to 50000 rows in the main database table per year, with a history of up to 5 years with reasonable performance. (95% of requests shall take no more than 5 seconds. Generating reports shall take no more than 5 minutes.)
 
 First, data was randomly generated and entered into a freshly emptied database.
