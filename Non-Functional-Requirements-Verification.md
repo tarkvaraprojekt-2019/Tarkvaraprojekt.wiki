@@ -4,10 +4,19 @@
 
 **The test consists of 5 tasks:**
 1. Log in with a username and password given to them (a non-admin account)
-2. Search for a existing victim with first name "Mari"
+2. Search for an existing victim with first name "Mari"
 3. Add a new victim given only an national id number
 4. Change the newly created victim's name (to the user's own choice)
 5. Check if the user can download a CSV backup containing data between dates (26-Sep-2018 - 1-Dec-2018)
 
-**Testing** (testers marked as End User 1, 2,...):
-End User 1: 
+**Testing** (testers marked as End User 1, 2,...): 
+
+If the task was completed successfully, OK is inserted into the table. Otherwise, a comment is noted.
+
+|End User|Task 1|Task 2|Task 3|Task 4|Task 5|Requirement #28 accuracy|Requirement #29 accuracy|
+|-|-|-|-|-|-|-|-|
+|1|OK|OK|User tried to insert a national ID in wrong format, otherwise OK|OK|User did not locate backup screen, realized it was not possible with given account|100%|100%|
+|2|OK|OK|OK|Tried to enter first name containing numbers, which is not allowed|User did not locate backup screen, realized it was not possible with given account|100%|100%|
+|3|OK|OK|OK|OK|User did not locate backup screen, realized it was not possible with given account|100%|100%|
+|4|OK|OK|User added additional data upon creation (first name)|OK|User did not locate backup screen, realized it was not possible with given account|100%|100%|
+|5|OK|OK|OK|OK|User did not locate backup screen, realized it was not possible with given account|100%|100%|
