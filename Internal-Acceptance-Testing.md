@@ -49,7 +49,7 @@ Unless otherwise noted, all tested functionality is behaving as intended.
 |Adding new victims|It is not possible to add a victim with something else than an @ symbol and at least a letter on both sides as their email, if anything.|
 |Adding new victims|It is possible to add a new victim.|
 |Adding new victims|Adding a victim directs you to that victim's page.|
-|Changing victim information|It is not possible to change the victim ID, editing date, or last editor.<br/>***This is not currently the case.***|
+|Changing victim information|It is not possible to change the victim ID.|
 |Changing victim information|It is not possible to modify a victim to have letters, negative or decimal numbers as a national id or phone number.|
 |Changing victim information|It is not possible to remove all information from a victim.|
 |Changing victim information|It is possible to change victim information.|
@@ -60,17 +60,15 @@ Unless otherwise noted, all tested functionality is behaving as intended.
 |Adding new incidents|It is not possible to enter letters, or negative or decimal numbers into number fields.|
 |Adding new incidents|It is possible to add a new incident. The save button takes you to the newly created incident's screen.|
 |Modifying incidents|The incident is not modifiable until the edit button is clicked.|
-|Modifying incidents|It is not possible to change the editing date or last editor.<br/>***This is not currently the case.***|
-|Modifying incidents|Cancel reverts all made changes and turns the form uneditable again.<br/>***This is not currently the case.***|
+|Modifying incidents|Cancel reverts all made changes and turns the form uneditable again.|
 |Modifying incidents|It is possible to edit an incident. The save button saves all made changes.|
 |Modifying incidents|It is possible to select an existing session from the attached session list.|
 |Adding new sessions|Clicking the add new session button takes you to the new session creation screen.|
 |Adding new sessions|The session date is pre-filled to the current date and all other fields are at their default values.|
 |Adding new sessions|Cancel takes you back to the corresponding incident screen.|
-|Adding new sessions|It is not possible to add incorrect formats into the number fields. i.e. non-quarter fractions into the decimal number fields.<br/>***This is not currently the case.***|
+|Adding new sessions|It is not possible to add incorrect formats into the number fields. i.e. non-quarter fractions into the decimal number fields.|
 |Adding new sessions|It is possible to add a new session. The save button takes you to the newly created session's screen.|
 |Modifying sessions|The session is not modifiable until the edit button is clicked.|
-|Modifying sessions|It is not possible to change the editing date or last editor.<br/>***This is not currently the case.***|
 |Modifying sessions|Cancel reverts all made changes and turns the form uneditable again.|
 |Modifying sessions|It is possible to edit a session. The save button saves all made changes.|
 |Modifying sessions|The back button takes you back to the corresponding incident screen.|
