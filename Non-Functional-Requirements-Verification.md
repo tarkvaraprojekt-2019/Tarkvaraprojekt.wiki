@@ -1,1 +1,3 @@
-a
+Testing usability requirements #28 and #29 as one test:
+(28) The user shall be able to locate and use a navigation button for navigating from page to page in under 10 seconds with at least 90% accuracy. (Accuracy: clicking a button will lead the user where he/she intended to go.) and
+(29) The user shall be able to recognize his/her access controls of the system in under 5 seconds with at least 80% accuracy. (Accuracy: being able to recognize the designated access controls.)
