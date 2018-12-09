@@ -13,7 +13,7 @@
 
 If the task was completed successfully, OK is inserted into the table. Otherwise, a comment is noted.
 
-|End User|Task 1|Task 2|Task 3|Task 4|Task 5|Requirement #28 accuracy|Requirement #29 accuracy|
+|End User|Task&nbsp;1|Task&nbsp;2|Task&nbsp;3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Task&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Task&nbsp;5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Requirement #28 accuracy|Requirement #29 accuracy|
 |-|-|-|-|-|-|-|-|
 |1|OK|OK|User tried to insert a national ID in wrong format, otherwise OK|OK|User did not locate backup screen, realized it was not possible with given account|100%|100%|
 |2|OK|OK|OK|Tried to enter first name containing numbers, which is not allowed|User did not locate backup screen, realized it was not possible with given account|100%|100%|
