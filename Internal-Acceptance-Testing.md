@@ -16,9 +16,9 @@ Unless otherwise noted, all tested functionality is behaving as intended.
 |General application functionality|Regular users can not access functionality meant only for the administrators. That is, they can not see the list of accounts, can not edit them, can not up- or download copies of the database, etc. Nor can they do any of that with custom requests.|
 |General application functionality|Deleted users can no longer access the application and are directed to the login screen.|
 |General application functionality|Changing an user's password resets their token, meaning they can no longer access the application and are directed to the login screen.|
-|Database backups (csv)|The from and to dates are prefilled to the last month's beginning and end dates. Tested also for special cases like the 29th of February.<br/>***This is not currently the case.***|
+|Database backups (csv)|The from and to dates are prefilled to the last month's beginning and end dates. Tested also for special cases like the 29th of February.|
 |Database backups (csv)|Data can be downloaded in a format compatible with Excel and contains all the columns of the given example form.|
-|Database backups (csv)|The downloaded data is only that of the selected time period.<br/>***This is not currently the case.***|
+|Database backups (csv)|The downloaded data is only that of the selected time period.|
 |Database backups|The database can be downloaded and the resulting file is not in a human-readable format.<br/>***This is not currently the case.***|
 |Database backups|The database can be uploaded and this replaces all data in the current database with that of the backup.<br/>***This is not currently the case.***|
 |Report generation|The from and to dates are prefilled to the last month's beginning and end dates. Tested also for special cases like the 29th of February.<br/>***This is not currently the case.***|
@@ -74,4 +74,4 @@ Unless otherwise noted, all tested functionality is behaving as intended.
 |Modifying sessions|Cancel reverts all made changes and turns the form uneditable again.|
 |Modifying sessions|It is possible to edit a session. The save button saves all made changes.|
 |Modifying sessions|The back button takes you back to the corresponding incident screen.|
-|TO BE DETERMINED|A victim's ID can be entered, and the delete button removes that victim and all their sessions and incidents from the system.***This is not currently the case.***|
+|TO BE DETERMINED|A victim's ID can be entered, and the delete button removes that victim and all their sessions and incidents from the system.<br/>***This is not currently the case.***|
