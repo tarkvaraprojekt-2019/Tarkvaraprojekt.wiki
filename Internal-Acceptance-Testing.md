@@ -22,9 +22,9 @@ Unless otherwise noted, all tested functionality is behaving as intended.
 |Database backups|The database can be downloaded and the resulting file is not in a human-readable format.<br/>***This is not currently the case.***|
 |Database backups|The database can be uploaded and this replaces all data in the current database with that of the backup.<br/>***This is not currently the case.***|
 |Report generation|The from and to dates are prefilled to the last month's beginning and end dates. Tested also for special cases like the 29th of February.<br/>***This is not currently the case.***|
-|Report generation|The downloaded data is only that of the selected time period.<br/>***This is not currently the case.***|
-|Report generation|All the columns listed in the given example form are selectable and the downloaded data contains all the selected data.<br/>***This is not currently the case.***|
-|Report generation|Selecting only a few columns will only download data from those columns.<br/>***This is not currently the case.***|
+|Report generation|The downloaded data is only that of the selected time period.|
+|Report generation|All the columns listed in the given example form are selectable and the downloaded data contains all the selected data.|
+|Report generation|Selecting only a few columns will only download data from those columns.|
 |Account management|It is possible to create a new account.|
 |Account management|It is not possible to create an account with the same name as an existing account.|
 |Account management|It is possible to change the password of an account.|
